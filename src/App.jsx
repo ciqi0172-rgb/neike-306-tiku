@@ -929,6 +929,16 @@ function App() {
     }
     return total
   }, [selections, submitted, systemStorageIds])
+  const selectedChapter = useMemo(() => (
+    chapterTree.flatMap(({ topic: system, chapters }) => chapters.map((chapter) => ({ ...chapter, system })))
+      .find((chapter) => chapter.id === chapterId) || null
+  ), [chapterTree, chapterId])
+  const lessonStorageIds = useMemo(() => new Set(
+    (selectedChapter?.groupIds || []).map((id) => {
+      const item = content.groups.find((candidate) => candidate.id === id)
+      return item ? groupAnswerStorageKey(subject, item) : null
+    }).filter(Boolean),
+  ), [selectedChapter, content, subject])
 
   function updateSelection(stemIndex, key) {
     if (isSubmitted) return
@@ -989,6 +999,22 @@ function App() {
     setSubmitted((previous) => omitStudyRecords(previous, systemStorageIds))
     selectTopic(activeSystem)
     setMobileEvidence(false)
+  }
+
+  function redoLesson() {
+    if (!selectedChapter || !lessonStorageIds.size) return
+    const confirmed = window.confirm(`确认重做整节课“${selectedChapter.title}”吗？\n\n将清除本节课 ${lessonStorageIds.size} 个题组的选择和提交记录；收藏、笔记及其他课程记录会保留。`)
+    if (!confirmed) return
+    setSelections((previous) => omitStudyRecords(previous, lessonStorageIds))
+    setSubmitted((previous) => omitStudyRecords(previous, lessonStorageIds))
+    setSearch('')
+    setTypeFilter('全部题型')
+    setFavoritesOnly(false)
+    setJumpGroupId('')
+    setGroupIndex(0)
+    setShowSource(false)
+    setShowLectureEvidence(false)
+    setShowNote(false)
   }
 
   const goTo = useCallback((offset) => {
@@ -1344,6 +1370,7 @@ function App() {
               <button className={`text-button mobile-favorite-button ${favoritesOnly ? 'selected' : ''}`} onClick={toggleFavoriteNotebook} aria-pressed={favoritesOnly}><Icon name={favoritesOnly ? 'bookmarkFill' : 'bookmark'} size={16} />收藏本 {currentFavoriteCount}</button>
               <button className="text-button" onClick={() => setMobileEvidence((value) => !value)}>{mobileEvidence ? '隐藏讲义' : '显示讲义'} <Icon name="file" size={16} /></button>
               {filteredGroups.length > 0 && activeSystem !== '全部' ? <button className="text-button system-redo-button" onClick={redoSystem} title={`清空${activeSystem}系统全部作答，收藏和笔记保留`} aria-label={`重做${activeSystem}系统，清空全部作答`}><Icon name="redo" size={16} />重做{activeSystem}{systemAttemptedGroups ? ` · ${systemAttemptedGroups}` : ''}</button> : null}
+              {selectedChapter && !selectedChapter.unassigned ? <button className="text-button system-redo-button" onClick={redoLesson} title={`清空${selectedChapter.title}整节课作答，收藏和笔记保留`}><Icon name="redo" size={16} />重做本节课</button> : null}
             </div>
             <div className="desktop-chapter-jump">
               <span>章节快速跳转</span>
@@ -1352,6 +1379,7 @@ function App() {
                 {chapterTree.map(({ topic: system, chapters }) => chapters.length > 0 ? <optgroup key={system} label={system}>{chapters.map((chapter) => <option key={chapter.id} value={chapter.id}>{chapter.title}</option>)}</optgroup> : null)}
               </select>
               {filteredGroups.length > 0 && activeSystem !== '全部' ? <button className="system-redo-button" onClick={redoSystem} title={`清空${activeSystem}系统全部作答，收藏和笔记保留`} aria-label={`重做${activeSystem}系统，清空全部作答`}><Icon name="redo" size={15} />重做{activeSystem}{systemAttemptedGroups ? ` · ${systemAttemptedGroups}` : ''}</button> : null}
+              {selectedChapter && !selectedChapter.unassigned ? <button className="system-redo-button" onClick={redoLesson} title={`清空${selectedChapter.title}整节课作答，收藏和笔记保留`}><Icon name="redo" size={15} />重做本节课</button> : null}
             </div>
           </div>
           {!filteredGroups.length && <div className="empty-state"><div className="empty-state-icon"><Icon name={favoritesOnly ? 'bookmark' : 'search'} size={22} /></div><h1>{favoritesOnly ? `${notebookName}暂无题组` : '当前筛选下没有题组'}</h1><p>{favoritesOnly ? '点击题组右上角的“收藏”后，它会自动进入当前科目与章节的收藏本。' : '请尝试清除搜索词、切换章节或选择其他题型。'}</p><button className="primary-button" onClick={favoritesOnly ? showAllGroupsInChapter : () => { setTopic('全部'); setSearch(''); setTypeFilter('全部题型'); setGroupIndex(0) }}>{favoritesOnly ? '返回本章全部题组' : '显示全部题库'} <Icon name="arrow" size={17} /></button></div>}

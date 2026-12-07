@@ -960,12 +960,14 @@ function renderCard(g){
   if(!sub){
     var answered = g.stems.filter(function(s,i){ return getSel(g,i).length>0; }).length;
     h += '<button class="primary-btn" data-act="submit">提交答案（'+answered+'/'+g.stems.length+'）</button>';
-    h += '<button class="ghost-btn" data-act="clearSel">清空选择</button>';
+    h += '<button class="ghost-btn" data-act="clearSel">清空本组选择</button>';
+    if(state.lecture) h += '<button class="ghost-btn" data-act="redoLecture">重做本节课</button>';
     h += '<span class="foot-hint">快捷键：字母选选项 · ↑↓ 换题 · ←→ 翻组 · Enter 提交</span>';
   } else {
     var rightN = g.stems.filter(function(s,i){ return stemCorrect(g,i); }).length;
     h += '<button class="primary-btn" data-act="next">下一组 →</button>';
     h += '<button class="ghost-btn" data-act="redo">重做本组</button>';
+    if(state.lecture) h += '<button class="ghost-btn" data-act="redoLecture">重做本节课</button>';
     h += '<span class="foot-hint">本组答对 '+rightN+'/'+g.stems.length+' 题</span>';
   }
   h += '</div></div>';
@@ -1066,6 +1068,18 @@ function onAction(e){
     case 'clearSel':
       if(!g) break;
       delete selections[g.id]; save('mm-selections-v2', selections); render(); break;
+    case 'redoLecture':
+      if(!state.lecture || !state.topic) break;
+      var lessonGroups = bySubject[state.subject].filter(function(x){
+        return x.topic === state.topic && (x.lecture||'') === state.lecture;
+      });
+      if(!lessonGroups.length) break;
+      var lessonCount = lessonGroups.filter(function(x){ return !!submitted[x.id] || !!selections[x.id]; }).length;
+      if(!window.confirm('确定重做整节课「'+state.lecture+'」吗？\n将清除本节课 '+lessonGroups.length+' 组题目的作答记录和已提交状态（涉及 '+lessonCount+' 组），但保留收藏和其他课程记录。')) break;
+      lessonGroups.forEach(function(x){ delete submitted[x.id]; delete selections[x.id]; });
+      save('mm-submitted-v2', submitted); save('mm-selections-v2', selections);
+      state.search=''; state.type='全部'; state.favOnly=false; state.index=0; state.activeStem=0;
+      refreshList(); window.scrollTo({top:0}); break;
     case 'prev': if(state.index>0){ state.index--; state.activeStem=0; render(); window.scrollTo({top:0}); } break;
     case 'next': if(state.index<list.length-1){ state.index++; state.activeStem=0; render(); window.scrollTo({top:0}); } break;
   }

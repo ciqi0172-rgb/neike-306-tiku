@@ -5,8 +5,8 @@
     "sourcePages": 8,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 26,
-    "stemCount": 163
+    "groupCount": 22,
+    "stemCount": 139
   },
   "topics": [
     "天天师兄5小时"
@@ -797,6 +797,10 @@
         {
           "key": "H",
           "label": "甲状腺未分化癌"
+        },
+        {
+          "key": "I",
+          "label": "亚甲炎"
         }
       ],
       "stems": [
@@ -863,6 +867,14 @@
           ],
           "answerMode": "单选",
           "explanation": "材料对应未分化癌。"
+        },
+        {
+          "number": 9,
+          "text": "病毒相关、疼痛且可见胶质外溢和异物巨细胞的甲状腺炎是：",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选"
         }
       ]
     },
@@ -1378,6 +1390,14 @@
         {
           "key": "G",
           "label": "上皮-间质转化"
+        },
+        {
+          "key": "H",
+          "label": "椎旁静脉系统"
+        },
+        {
+          "key": "I",
+          "label": "nm23表达下降"
         }
       ],
       "stems": [
@@ -1434,6 +1454,22 @@
           "text": "与波形蛋白、N-钙黏素和纤维连接蛋白增加相关的过程",
           "answer": [
             "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "乳腺癌、前列腺癌、甲状腺癌及肾癌可经何通路转移至脊椎骨？",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "肿瘤演进中，材料列举的表达下降的转移相关分子是：",
+          "answer": [
+            "I"
           ],
           "answerMode": "单选"
         }
@@ -1503,14 +1539,6 @@
         },
         {
           "number": 3,
-          "text": "与病毒、支原体或衣原体相关的肺炎类型",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
           "text": "具有厚壁空洞、广泛纤维化和垂柳影的肺结核类型",
           "answer": [
             "D"
@@ -1518,7 +1546,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 5,
+          "number": 4,
           "text": "起始灶靠近胸膜并可出现肺门淋巴结肿大的肺结核类型",
           "answer": [
             "E"
@@ -1526,7 +1554,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 6,
+          "number": 5,
           "text": "常见于吸入、坠积或术后且一般不累及胸膜的肺炎类型",
           "answer": [
             "F"
@@ -1534,7 +1562,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 7,
+          "number": 6,
           "text": "慢性左心衰和慢性肺淤血相关的肺组织改变",
           "answer": [
             "G"
@@ -1586,6 +1614,14 @@
         {
           "key": "G",
           "label": "Budd-Chiari综合征"
+        },
+        {
+          "key": "H",
+          "label": "A型胃炎"
+        },
+        {
+          "key": "I",
+          "label": "胃溃疡底部小动脉增殖性内膜炎"
         }
       ],
       "stems": [
@@ -1642,6 +1678,22 @@
           "text": "肝静脉和/或下腔静脉阻塞相关的肝淤血病因",
           "answer": [
             "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "壁细胞和内因子抗体、好发胃体胃底并可伴恶性贫血的胃炎类型是：",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "导致胃溃疡不易愈合的血管改变是：",
+          "answer": [
+            "I"
           ],
           "answerMode": "单选"
         }
@@ -1762,6 +1814,14 @@
         {
           "key": "G",
           "label": "EBV相关肿瘤"
+        },
+        {
+          "key": "H",
+          "label": "尘细胞"
+        },
+        {
+          "key": "I",
+          "label": "狼疮LE细胞"
         }
       ],
       "stems": [
@@ -1818,6 +1878,22 @@
           "text": "可与鼻咽癌、经典霍奇金淋巴瘤及Burkitt淋巴瘤相关的病毒",
           "answer": [
             "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "巨噬细胞吞噬SiO₂后形成的细胞是：",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "吞噬苏木素小体、由巨噬细胞与中性粒细胞参与形成的细胞是：",
+          "answer": [
+            "I"
           ],
           "answerMode": "单选"
         }
@@ -1932,110 +2008,9 @@
       ]
     },
     {
-      "id": "ttsx-path-g22",
-      "topic": "天天师兄5小时",
-      "title": "肿瘤标志与转移补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "肿瘤标志与转移补充",
-      "sourcePage": "第3页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "Ki-67"
-        },
-        {
-          "key": "B",
-          "label": "碱性磷酸酶ALP"
-        },
-        {
-          "key": "C",
-          "label": "MSH/MLH"
-        },
-        {
-          "key": "D",
-          "label": "Krukenberg瘤"
-        },
-        {
-          "key": "E",
-          "label": "椎旁静脉系统"
-        },
-        {
-          "key": "F",
-          "label": "钙黏素CAM下降"
-        },
-        {
-          "key": "G",
-          "label": "nm23下降"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "反映肿瘤细胞增殖活性的标志是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "可在成骨性病变、无性细胞瘤或胆道梗阻时升高的酶是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "与遗传性非息肉病性大肠癌相关的错配修复基因是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "胃肠道黏液癌尤其胃印戒细胞癌种植至双侧卵巢形成的是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "乳腺癌、前列腺癌、甲状腺癌及肾癌可经何通路转移至脊椎骨？",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "肿瘤侵袭转移时，哪种细胞黏附分子表达下降？",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "肿瘤演进中材料列举的、表达下降的转移相关分子是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
       "id": "ttsx-path-g23",
       "topic": "天天师兄5小时",
-      "title": "肺部肿瘤与高血压病理补充",
+      "title": "肺气肿与心血管病理补充",
       "kindLabel": "B型题",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
@@ -2047,390 +2022,63 @@
       "options": [
         {
           "key": "A",
-          "label": "小细胞肺癌"
-        },
-        {
-          "key": "B",
-          "label": "细支气管肺泡癌"
-        },
-        {
-          "key": "C",
           "label": "急进型高血压"
         },
         {
-          "key": "D",
+          "key": "B",
           "label": "基底节/内囊"
         },
         {
-          "key": "E",
+          "key": "C",
           "label": "腹主动脉"
         },
         {
-          "key": "F",
+          "key": "D",
           "label": "McCallum斑"
         },
         {
-          "key": "G",
+          "key": "E",
           "label": "肺气肿腺泡周围型"
         }
       ],
       "stems": [
         {
           "number": 1,
-          "text": "燕麦细胞、假菊形团、恶性度高且对放化疗敏感的肺癌是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "可呈肺炎样外观的原位腺癌类型是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
           "text": "可出现坏死性细动脉炎及洋葱皮样小动脉硬化的是：",
           "answer": [
-            "C"
+            "A"
           ],
           "answerMode": "单选"
         },
         {
-          "number": 4,
+          "number": 2,
           "text": "缓进型高血压脑出血好发部位是：",
           "answer": [
-            "D"
+            "B"
           ],
           "answerMode": "单选"
         },
         {
-          "number": 5,
+          "number": 3,
           "text": "主动脉粥样硬化最严重的部位是：",
           "answer": [
-            "E"
+            "C"
           ],
           "answerMode": "单选"
         },
         {
-          "number": 6,
+          "number": 4,
           "text": "风湿性心内膜炎左心房后壁灶状增厚称为：",
           "answer": [
-            "F"
+            "D"
           ],
           "answerMode": "单选"
         },
         {
-          "number": 7,
+          "number": 5,
           "text": "又称隔旁型的肺气肿类型是：",
           "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g24",
-      "topic": "天天师兄5小时",
-      "title": "肝病、胃病与结肠癌形态补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "肝病、胃病与结肠癌形态补充",
-      "sourcePage": "第4-5页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "A型胃炎"
-        },
-        {
-          "key": "B",
-          "label": "胃溃疡底部小动脉增殖性内膜炎"
-        },
-        {
-          "key": "C",
-          "label": "亚急性重型肝炎"
-        },
-        {
-          "key": "D",
-          "label": "Budd-Chiari综合征"
-        },
-        {
-          "key": "E",
-          "label": "溃疡型大肠癌"
-        },
-        {
-          "key": "F",
-          "label": "浸润型大肠癌"
-        },
-        {
-          "key": "G",
-          "label": "息肉/隆起型大肠癌"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "壁细胞和内因子抗体阳性、好发胃体胃底且可伴恶性贫血的是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "使胃溃疡不易愈合的血管改变是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "可出现肝缩小、网状支架塌陷、亚大块坏死和结节状再生的肝炎类型是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "肝静脉和/或下腔静脉阻塞相关的肝淤血病因是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "大肠癌中最多见的形态类型是：",
-          "answer": [
             "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "多见于左侧结肠、肠梗阻和便血较常见的形态类型是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "多见于右侧结肠、可出现腹部肿块及全身症状的形态类型是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g25",
-      "topic": "天天师兄5小时",
-      "title": "感染病理与巨噬细胞相关病变补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "感染病理与巨噬细胞相关病变补充",
-      "sourcePage": "第7-8页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "Hoeppli现象"
-        },
-        {
-          "key": "B",
-          "label": "Charcot-Leyden结晶"
-        },
-        {
-          "key": "C",
-          "label": "三期梅毒"
-        },
-        {
-          "key": "D",
-          "label": "HPV"
-        },
-        {
-          "key": "E",
-          "label": "EB病毒EBV"
-        },
-        {
-          "key": "F",
-          "label": "尘细胞"
-        },
-        {
-          "key": "G",
-          "label": "狼疮LE细胞"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "急性血吸虫虫卵结节中的放射状火焰样嗜酸性棒状物称为：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "急性虫卵结节可见的结晶是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "传染性最小、可出现树胶样肿和主动脉病变的梅毒阶段是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "与尖锐湿疣及挖空细胞相关的病原体是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "与鼻咽癌、经典型霍奇金淋巴瘤及Burkitt淋巴瘤相关的病毒是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "巨噬细胞吞噬SiO₂后形成的细胞是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "吞噬苏木素小体、由巨噬细胞与中性粒细胞参与形成的细胞是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g26",
-      "topic": "天天师兄5小时",
-      "title": "淋巴瘤、甲状腺癌与妇科病变补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "淋巴瘤、甲状腺癌与妇科病变补充",
-      "sourcePage": "第6-7页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "结节硬化型HL"
-        },
-        {
-          "key": "B",
-          "label": "MALT淋巴瘤"
-        },
-        {
-          "key": "C",
-          "label": "蕈样肉芽肿病"
-        },
-        {
-          "key": "D",
-          "label": "甲状腺乳头癌"
-        },
-        {
-          "key": "E",
-          "label": "甲状腺滤泡癌"
-        },
-        {
-          "key": "F",
-          "label": "甲状腺髓样癌"
-        },
-        {
-          "key": "G",
-          "label": "p16"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "经典型霍奇金淋巴瘤中发病率最高、可见陷窝细胞及纵隔肿块的是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "B细胞来源、CD20/79a阳性且常与Hp胃炎相关的淋巴瘤是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "脑回状细胞核、Pautrier微脓肿相关的皮肤T细胞淋巴瘤是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "最常见、可见砂粒体、核沟和核内假包涵体的甲状腺癌是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "早期易血道转移、需与滤泡瘤鉴别的甲状腺癌是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "来源于滤泡旁细胞、可分泌降钙素的甲状腺癌是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "与高危型HPV相关的宫颈高级别鳞状上皮内病变标志是：",
-          "answer": [
-            "G"
           ],
           "answerMode": "单选"
         }

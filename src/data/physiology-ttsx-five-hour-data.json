@@ -5,8 +5,8 @@
     "sourcePages": 14,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 21,
-    "stemCount": 117
+    "groupCount": 27,
+    "stemCount": 159
   },
   "topics": [
     "天天师兄5小时"
@@ -1821,6 +1821,612 @@
       "answerSourceLabel": "材料原文",
       "supplement": true,
       "hideSource": false
+    },
+    {
+      "id": "ttsx-phys-g22",
+      "topic": "天天师兄5小时",
+      "title": "第二信使、酸碱与红细胞补充",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "第二信使、酸碱与红细胞补充",
+      "sourcePage": "第3页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "cAMP"
+        },
+        {
+          "key": "B",
+          "label": "IP3"
+        },
+        {
+          "key": "C",
+          "label": "PIP3"
+        },
+        {
+          "key": "D",
+          "label": "SH2/PTB结构域"
+        },
+        {
+          "key": "E",
+          "label": "NH₄⁺/NH₃排泌"
+        },
+        {
+          "key": "F",
+          "label": "双凹圆盘形态"
+        },
+        {
+          "key": "G",
+          "label": "EPO"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "GPCR相关通路中，常见的环核苷酸类第二信使之一是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "GPCR通路中，由磷脂酰肌醇途径产生的第二信使之一是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "PI3K/AKT通路中作为第二信使的分子是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "识别磷酸化酪氨酸的结构域组合是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "慢性酸中毒时，材料强调维持酸碱平衡的关键排泌形式是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "红细胞可塑变形性最重要的形态基础是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "缺氧经HIF途径促进表达、抑制晚期红系祖细胞凋亡的因子是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g23",
+      "topic": "天天师兄5小时",
+      "title": "心肌电活动与冠脉调节补充",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "心肌电活动与冠脉调节补充",
+      "sourcePage": "第4-6页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "维拉帕米"
+        },
+        {
+          "key": "B",
+          "label": "利多卡因"
+        },
+        {
+          "key": "C",
+          "label": "高钙血症"
+        },
+        {
+          "key": "D",
+          "label": "血液黏度"
+        },
+        {
+          "key": "E",
+          "label": "血管长度"
+        },
+        {
+          "key": "F",
+          "label": "舒张早期"
+        },
+        {
+          "key": "G",
+          "label": "颈动脉窦压力下降"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "材料列举的可缩短动作电位时程的Ⅳ类抗心律失常药是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "材料列举的可缩短动作电位时程的ⅠB类抗心律失常药是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "哪种血液离子变化可缩短心肌动作电位时程？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "血流阻力与哪一血液因素呈正比？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "血流阻力与哪一血管参数呈正比？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "冠脉血流在心动周期中的哪个阶段可急剧增加并在早期达峰？",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "夹闭颈总动脉后，首先发生的窦部压力变化是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g24",
+      "topic": "天天师兄5小时",
+      "title": "肾小球滤过与清除率补充",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "肾小球滤过与清除率补充",
+      "sourcePage": "第8-9页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "血浆毛细血管胶渗压"
+        },
+        {
+          "key": "B",
+          "label": "肾小囊囊内压"
+        },
+        {
+          "key": "C",
+          "label": "滤过分数下降"
+        },
+        {
+          "key": "D",
+          "label": "对氨基马尿酸"
+        },
+        {
+          "key": "E",
+          "label": "菊粉"
+        },
+        {
+          "key": "F",
+          "label": "内生肌酐"
+        },
+        {
+          "key": "G",
+          "label": "氢氯噻嗪"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "沿肾小球毛细血管流动时逐渐增大、限制滤过的力量是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "参与有效滤过压计算、与毛细血管血压相减的另一压力是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "肾小球肾炎时，材料指出滤过分数的变化是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "材料列举的、用于代表肾血浆流量的清除率物质之一是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "测量GFR时更准确的清除率物质是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "临床上更常用来估算GFR的物质是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "抑制远曲小管Na-Cl转运的利尿剂是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g25",
+      "topic": "天天师兄5小时",
+      "title": "视觉听觉与轴浆运输补充",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "视觉听觉与轴浆运输补充",
+      "sourcePage": "第9-11页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "睫状肌收缩"
+        },
+        {
+          "key": "B",
+          "label": "虹膜环形肌收缩"
+        },
+        {
+          "key": "C",
+          "label": "视锥细胞"
+        },
+        {
+          "key": "D",
+          "label": "视紫红质迅速分解"
+        },
+        {
+          "key": "E",
+          "label": "外毛细胞快蛋白"
+        },
+        {
+          "key": "F",
+          "label": "动力蛋白"
+        },
+        {
+          "key": "G",
+          "label": "驱动蛋白"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "看近物时使晶状体变凸、折光能力增强的机制是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "近反射中使双侧瞳孔缩小的肌肉活动是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "三种视色素、主要分布于视网膜中央且分辨力高的感光细胞是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "明适应初期产生耀眼感，与哪种视觉色素变化有关？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "外毛细胞改变长度、增强基底膜运动所依靠的蛋白是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "神经营养因子、病毒和破伤风毒素逆向轴浆运输依靠：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "囊泡、线粒体等膜状细胞器顺向快速运输依靠：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g26",
+      "topic": "天天师兄5小时",
+      "title": "运动控制与学习记忆补充",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "运动控制与学习记忆补充",
+      "sourcePage": "第10-12页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "Aβ纤维"
+        },
+        {
+          "key": "B",
+          "label": "肌梭"
+        },
+        {
+          "key": "C",
+          "label": "腱器官"
+        },
+        {
+          "key": "D",
+          "label": "海马"
+        },
+        {
+          "key": "E",
+          "label": "长时程增强/压抑"
+        },
+        {
+          "key": "F",
+          "label": "前庭小脑"
+        },
+        {
+          "key": "G",
+          "label": "脊髓小脑"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "触压觉传导可涉及的粗有髓感觉纤维类型是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "牵张反射的感受器是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "反牵张反射的感受器是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "长时程记忆依赖的脑区之一是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "各种形式学习记忆的重要突触效能基础包括：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "损伤后可出现平衡障碍和位置性眼震颤的小脑部分是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "损伤后可出现共济失调和意向性震颤的小脑部分是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g27",
+      "topic": "天天师兄5小时",
+      "title": "甲状腺、钙代谢与生殖激素补充",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "甲状腺、钙代谢与生殖激素补充",
+      "sourcePage": "第12-14页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "甲状腺激素"
+        },
+        {
+          "key": "B",
+          "label": "PTH"
+        },
+        {
+          "key": "C",
+          "label": "钙三醇"
+        },
+        {
+          "key": "D",
+          "label": "雌激素"
+        },
+        {
+          "key": "E",
+          "label": "孕激素"
+        },
+        {
+          "key": "F",
+          "label": "LH"
+        },
+        {
+          "key": "G",
+          "label": "FSH"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "可增加心肌和神经细胞β受体数量及亲和力、维持儿茶酚胺敏感性的激素是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "大剂量持续使用可延迟促进破骨细胞、小剂量间歇使用可促进成骨的激素是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "缺乏可导致儿童佝偻病、成人骨软化症的活性维生素D形式是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "与FSH协同促进卵泡发育并参与优势卵泡选择的是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "可降低子宫平滑肌活动、使宫颈黏液减少且黏稠的激素是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "促进内膜细胞胆固醇转化并维持生精的激素是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "促进颗粒细胞芳香化酶作用并启动生精的激素是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ]
     }
   ]
 }

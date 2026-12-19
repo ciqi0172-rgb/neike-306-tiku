@@ -110,31 +110,35 @@ const CONTENT_LOADERS = {
     }), reviewedEvidence, remainingEvidence)
   },
   pathology: async () => {
-    const [content, homework, exam, reviewedEvidence] = await Promise.all([
+    const [content, homework, exam, reviewedEvidence, ttsxFiveHour] = await Promise.all([
       loadJson(() => import('./data/pathology-data.json')),
       loadJson(() => import('./data/pathology-teacher-supplement.json')),
       loadJson(() => import('./data/pathology-stage-exam-data.json')),
       loadJson(() => import('./data/pathology-reviewed-lecture-evidence.json')),
+      loadJson(() => import('./data/pathology-ttsx-five-hour-data.json')),
     ])
-    return applyReviewedEvidence(appendSupplement({
+    const combined = appendSupplement({
       ...content,
-      topics: unique([...content.topics.filter((topic) => topic !== '综合'), ...exam.topics, '综合']),
+      topics: unique([...content.topics.filter((topic) => topic !== '综合'), ...exam.topics, '天天师兄5小时', '综合']),
     }, {
-      groups: [...homework.groups, ...exam.groups],
-      pages: [...homework.pages, ...exam.pages],
-    }), reviewedEvidence)
+      groups: [...homework.groups, ...exam.groups, ...ttsxFiveHour.groups],
+      pages: [...homework.pages, ...exam.pages, ...ttsxFiveHour.pages],
+    })
+    return applyReviewedEvidence(combined, reviewedEvidence)
   },
   physiology: async () => {
-    const [content, supplement, exam, endocrineSummary] = await Promise.all([
+    const [content, supplement, exam, endocrineSummary, ttsxFiveHour] = await Promise.all([
       loadJson(() => import('./data/physiology-data.json')),
       loadJson(() => import('./data/physiology-teacher-supplement.json')),
       loadJson(() => import('./data/physiology-stage-exam-data.json')),
       loadJson(() => import('./data/physiology-endocrine-summary-data.json')),
+      loadJson(() => import('./data/physiology-ttsx-five-hour-data.json')),
     ])
-    return appendSupplement(content, {
-      groups: [...supplement.groups, ...exam.groups, ...endocrineSummary.groups],
-      pages: [...supplement.pages, ...exam.pages, ...endocrineSummary.pages],
+    const combined = appendSupplement(content, {
+      groups: [...supplement.groups, ...exam.groups, ...endocrineSummary.groups, ...ttsxFiveHour.groups],
+      pages: [...supplement.pages, ...exam.pages, ...endocrineSummary.pages, ...ttsxFiveHour.pages],
     })
+    return { ...combined, topics: unique([...combined.topics, '天天师兄5小时']) }
   },
   surgery: async () => {
     const [surgeryContent, surgeryFractureContent, surgeryDeformityContent, surgeryChronicInjuryContent, surgeryOrthoMixedContent, surgeryOrthoInfectionContent, surgeryNonpurulentArthritisContent, surgeryBoneTumorContent, surgeryTrunkSpineContent, surgeryDegenerativeSpineContent, surgeryLimbFractureContent, surgeryGeneralContent, surgeryGeneralCoreContent, surgeryGeneralLateContent, surgeryTeacherContent, surgeryExamContent, surgeryPractitionerContent, updatedEvidence] = await Promise.all([

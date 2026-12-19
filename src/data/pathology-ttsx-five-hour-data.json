@@ -5,8 +5,8 @@
     "sourcePages": 8,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 18,
-    "stemCount": 69
+    "groupCount": 17,
+    "stemCount": 64
   },
   "topics": [
     "天天师兄5小时"
@@ -314,11 +314,11 @@
     {
       "id": "ttsx-path-g05",
       "topic": "天天师兄5小时",
-      "title": "淋巴瘤与甲状腺癌",
+      "title": "淋巴瘤组织学线索",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "淋巴瘤与甲状腺癌",
+      "sourceSection": "淋巴瘤组织学线索",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -440,79 +440,6 @@
     {
       "id": "ttsx-path-g06",
       "topic": "天天师兄5小时",
-      "title": "妇科肿瘤与乳腺癌",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "妇科肿瘤与乳腺癌",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "良性葡萄胎"
-        },
-        {
-          "key": "B",
-          "label": "侵袭性葡萄胎"
-        },
-        {
-          "key": "C",
-          "label": "绒毛膜癌"
-        },
-        {
-          "key": "D",
-          "label": "粒层细胞瘤"
-        },
-        {
-          "key": "E",
-          "label": "内胚窦瘤/卵黄囊瘤"
-        },
-        {
-          "key": "F",
-          "label": "浸润性小叶癌"
-        },
-        {
-          "key": "G",
-          "label": "雌激素暴露时间延长"
-        }
-      ],
-      "stems": [
-        {
-          "text": "有水泡状绒毛但不侵犯肌层的疾病是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应良性葡萄胎。",
-          "number": 1
-        },
-        {
-          "text": "有水泡状绒毛并侵犯肌层和/或血管的疾病是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应侵袭性葡萄胎。",
-          "number": 2
-        },
-        {
-          "text": "无水泡状绒毛，可血道转移，原发灶切除后转移灶可自行消退的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应绒毛膜癌。",
-          "number": 3
-        }
-      ],
-      "sourcePage": "第6-7页",
-      "questionStyle": "横向对照"
-    },
-    {
-      "id": "ttsx-path-g07",
-      "topic": "天天师兄5小时",
       "title": "肾小球免疫荧光与肾外观",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
@@ -607,7 +534,7 @@
       "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-path-g08",
+      "id": "ttsx-path-g07",
       "topic": "天天师兄5小时",
       "title": "心血管病理与高血压",
       "kindLabel": "B型题/单选混合",
@@ -690,7 +617,7 @@
       "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g09",
+      "id": "ttsx-path-g08",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "肿瘤总论",
@@ -791,7 +718,7 @@
       "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g10",
+      "id": "ttsx-path-g09",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "呼吸系统",
@@ -851,14 +778,6 @@
         },
         {
           "number": 2,
-          "text": "慢性左心衰和慢性肺淤血相关的肺组织改变",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
           "text": "小细胞肺癌的细胞形态特征之一是：",
           "answer": [
             "H"
@@ -866,7 +785,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 4,
+          "number": 3,
           "text": "小细胞肺癌可见的组织结构之一是：",
           "answer": [
             "I"
@@ -874,7 +793,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 5,
+          "number": 4,
           "text": "材料列举的肺部特殊腺癌类型之一是：",
           "answer": [
             "J"
@@ -892,7 +811,7 @@
       "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g11",
+      "id": "ttsx-path-g10",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "消化系统",
@@ -1005,7 +924,7 @@
       "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-path-g12",
+      "id": "ttsx-path-g11",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "生殖系统",
@@ -1070,7 +989,7 @@
       "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g13",
+      "id": "ttsx-path-g12",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "感染性疾病",
@@ -1175,7 +1094,7 @@
       "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g14",
+      "id": "ttsx-path-g13",
       "topic": "天天师兄5小时",
       "title": "修复、血栓栓塞与梗死补充",
       "kindLabel": "B型题",
@@ -1237,7 +1156,7 @@
       "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g15",
+      "id": "ttsx-path-g14",
       "topic": "天天师兄5小时",
       "title": "肿瘤演进与分子机制补充",
       "kindLabel": "B型题",
@@ -1323,7 +1242,7 @@
       "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g16",
+      "id": "ttsx-path-g15",
       "topic": "天天师兄5小时",
       "title": "肝病、胃癌与肾病形态补充",
       "kindLabel": "B型题",
@@ -1385,69 +1304,7 @@
       "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g17",
-      "topic": "天天师兄5小时",
-      "title": "感染性疾病与特殊细胞补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "感染性疾病与特殊细胞补充",
-      "sourcePage": "第7-8页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "EB病毒"
-        },
-        {
-          "key": "B",
-          "label": "HPV"
-        },
-        {
-          "key": "C",
-          "label": "肺泡腔心衰细胞"
-        },
-        {
-          "key": "D",
-          "label": "含铁血黄素"
-        },
-        {
-          "key": "E",
-          "label": "噬神经现象"
-        },
-        {
-          "key": "F",
-          "label": "筛状软化灶"
-        },
-        {
-          "key": "G",
-          "label": "慢性纤维空洞型肺结核"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "慢性左心衰、慢性肺淤血时肺泡腔内可见的细胞是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "巨噬细胞降解血红蛋白后可形成的色素是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        }
-      ],
-      "questionStyle": "线索链"
-    },
-    {
-      "id": "ttsx-path-g18",
+      "id": "ttsx-path-g16",
       "topic": "天天师兄5小时",
       "title": "APUD肿瘤与脂纹细胞补充",
       "kindLabel": "B型题",
@@ -1516,6 +1373,52 @@
         }
       ],
       "questionStyle": "横向对照"
+    },
+    {
+      "id": "ttsx-path-g17",
+      "topic": "天天师兄5小时",
+      "title": "癌前病变跨器官映射",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "癌前病变跨器官映射",
+      "sourcePage": "第4页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "横向对照",
+      "options": [
+        {
+          "key": "A",
+          "label": "Barrett食管"
+        },
+        {
+          "key": "B",
+          "label": "食管腺癌"
+        },
+        {
+          "key": "C",
+          "label": "食管鳞癌"
+        },
+        {
+          "key": "D",
+          "label": "大肠腺瘤"
+        },
+        {
+          "key": "E",
+          "label": "胃淋巴瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "食管下段鳞状上皮被柱状上皮替代后，最应联想到的癌变方向是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        }
+      ]
     }
   ]
 }

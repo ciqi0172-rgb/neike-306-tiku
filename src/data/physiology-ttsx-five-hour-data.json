@@ -5,8 +5,8 @@
     "sourcePages": 14,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 27,
-    "stemCount": 159
+    "groupCount": 25,
+    "stemCount": 145
   },
   "topics": [
     "天天师兄5小时"
@@ -1650,6 +1650,22 @@
         {
           "key": "G",
           "label": "脊髓小脑"
+        },
+        {
+          "key": "H",
+          "label": "动力蛋白"
+        },
+        {
+          "key": "I",
+          "label": "驱动蛋白"
+        },
+        {
+          "key": "J",
+          "label": "海马"
+        },
+        {
+          "key": "K",
+          "label": "长时程增强/压抑"
         }
       ],
       "stems": [
@@ -1679,14 +1695,6 @@
         },
         {
           "number": 4,
-          "text": "脊髓横断面以下反射暂时减退或消失的状态",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
           "text": "提示病变侵犯脑干、由牵张反射过强导致肌张力增加的状态",
           "answer": [
             "E"
@@ -1694,7 +1702,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 6,
+          "number": 5,
           "text": "受损可导致平衡障碍、位置性眼震颤的小脑部分",
           "answer": [
             "F"
@@ -1702,10 +1710,42 @@
           "answerMode": "单选"
         },
         {
-          "number": 7,
+          "number": 6,
           "text": "受损可出现共济失调、意向性震颤的小脑部分",
           "answer": [
             "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "神经营养因子、病毒及破伤风毒素的逆向轴浆运输依靠：",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "囊泡、线粒体等膜状细胞器顺向快速运输依靠：",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "长时程记忆依赖的脑区之一是：",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 10,
+          "text": "各种形式学习记忆的重要突触效能基础包括：",
+          "answer": [
+            "K"
           ],
           "answerMode": "单选"
         }
@@ -2060,10 +2100,6 @@
         {
           "key": "F",
           "label": "内生肌酐"
-        },
-        {
-          "key": "G",
-          "label": "氢氯噻嗪"
         }
       ],
       "stems": [
@@ -2114,227 +2150,17 @@
             "F"
           ],
           "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "抑制远曲小管Na-Cl转运的利尿剂是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g25",
-      "topic": "天天师兄5小时",
-      "title": "视觉听觉与轴浆运输补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "视觉听觉与轴浆运输补充",
-      "sourcePage": "第9-11页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "睫状肌收缩"
-        },
-        {
-          "key": "B",
-          "label": "虹膜环形肌收缩"
-        },
-        {
-          "key": "C",
-          "label": "视锥细胞"
-        },
-        {
-          "key": "D",
-          "label": "视紫红质迅速分解"
-        },
-        {
-          "key": "E",
-          "label": "外毛细胞快蛋白"
-        },
-        {
-          "key": "F",
-          "label": "动力蛋白"
-        },
-        {
-          "key": "G",
-          "label": "驱动蛋白"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "看近物时使晶状体变凸、折光能力增强的机制是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "近反射中使双侧瞳孔缩小的肌肉活动是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "三种视色素、主要分布于视网膜中央且分辨力高的感光细胞是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "明适应初期产生耀眼感，与哪种视觉色素变化有关？",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "外毛细胞改变长度、增强基底膜运动所依靠的蛋白是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "神经营养因子、病毒和破伤风毒素逆向轴浆运输依靠：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "囊泡、线粒体等膜状细胞器顺向快速运输依靠：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g26",
-      "topic": "天天师兄5小时",
-      "title": "运动控制与学习记忆补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "运动控制与学习记忆补充",
-      "sourcePage": "第10-12页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "Aβ纤维"
-        },
-        {
-          "key": "B",
-          "label": "肌梭"
-        },
-        {
-          "key": "C",
-          "label": "腱器官"
-        },
-        {
-          "key": "D",
-          "label": "海马"
-        },
-        {
-          "key": "E",
-          "label": "长时程增强/压抑"
-        },
-        {
-          "key": "F",
-          "label": "前庭小脑"
-        },
-        {
-          "key": "G",
-          "label": "脊髓小脑"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "触压觉传导可涉及的粗有髓感觉纤维类型是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "牵张反射的感受器是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "反牵张反射的感受器是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "长时程记忆依赖的脑区之一是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "各种形式学习记忆的重要突触效能基础包括：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "损伤后可出现平衡障碍和位置性眼震颤的小脑部分是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "损伤后可出现共济失调和意向性震颤的小脑部分是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
         }
       ]
     },
     {
       "id": "ttsx-phys-g27",
       "topic": "天天师兄5小时",
-      "title": "甲状腺、钙代谢与生殖激素补充",
+      "title": "钙代谢与孕激素作用补充",
       "kindLabel": "B型题",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "甲状腺、钙代谢与生殖激素补充",
+      "sourceSection": "钙代谢与孕激素作用补充",
       "sourcePage": "第12-14页",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
@@ -2342,37 +2168,29 @@
       "options": [
         {
           "key": "A",
-          "label": "甲状腺激素"
+          "label": "PTH大剂量持续使用"
         },
         {
           "key": "B",
-          "label": "PTH"
-        },
-        {
-          "key": "C",
           "label": "钙三醇"
         },
         {
+          "key": "C",
+          "label": "甲状腺激素"
+        },
+        {
           "key": "D",
-          "label": "雌激素"
+          "label": "孕激素促进乳房腺泡发育"
         },
         {
           "key": "E",
-          "label": "孕激素"
-        },
-        {
-          "key": "F",
-          "label": "LH"
-        },
-        {
-          "key": "G",
-          "label": "FSH"
+          "label": "孕激素升高基础体温"
         }
       ],
       "stems": [
         {
           "number": 1,
-          "text": "可增加心肌和神经细胞β受体数量及亲和力、维持儿茶酚胺敏感性的激素是：",
+          "text": "可延迟促进破骨细胞、使骨钙释放入细胞外液的用法是：",
           "answer": [
             "A"
           ],
@@ -2380,7 +2198,7 @@
         },
         {
           "number": 2,
-          "text": "大剂量持续使用可延迟促进破骨细胞、小剂量间歇使用可促进成骨的激素是：",
+          "text": "缺乏可导致儿童佝偻病及成人骨软化症的活性维生素D形式是：",
           "answer": [
             "B"
           ],
@@ -2388,7 +2206,7 @@
         },
         {
           "number": 3,
-          "text": "缺乏可导致儿童佝偻病、成人骨软化症的活性维生素D形式是：",
+          "text": "可提高基础代谢率和产热、增加心肌及神经对儿茶酚胺敏感性的激素是：",
           "answer": [
             "C"
           ],
@@ -2396,7 +2214,7 @@
         },
         {
           "number": 4,
-          "text": "与FSH协同促进卵泡发育并参与优势卵泡选择的是：",
+          "text": "孕激素促进乳房哪一结构发育？",
           "answer": [
             "D"
           ],
@@ -2404,25 +2222,9 @@
         },
         {
           "number": 5,
-          "text": "可降低子宫平滑肌活动、使宫颈黏液减少且黏稠的激素是：",
+          "text": "基础体温双相变化可用于判断排卵，升温阶段与哪种激素作用相关？",
           "answer": [
             "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "促进内膜细胞胆固醇转化并维持生精的激素是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "促进颗粒细胞芳香化酶作用并启动生精的激素是：",
-          "answer": [
-            "G"
           ],
           "answerMode": "单选"
         }

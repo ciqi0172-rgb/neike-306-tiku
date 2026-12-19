@@ -5,8 +5,8 @@
     "sourcePages": 14,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 30,
-    "stemCount": 195
+    "groupCount": 15,
+    "stemCount": 43
   },
   "topics": [
     "天天师兄5小时"
@@ -21,7 +21,7 @@
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "调节方式与自身调节",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -69,22 +69,13 @@
       ],
       "stems": [
         {
-          "text": "避免负反馈滞后及矫枉过正波动的调节方式是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出前馈可避免负反馈调节的滞后和矫枉过正产生的波动。",
-          "number": 1
-        },
-        {
           "text": "肾血流量和肾小球滤过率相对稳定时，肾动脉压的范围是：",
           "answer": [
             "I"
           ],
           "answerMode": "单选",
           "explanation": "材料给出的范围为70–180。",
-          "number": 2
+          "number": 1
         },
         {
           "text": "脑血流量相对稳定时，脑动脉压的范围是：",
@@ -93,45 +84,11 @@
           ],
           "answerMode": "单选",
           "explanation": "材料给出的范围为60–140。",
-          "number": 3
-        },
-        {
-          "text": "致密斑参与的调节是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "管球反馈对应远曲小管致密斑。",
-          "number": 4
-        },
-        {
-          "text": "近端小管的定比重吸收称为：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料将球管平衡标注为定比重吸收，部位为近端小管。",
-          "number": 5
-        },
-        {
-          "text": "一定范围内前负荷增加导致搏出量增加，属于：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选",
-          "explanation": "异长调节即Frank-Starling机制。",
-          "number": 6
-        },
-        {
-          "text": "血碘过高使甲状腺激素合成和释放下降，属于：",
-          "answer": [
-            "H"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料称碘阻滞效应（Wolf-Chaikoff）。",
-          "number": 7
+          "number": 2
         }
-      ]
+      ],
+      "sourcePage": "第1页",
+      "questionStyle": "横向对照"
     },
     {
       "id": "ttsx-phys-g02",
@@ -140,7 +97,7 @@
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "膜电活动与兴奋性",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -192,856 +149,19 @@
           "answerMode": "单选",
           "explanation": "材料指出给TEA后只有内向电流。",
           "number": 2
-        },
-        {
-          "text": "决定最高放电频率的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料明确指出绝对不应期决定最高放电频率。",
-          "number": 3
-        },
-        {
-          "text": "动作电位后膜电位短暂低于静息水平时，兴奋性降低的主要原因是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "电压门控K通道未完全关闭，K外流增加，膜电位更负且离阈电位更远。",
-          "number": 4
-        },
-        {
-          "text": "衡量兴奋性高低的指标是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料区分阈强度与达到阈电位：前者衡量兴奋性，后者是产生动作电位的关键。",
-          "number": 5
-        },
-        {
-          "text": "细胞外钙离子浓度下降会怎样影响兴奋性？",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "阈电位与膜电位距离变近，兴奋性升高。",
-          "number": 6
-        },
-        {
-          "text": "哪种条件可使静息电位、动作电位幅度及Na内流驱动力下降？",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出静息电位、动作电位幅度及Na内流驱动力下降，钠泵和K电导上升，Na电导下降。",
-          "number": 7
         }
-      ]
+      ],
+      "sourcePage": "第1-2页",
+      "questionStyle": "横向对照"
     },
     {
       "id": "ttsx-phys-g03",
-      "topic": "天天师兄5小时",
-      "title": "骨骼肌与心室肌收缩",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "骨骼肌L型钙通道变构"
-        },
-        {
-          "key": "B",
-          "label": "心室肌细胞外Ca内流"
-        },
-        {
-          "key": "C",
-          "label": "暗带长度不变"
-        },
-        {
-          "key": "D",
-          "label": "明带和H带缩短"
-        },
-        {
-          "key": "E",
-          "label": "平台期及有效不应期延长"
-        }
-      ],
-      "stems": [
-        {
-          "text": "骨骼肌兴奋-收缩耦联中，L型钙通道变构后激活：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料称其为拔塞样效应，继而激活终池RYR受体。",
-          "number": 1
-        },
-        {
-          "text": "心室肌终池释放Ca的触发因素是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "L型钙通道开放后细胞外Ca内流，继而激活RYR受体。",
-          "number": 2
-        },
-        {
-          "text": "肌节收缩时保持不变的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出暗带不变，明带和H带缩短。",
-          "number": 3
-        },
-        {
-          "text": "心室肌有效不应期长、持续至复极化-60mV，与哪项有关？",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出平台期使通道失活时间长、有效不应期长。",
-          "number": 4
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g04",
-      "topic": "天天师兄5小时",
-      "title": "受体与信号转导通路",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "核受体"
-        },
-        {
-          "key": "B",
-          "label": "离子通道型受体"
-        },
-        {
-          "key": "C",
-          "label": "G蛋白耦联受体"
-        },
-        {
-          "key": "D",
-          "label": "酪氨酸激酶受体"
-        },
-        {
-          "key": "E",
-          "label": "酪氨酸激酶结合型受体"
-        },
-        {
-          "key": "F",
-          "label": "丝苏氨酸激酶受体"
-        },
-        {
-          "key": "G",
-          "label": "鸟苷酸环化酶受体"
-        }
-      ],
-      "stems": [
-        {
-          "text": "醛固酮、糖皮质激素、性激素及甲状腺激素对应：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料将这些配体归入核受体。",
-          "number": 1
-        },
-        {
-          "text": "谷氨酸、甘氨酸、N型ACh受体配体归属：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "这些配体列于离子通道型受体。",
-          "number": 2
-        },
-        {
-          "text": "生长因子和胰岛素的受体类型是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为酪氨酸激酶受体。",
-          "number": 3
-        },
-        {
-          "text": "瘦素、白介素、EPO、催乳素等对应通路：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料标注JAK-STAT。",
-          "number": 4
-        },
-        {
-          "text": "TGF-β对应的受体通路是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "丝苏氨酸激酶受体；SMAD可抑制RAS/MAPK增殖作用。",
-          "number": 5
-        },
-        {
-          "text": "钠尿肽、NO、CO对应：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为鸟苷酸环化酶受体配体。",
-          "number": 6
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g05",
-      "topic": "天天师兄5小时",
-      "title": "血小板、凝血与纤溶",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "血小板Ⅰb-vWF-内皮下胶原"
-        },
-        {
-          "key": "B",
-          "label": "血小板-纤维蛋白原-血小板"
-        },
-        {
-          "key": "C",
-          "label": "华法林"
-        },
-        {
-          "key": "D",
-          "label": "草酸"
-        },
-        {
-          "key": "E",
-          "label": "枸橼酸"
-        },
-        {
-          "key": "F",
-          "label": "肝素"
-        },
-        {
-          "key": "G",
-          "label": "t-PA"
-        },
-        {
-          "key": "H",
-          "label": "u-PA"
-        },
-        {
-          "key": "I",
-          "label": "因子XIII"
-        },
-        {
-          "key": "J",
-          "label": "激肽释放酶"
-        },
-        {
-          "key": "K",
-          "label": "凝血因子Ⅻ"
-        },
-        {
-          "key": "L",
-          "label": "PGI₂"
-        },
-        {
-          "key": "M",
-          "label": "NO"
-        },
-        {
-          "key": "N",
-          "label": "ADP"
-        },
-        {
-          "key": "O",
-          "label": "TXA₂"
-        },
-        {
-          "key": "P",
-          "label": "vWF"
-        },
-        {
-          "key": "Q",
-          "label": "组织因子途径抑制物"
-        },
-        {
-          "key": "R",
-          "label": "PAI"
-        },
-        {
-          "key": "S",
-          "label": "血管内皮完整性"
-        },
-        {
-          "key": "T",
-          "label": "血小板Ⅱb/Ⅲa"
-        }
-      ],
-      "stems": [
-        {
-          "text": "血小板黏附的连接关系是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料给出的关系为血小板Ⅰb-vWF-内皮下胶原。",
-          "number": 1
-        },
-        {
-          "text": "血小板聚集的连接关系是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料给出的关系为血小板-纤维蛋白原-血小板。",
-          "number": 2
-        },
-        {
-          "text": "拮抗维生素K、抑制Ⅱ、Ⅶ、Ⅸ、Ⅹ合成的药物是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料标注华法林为体内抗凝。",
-          "number": 3
-        },
-        {
-          "text": "螯合Ca、用于体外抗凝的是：",
-          "answer": [
-            "D",
-            "E"
-          ],
-          "answerMode": "多选",
-          "explanation": "材料列出草酸、枸橼酸。",
-          "number": 4
-        },
-        {
-          "text": "增强抗凝血酶活性而间接抗凝的物质是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "肝素主要通过增强抗凝血酶活性间接抗凝。",
-          "number": 5
-        },
-        {
-          "text": "使可溶性纤维蛋白单体交织成网并变得不溶的因子是：",
-          "answer": [
-            "I"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应因子13。",
-          "number": 6
-        },
-        {
-          "text": "材料列举的纤溶酶原激活物包括哪些？",
-          "answer": [
-            "G",
-            "H",
-            "J",
-            "K"
-          ],
-          "answerMode": "多选",
-          "number": 7
-        },
-        {
-          "text": "抑制血小板聚集的物质包括哪些？",
-          "answer": [
-            "L",
-            "M"
-          ],
-          "answerMode": "多选",
-          "number": 8
-        },
-        {
-          "text": "促进不可逆第二聚集时相的物质包括哪些？",
-          "answer": [
-            "N",
-            "O"
-          ],
-          "answerMode": "多选",
-          "number": 9
-        },
-        {
-          "text": "提高凝血因子Ⅷ稳定性、避免其被APC降解的是：",
-          "answer": [
-            "P"
-          ],
-          "answerMode": "单选",
-          "number": 10
-        },
-        {
-          "text": "需先结合Ⅹa、特异性抑制外源性凝血途径的是：",
-          "answer": [
-            "Q"
-          ],
-          "answerMode": "单选",
-          "number": 11
-        },
-        {
-          "text": "与t-PA和u-PA结合并使它们灭活的抑制物是：",
-          "answer": [
-            "R"
-          ],
-          "answerMode": "单选",
-          "number": 12
-        },
-        {
-          "text": "ITP相关出血中，血小板不能维持哪一结构的完整性？",
-          "answer": [
-            "S"
-          ],
-          "answerMode": "单选",
-          "number": 13
-        },
-        {
-          "text": "血小板无力症相关异常的受体复合物是：",
-          "answer": [
-            "T"
-          ],
-          "answerMode": "单选",
-          "number": 14
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g06",
-      "topic": "天天师兄5小时",
-      "title": "心血管调节",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "压力感受性反射"
-        },
-        {
-          "key": "B",
-          "label": "肾素释放增加"
-        },
-        {
-          "key": "C",
-          "label": "血管紧张素Ⅱ"
-        },
-        {
-          "key": "D",
-          "label": "内皮素"
-        },
-        {
-          "key": "E",
-          "label": "降钙素基因相关肽"
-        },
-        {
-          "key": "F",
-          "label": "单用去甲肾上腺素"
-        }
-      ],
-      "stems": [
-        {
-          "text": "缓冲动脉血压快速波动的反射是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "压力感受性反射作用短暂，可维持动脉血压相对稳定。",
-          "number": 1
-        },
-        {
-          "text": "血容量下降、小管液Na下降可使哪项增加？",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料将这些因素列为肾素增加因素。",
-          "number": 2
-        },
-        {
-          "text": "使全身微动脉和静脉收缩，并促进心血管重构的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对血管紧张素的描述包括外周阻力和回心血量增加。",
-          "number": 3
-        },
-        {
-          "text": "对几乎各脏器血管有持久收缩作用的是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出内皮素效应持久，参与血压长期调节。",
-          "number": 4
-        },
-        {
-          "text": "材料所列目前最强的舒血管物质是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料明确指出降钙素基因相关肽。",
-          "number": 5
-        },
-        {
-          "text": "仅给予去甲肾上腺素时，心血管反应是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出心率减慢、血压升高。",
-          "number": 6
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g07",
-      "topic": "天天师兄5小时",
-      "title": "呼吸力学与气体运输",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "肺表面活性物质"
-        },
-        {
-          "key": "B",
-          "label": "肺弹性阻力"
-        },
-        {
-          "key": "C",
-          "label": "氧解离曲线右移"
-        },
-        {
-          "key": "D",
-          "label": "中枢化学感受器"
-        },
-        {
-          "key": "E",
-          "label": "外周化学感受器"
-        }
-      ],
-      "stems": [
-        {
-          "text": "降低肺泡表面张力、增加静态肺顺应性的物质是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "还可防止肺不张、减少肺组织液生成并防止肺水肿。",
-          "number": 1
-        },
-        {
-          "text": "肺的弹性阻力方向始终是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出肺弹性阻力始终向内。",
-          "number": 2
-        },
-        {
-          "text": "温度、PaCO₂、H或2,3-DPG升高会使氧解离曲线：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出曲线右移、P50升高、Hb与O₂亲和力下降。",
-          "number": 3
-        },
-        {
-          "text": "PaCO₂升高引起呼吸加深加快，主要依赖：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "延髓中枢化学感受器作用强、敏感且主要。",
-          "number": 4
-        },
-        {
-          "text": "PaO₂下降及动脉血H升高引起呼吸加深加快，主要依赖：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应颈动脉体等外周化学感受器。",
-          "number": 5
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g08",
-      "topic": "天天师兄5小时",
-      "title": "消化运动与胃液调节",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "头期胃液分泌"
-        },
-        {
-          "key": "B",
-          "label": "胃容受性舒张"
-        },
-        {
-          "key": "C",
-          "label": "迷走迷走长反射"
-        },
-        {
-          "key": "D",
-          "label": "壁内神经丛短反射"
-        },
-        {
-          "key": "E",
-          "label": "肠胃反射"
-        },
-        {
-          "key": "F",
-          "label": "抑胃肽GIP"
-        },
-        {
-          "key": "G",
-          "label": "促胰液素"
-        },
-        {
-          "key": "H",
-          "label": "缩胆囊素"
-        },
-        {
-          "key": "I",
-          "label": "胃泌素"
-        },
-        {
-          "key": "J",
-          "label": "小肠分节运动"
-        },
-        {
-          "key": "K",
-          "label": "大肠袋状往返运动"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "哪一阶段的胃液分泌约占总量30%，且以神经调节为主？",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "胃容量明显增加而胃内压无显著升高的运动是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "可促进胃排空的长反射是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "可促进胃排空的壁内短反射是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "材料列举的、可抑制胃排空的反射是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "材料列举的抑制胃排空的胃肠激素之一是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "材料列举的另一种抑制胃排空的激素是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 8,
-          "text": "促进胆囊收缩并使Oddi括约肌舒张、同时可抑制胃排空的是：",
-          "answer": [
-            "H"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 9,
-          "text": "材料指出总效应可促进胃运动、但更增强幽门括约肌收缩的激素是：",
-          "answer": [
-            "I"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 10,
-          "text": "利于食糜与消化液混合并增加与小肠接触的运动是：",
-          "answer": [
-            "J"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 11,
-          "text": "空腹时最常见、促进水吸收且不向前远距离推进的是：",
-          "answer": [
-            "K"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g09",
-      "topic": "天天师兄5小时",
-      "title": "肾小管与利尿剂",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "氢氯噻嗪"
-        },
-        {
-          "key": "B",
-          "label": "阿米洛利"
-        },
-        {
-          "key": "C",
-          "label": "乙酰唑胺"
-        },
-        {
-          "key": "D",
-          "label": "髓袢升支粗段末端及远曲小管"
-        },
-        {
-          "key": "E",
-          "label": "集合管内髓部"
-        }
-      ],
-      "stems": [
-        {
-          "text": "抑制远曲小管Na-Cl转运的是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出氢氯噻嗪作用部位和转运体。",
-          "number": 1
-        },
-        {
-          "text": "抑制集合管主细胞ENaC的保钾利尿剂是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出阿米洛利。",
-          "number": 2
-        },
-        {
-          "text": "使尿量及尿中HCO₃⁻、K⁺、Na⁺增加，尿中H⁺减少的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料将该效应归于乙酰唑胺。",
-          "number": 3
-        },
-        {
-          "text": "高渗性脱水但管液始终为低渗的部位是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出髓袢升支粗段末端、远曲小管。",
-          "number": 4
-        },
-        {
-          "text": "渗透压变化最大的部位是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出集合管内髓部。",
-          "number": 5
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g10",
       "topic": "天天师兄5小时",
       "title": "甲状腺与生殖内分泌",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "甲状腺与生殖内分泌",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -1080,62 +200,19 @@
           "answerMode": "单选",
           "explanation": "材料明确指出这一作用。",
           "number": 1
-        },
-        {
-          "text": "大剂量碘不能单独用于甲亢内科治疗的材料所述原因是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出碘阻滞脱逸。",
-          "number": 2
-        },
-        {
-          "text": "促进内膜细胞胆固醇转化为孕激素再到雄激素，并维持生精的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为LH作用。",
-          "number": 3
-        },
-        {
-          "text": "促进颗粒细胞将雄激素转化为雌激素并启动生精的是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为FSH作用。",
-          "number": 4
-        },
-        {
-          "text": "妊娠10周后用于检查胎儿宫内存活的指标是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出检查E3。",
-          "number": 5
-        },
-        {
-          "text": "维持妊娠期子宫处于静息状态的是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出孕激素维持子宫静息。",
-          "number": 6
         }
-      ]
+      ],
+      "sourcePage": "第12-14页",
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-phys-g11",
+      "id": "ttsx-phys-g04",
       "topic": "天天师兄5小时",
       "title": "听觉传导与耳蜗",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "听觉传导与耳蜗",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -1159,27 +236,13 @@
         {
           "key": "E",
           "label": "传音性耳聋"
+        },
+        {
+          "key": "F",
+          "label": "耳蜗顶部基底膜"
         }
       ],
       "stems": [
-        {
-          "text": "材料所述主要气传导通路中，首先发挥增压作用的是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出外耳道具有增压作用。",
-          "number": 1
-        },
-        {
-          "text": "鼓膜之后，继续将声振动传向前庭窗膜的是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料给出的顺序为鼓膜-听骨链-前庭窗膜。",
-          "number": 2
-        },
         {
           "text": "高频声波最大振幅靠近的基底膜部位是：",
           "answer": [
@@ -1187,171 +250,28 @@
           ],
           "answerMode": "单选",
           "explanation": "材料指出高频声波传播近，最大振幅靠近蜗底。",
-          "number": 3
-        },
-        {
-          "text": "外耳或中耳病变导致的耳聋属于：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列举外耳道、鼓膜、鼓室、咽鼓管和听骨链病变。",
-          "number": 4
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g12",
-      "topic": "天天师兄5小时",
-      "title": "神经递质作用与清除",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "肉毒素"
-        },
-        {
-          "key": "B",
-          "label": "破伤风毒素"
-        },
-        {
-          "key": "C",
-          "label": "阿米替林"
-        },
-        {
-          "key": "D",
-          "label": "利血平"
-        },
-        {
-          "key": "E",
-          "label": "乙酰唑胺"
-        }
-      ],
-      "stems": [
-        {
-          "text": "抑制神经肌接头释放ACh并导致柔软性麻痹的是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料明确将肉毒素与神经肌接头ACh释放受抑联系。",
           "number": 1
         },
         {
-          "text": "抑制闰绍细胞释放甘氨酸相关回返抑制的是：",
+          "number": 2,
+          "text": "低频声波最大振幅靠近的基底膜部位是：",
           "answer": [
-            "B"
+            "F"
           ],
-          "answerMode": "单选",
-          "explanation": "材料将该作用归于破伤风毒素。",
-          "number": 2
-        },
-        {
-          "text": "抑制突触前膜依赖Na的递质再摄取的药物是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列举三环类抗抑郁药阿米替林。",
-          "number": 3
-        },
-        {
-          "text": "抑制突触囊泡膜依赖H的递质再摄取的药物是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出利血平。",
-          "number": 4
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g13",
-      "topic": "天天师兄5小时",
-      "title": "脊髓反射与去大脑僵直",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "屈肌反射增强"
-        },
-        {
-          "key": "B",
-          "label": "伸肌反射减弱"
-        },
-        {
-          "key": "C",
-          "label": "牵张反射增强"
-        },
-        {
-          "key": "D",
-          "label": "去大脑僵直"
-        },
-        {
-          "key": "E",
-          "label": "脑干病变提示"
+          "answerMode": "单选"
         }
       ],
-      "stems": [
-        {
-          "text": "脊髓休克后部分脊髓反射恢复时，材料列出的屈肌反射变化是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出屈肌反射增强。",
-          "number": 1
-        },
-        {
-          "text": "脊髓休克后部分脊髓反射恢复时，材料列出的伸肌反射变化是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出伸肌反射减弱。",
-          "number": 2
-        },
-        {
-          "text": "脊髓休克后部分脊髓反射恢复时，材料列出的牵张反射变化是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出牵张反射增强。",
-          "number": 3
-        },
-        {
-          "text": "去大脑僵直提示病变侵犯：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出去大脑僵直提示脑干病变，预后不良。",
-          "number": 4
-        }
-      ]
+      "sourcePage": "第9-10页",
+      "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-phys-g14",
+      "id": "ttsx-phys-g05",
       "topic": "天天师兄5小时",
       "title": "肾脏浓缩与酸碱调节",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "肾脏浓缩与酸碱调节",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -1388,36 +308,20 @@
           "number": 1
         },
         {
-          "text": "酸碱平衡调节中最重要、最持久的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出肾最重要、最持久。",
-          "number": 2
-        },
-        {
           "text": "慢性酸中毒时，材料强调的关键排泌环节是：",
           "answer": [
             "D"
           ],
           "answerMode": "单选",
           "explanation": "材料指出慢性酸中毒泌NH₄⁺/NH₃是关键。",
-          "number": 3
-        },
-        {
-          "text": "肾小管液渗透压变化最大的部位是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出集合管内髓部渗透压变化最大。",
-          "number": 4
+          "number": 2
         }
-      ]
+      ],
+      "sourcePage": "第8-9页",
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-phys-g15",
+      "id": "ttsx-phys-g06",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "血液",
@@ -1502,14 +406,15 @@
       ],
       "sourceName": "生理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "血液",
-      "sourcePage": "第4页",
+      "sourceSection": "血型与止血补充",
+      "sourcePage": "第3-4页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-phys-g16",
+      "id": "ttsx-phys-g07",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "呼吸",
@@ -1549,22 +454,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "可减少肺组织液生成并防止肺水肿的物质",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "参与HCO₃⁻相关CO₂运输、可被乙酰唑胺抑制的酶",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
           "text": "氧合作用影响血红蛋白与CO₂亲合力的现象名称",
           "answer": [
             "C"
@@ -1572,7 +461,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 4,
+          "number": 2,
           "text": "CO中毒时氧解离曲线的变化方向",
           "answer": [
             "D"
@@ -1580,7 +469,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 5,
+          "number": 3,
           "text": "严重贫血时氧解离曲线的变化方向",
           "answer": [
             "E"
@@ -1590,14 +479,15 @@
       ],
       "sourceName": "生理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "呼吸",
+      "sourceSection": "呼吸气体交换与通气异常",
       "sourcePage": "第6-7页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-phys-g17",
+      "id": "ttsx-phys-g08",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "消化与能量代谢",
@@ -1632,6 +522,14 @@
         {
           "key": "G",
           "label": "胃泌素"
+        },
+        {
+          "key": "H",
+          "label": "肌肉活动"
+        },
+        {
+          "key": "I",
+          "label": "辐射"
         }
       ],
       "stems": [
@@ -1674,18 +572,35 @@
             "G"
           ],
           "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "影响能量代谢最主要的因素是：",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "皮肤温度高于环境时最主要的散热方式是：",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选"
         }
       ],
       "sourceName": "生理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "消化与能量代谢",
+      "sourceSection": "能量代谢、体温与胃黏膜保护",
       "sourcePage": "第7-8页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-phys-g18",
+      "id": "ttsx-phys-g09",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "视觉与听觉",
@@ -1749,14 +664,6 @@
         },
         {
           "number": 4,
-          "text": "飞机或潜水时吞咽动作有助于维持的结构状态",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
           "text": "耳蜗内淋巴高钾相关、对缺氧和袢利尿剂敏感的结构转运系统",
           "answer": [
             "E"
@@ -1764,7 +671,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 6,
+          "number": 5,
           "text": "外毛细胞改变长度、放大基底膜移动所依靠的蛋白",
           "answer": [
             "F"
@@ -1772,7 +679,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 7,
+          "number": 6,
           "text": "维持和改变大脑皮层兴奋状态、依赖脑干网状结构上行唤醒系统的投射系统",
           "answer": [
             "G"
@@ -1782,14 +689,15 @@
       ],
       "sourceName": "生理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "视觉与听觉",
+      "sourceSection": "特殊感觉补充",
       "sourcePage": "第9-10页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "口诀激活"
     },
     {
-      "id": "ttsx-phys-g19",
+      "id": "ttsx-phys-g10",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "神经系统",
@@ -1849,54 +757,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "运动策划的最高级脑区",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "肌梭作为感受器参与的反射",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "牵拉力量增加、张力大幅上升时抑制同一肌肉α运动神经元的传入类型",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "提示病变侵犯脑干、由牵张反射过强导致肌张力增加的状态",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "受损可导致平衡障碍、位置性眼震颤的小脑部分",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "受损可出现共济失调、意向性震颤的小脑部分",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
           "text": "神经营养因子、病毒及破伤风毒素的逆向轴浆运输依靠：",
           "answer": [
             "H"
@@ -1904,7 +764,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 8,
+          "number": 2,
           "text": "囊泡、线粒体等膜状细胞器顺向快速运输依靠：",
           "answer": [
             "I"
@@ -1912,7 +772,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 9,
+          "number": 3,
           "text": "各种形式学习记忆的重要突触效能基础包括：",
           "answer": [
             "K",
@@ -1921,7 +781,7 @@
           "answerMode": "多选"
         },
         {
-          "number": 10,
+          "number": 4,
           "text": "长时程记忆依赖的脑区之一是：",
           "answer": [
             "J"
@@ -1931,14 +791,15 @@
       ],
       "sourceName": "生理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "神经系统",
-      "sourcePage": "第11-12页",
+      "sourceSection": "运动控制与脊髓损伤",
+      "sourcePage": "第10-12页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-phys-g20",
+      "id": "ttsx-phys-g11",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "内分泌与生殖",
@@ -1982,337 +843,24 @@
       "stems": [
         {
           "number": 1,
-          "text": "直接反馈调节中，血糖变化对应调节的激素是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "直接反馈调节中，血钙变化对应调节的激素是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "血钾升高直接反馈调节的激素是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "可通过旁分泌促进胰岛素分泌的激素",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "可通过旁分泌抑制胰岛素分泌的激素",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "可显著刺激生长激素分泌增加的急性变化",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
           "text": "清晨觉醒前达到高峰的激素节律相关指标",
           "answer": [
             "G"
           ],
           "answerMode": "单选"
-        },
-        {
-          "number": 8,
-          "text": "血钠下降直接反馈调节的激素是：",
-          "answer": [
-            "H"
-          ],
-          "answerMode": "单选"
         }
       ],
       "sourceName": "生理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "内分泌与生殖",
+      "sourceSection": "代谢激素与反馈调节",
       "sourcePage": "第12-14页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
-    },
-    {
-      "id": "ttsx-phys-g21",
-      "topic": "天天师兄5小时",
-      "title": "第二信使、酸碱与红细胞补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "第二信使、酸碱与红细胞补充",
-      "sourcePage": "第3页",
       "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "cAMP"
-        },
-        {
-          "key": "B",
-          "label": "IP3"
-        },
-        {
-          "key": "C",
-          "label": "PIP3"
-        },
-        {
-          "key": "D",
-          "label": "SH2结构域"
-        },
-        {
-          "key": "E",
-          "label": "双凹圆盘形态"
-        },
-        {
-          "key": "F",
-          "label": "EPO"
-        },
-        {
-          "key": "G",
-          "label": "PTB结构域"
-        },
-        {
-          "key": "H",
-          "label": "cGMP"
-        },
-        {
-          "key": "I",
-          "label": "Ca²⁺"
-        },
-        {
-          "key": "J",
-          "label": "DAG"
-        },
-        {
-          "key": "K",
-          "label": "雄激素"
-        },
-        {
-          "key": "L",
-          "label": "糖皮质激素"
-        },
-        {
-          "key": "M",
-          "label": "TNF"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "GPCR相关通路中，常见的环核苷酸类第二信使之一是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "GPCR通路中，由磷脂酰肌醇途径产生的第二信使之一是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "PI3K/AKT通路中作为第二信使的分子是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "识别磷酸化酪氨酸的结构域之一是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "红细胞可塑变形性最重要的形态基础是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "缺氧经HIF途径促进表达、抑制晚期红系祖细胞凋亡的因子是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "材料列举的另一种可识别磷酸化酪氨酸的结构域是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "text": "GPCR相关通路中另一种环核苷酸类第二信使是：",
-          "answer": [
-            "H"
-          ],
-          "answerMode": "单选",
-          "number": 8
-        },
-        {
-          "text": "GPCR相关通路中可作为第二信使的钙离子形式是：",
-          "answer": [
-            "I"
-          ],
-          "answerMode": "单选",
-          "number": 9
-        },
-        {
-          "text": "磷脂酰肌醇通路中，材料所列的二酰甘油类第二信使是：",
-          "answer": [
-            "J"
-          ],
-          "answerMode": "单选",
-          "number": 10
-        },
-        {
-          "text": "可提高EPO、直接刺激骨髓红系祖细胞并诱导ALA合酶的激素是：",
-          "answer": [
-            "K"
-          ],
-          "answerMode": "单选",
-          "number": 11
-        },
-        {
-          "text": "可使红细胞、血小板及中性粒细胞增加的激素是：",
-          "answer": [
-            "L"
-          ],
-          "answerMode": "单选",
-          "number": 12
-        },
-        {
-          "text": "材料列举的慢性炎症性贫血相关细胞因子之一是：",
-          "answer": [
-            "M"
-          ],
-          "answerMode": "单选",
-          "number": 13
-        }
-      ]
+      "questionStyle": "口诀激活"
     },
     {
-      "id": "ttsx-phys-g22",
-      "topic": "天天师兄5小时",
-      "title": "心肌电活动与冠脉调节补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "心肌电活动与冠脉调节补充",
-      "sourcePage": "第4-6页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "维拉帕米"
-        },
-        {
-          "key": "B",
-          "label": "利多卡因"
-        },
-        {
-          "key": "C",
-          "label": "高钙血症"
-        },
-        {
-          "key": "D",
-          "label": "舒张早期"
-        },
-        {
-          "key": "E",
-          "label": "颈动脉窦压力下降"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "材料列举的可缩短动作电位时程的Ⅳ类抗心律失常药是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "材料列举的可缩短动作电位时程的ⅠB类抗心律失常药是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "哪种血液离子变化可缩短心肌动作电位时程？",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "血流阻力与哪一血液因素呈正比？",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "冠脉血流在心动周期中的哪个阶段可急剧增加并在早期达峰？",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "夹闭颈总动脉后，首先发生的窦部压力变化是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g23",
+      "id": "ttsx-phys-g12",
       "topic": "天天师兄5小时",
       "title": "肾小球滤过与清除率补充",
       "kindLabel": "B型题",
@@ -2373,399 +921,12 @@
             "C"
           ],
           "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "材料列举的、用于代表肾血浆流量的清除率物质之一是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "测量GFR时更准确的清除率物质是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "临床上更常用来估算GFR的物质是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g24",
-      "topic": "天天师兄5小时",
-      "title": "钙代谢与孕激素作用补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "钙代谢与孕激素作用补充",
-      "sourcePage": "第12-14页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "PTH大剂量持续使用"
-        },
-        {
-          "key": "B",
-          "label": "钙三醇"
-        },
-        {
-          "key": "C",
-          "label": "甲状腺激素"
-        },
-        {
-          "key": "D",
-          "label": "孕激素促进乳房腺泡发育"
-        },
-        {
-          "key": "E",
-          "label": "孕激素升高基础体温"
         }
       ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "可延迟促进破骨细胞、使骨钙释放入细胞外液的用法是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "缺乏可导致儿童佝偻病及成人骨软化症的活性维生素D形式是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "可提高基础代谢率和产热、增加心肌及神经对儿茶酚胺敏感性的激素是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "孕激素促进乳房哪一结构发育？",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "基础体温双相变化可用于判断排卵，升温阶段与哪种激素作用相关？",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        }
-      ]
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-phys-g25",
-      "topic": "天天师兄5小时",
-      "title": "凝血因子与交叉配血补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "凝血因子与交叉配血补充",
-      "sourcePage": "第4页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "高分子量激肽原"
-        },
-        {
-          "key": "B",
-          "label": "凝血因子Ⅲ"
-        },
-        {
-          "key": "C",
-          "label": "凝血因子Ⅳ"
-        },
-        {
-          "key": "D",
-          "label": "凝血因子Ⅴ"
-        },
-        {
-          "key": "E",
-          "label": "凝血因子Ⅷ"
-        },
-        {
-          "key": "F",
-          "label": "凝血因子Ⅸ"
-        },
-        {
-          "key": "G",
-          "label": "主侧交叉配血"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "材料列举的凝血辅因子之一是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "外源性凝血途径中与组织因子相关的因子是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "凝血辅因子中对应钙离子的编号是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "凝血辅因子列表中，材料列举的第五因子是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "血友病A缺乏相关的凝血因子是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "血友病C相关通路中可被3-7-Ca激活的是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "交叉配血中供血者红细胞与受血者血清组成的是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g26",
-      "topic": "天天师兄5小时",
-      "title": "血流阻力与动脉血压补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "血流阻力与动脉血压补充",
-      "sourcePage": "第4-6页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "血管半径四次方"
-        },
-        {
-          "key": "B",
-          "label": "血液黏度"
-        },
-        {
-          "key": "C",
-          "label": "血管长度"
-        },
-        {
-          "key": "D",
-          "label": "收缩压升高"
-        },
-        {
-          "key": "E",
-          "label": "舒张压升高"
-        },
-        {
-          "key": "F",
-          "label": "左心室肥厚"
-        },
-        {
-          "key": "G",
-          "label": "儿茶酚胺"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "血流阻力与哪一血管参数呈反比的四次方关系？",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "血流阻力与哪一血液参数呈正比？",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "血流阻力与哪一血管参数呈正比？",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "大动脉硬化时，材料指出主要升高的血压成分是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "小动脉硬化时，材料指出主要升高的血压成分是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "高血压导致的心脏结构改变之一是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "可通过增加胞质Ca²⁺提高活化横桥数目的物质是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g27",
-      "topic": "天天师兄5小时",
-      "title": "胸廓弹性与肺泡表面活性补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "胸廓弹性与肺泡表面活性补充",
-      "sourcePage": "第6页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "肺容量高于肺总量67%"
-        },
-        {
-          "key": "B",
-          "label": "肺容量低于肺总量67%"
-        },
-        {
-          "key": "C",
-          "label": "肺向内的弹性回缩力"
-        },
-        {
-          "key": "D",
-          "label": "肺表面活性物质"
-        },
-        {
-          "key": "E",
-          "label": "糖皮质激素"
-        },
-        {
-          "key": "F",
-          "label": "肺泡容积和压力稳定"
-        },
-        {
-          "key": "G",
-          "label": "跨壁压下降"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "深吸气时胸廓弹性阻力主要指向：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "呼气时胸廓弹性阻力主要指向：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "可促进肺表面活性物质增加的激素是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "有助于防止肺泡塌陷、维持其稳定的作用是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "可使气道口径减小并增加气道阻力的力学变化是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g28",
+      "id": "ttsx-phys-g13",
       "topic": "天天师兄5小时",
       "title": "胆汁、脂溶性维生素与能量代谢补充",
       "kindLabel": "B型题",
@@ -2809,64 +970,17 @@
       "stems": [
         {
           "number": 1,
-          "text": "具有利胆作用、经回肠肠肝循环回流的是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "主要促进胆汁中水和HCO₃⁻分泌的激素是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "促进胆囊收缩并使Oddi括约肌舒张的激素是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "帮助脂溶性维生素ADEK通过肠腔静水层的结构是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
           "text": "由apoB48参与形成、随后进入淋巴的脂质运输结构是：",
           "answer": [
             "E"
           ],
           "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "影响能量代谢最主要的因素是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "皮肤温度高于环境时最主要的散热方式是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
         }
-      ]
+      ],
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-phys-g29",
+      "id": "ttsx-phys-g14",
       "topic": "天天师兄5小时",
       "title": "神经系统感觉与自主神经补充",
       "kindLabel": "B型题",
@@ -2918,40 +1032,17 @@
         },
         {
           "number": 2,
-          "text": "传导触压觉的感觉纤维类型之一是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
           "text": "癫痫相关、钠泵下降后转运K能力减弱的胶质细胞是：",
           "answer": [
             "C"
           ],
           "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "可介导血管收缩、虹膜辐射肌收缩和括约肌收缩的受体是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "主要在运动准备和发动阶段起作用的结构是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
         }
-      ]
+      ],
+      "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-phys-g30",
+      "id": "ttsx-phys-g15",
       "topic": "天天师兄5小时",
       "title": "胰岛素、生长激素与孕激素补充",
       "kindLabel": "B型题",
@@ -2995,53 +1086,14 @@
       "stems": [
         {
           "number": 1,
-          "text": "可出现血糖升高、脂肪分解增加、酮症酸中毒及负氮平衡的状态是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
           "text": "生长激素脉冲分泌在入睡后何时达到高峰？",
           "answer": [
             "C"
           ],
           "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "可抑制生长激素分泌的激素是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "孕激素主要促进乳房哪一结构发育？",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "孕激素对输卵管运动的影响是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "孕激素通过竞争醛固酮受体可产生的水盐效应是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
         }
-      ]
+      ],
+      "questionStyle": "线索链"
     }
   ]
 }

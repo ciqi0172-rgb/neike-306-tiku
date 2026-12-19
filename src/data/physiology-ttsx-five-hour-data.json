@@ -6,7 +6,7 @@
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
     "groupCount": 15,
-    "stemCount": 43
+    "stemCount": 45
   },
   "topics": [
     "天天师兄5小时"
@@ -200,6 +200,22 @@
           "answerMode": "单选",
           "explanation": "材料明确指出这一作用。",
           "number": 1
+        },
+        {
+          "number": 2,
+          "text": "大剂量碘不能单独用于甲亢内科治疗，材料指出其关键原因是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "妊娠10周后，材料列举可用于判断胎儿宫内存活的指标是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
         }
       ],
       "sourcePage": "第12-14页",
@@ -231,34 +247,18 @@
         },
         {
           "key": "D",
-          "label": "耳蜗顶部基底膜"
-        },
-        {
-          "key": "E",
           "label": "传音性耳聋"
-        },
-        {
-          "key": "F",
-          "label": "耳蜗顶部基底膜"
         }
       ],
       "stems": [
         {
-          "text": "高频声波最大振幅靠近的基底膜部位是：",
+          "text": "高频声波沿耳蜗传播距离较短，最大振幅靠近的基底膜部位是：",
           "answer": [
             "C"
           ],
           "answerMode": "单选",
           "explanation": "材料指出高频声波传播近，最大振幅靠近蜗底。",
           "number": 1
-        },
-        {
-          "number": 2,
-          "text": "低频声波最大振幅靠近的基底膜部位是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
         }
       ],
       "sourcePage": "第9-10页",
@@ -424,23 +424,23 @@
       "options": [
         {
           "key": "A",
-          "label": "肺表面活性物质"
-        },
-        {
-          "key": "B",
           "label": "碳酸酐酶"
         },
         {
-          "key": "C",
+          "key": "B",
           "label": "霍尔丹效应"
         },
         {
+          "key": "C",
+          "label": "左移"
+        },
+        {
           "key": "D",
-          "label": "CO中毒氧解离曲线"
+          "label": "右移"
         },
         {
           "key": "E",
-          "label": "严重贫血氧解离曲线"
+          "label": "肺表面活性物质"
         },
         {
           "key": "F",
@@ -454,25 +454,33 @@
       "stems": [
         {
           "number": 1,
-          "text": "氧合作用影响血红蛋白与CO₂亲合力的现象名称",
+          "text": "CO₂运输中，哪一酶催化HCO₃⁻相关反应，且可被乙酰唑胺抑制？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "氧合作用影响血红蛋白与CO₂亲合力的现象是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "CO中毒时，氧解离曲线向哪一方向移动？",
           "answer": [
             "C"
           ],
           "answerMode": "单选"
         },
         {
-          "number": 2,
-          "text": "CO中毒时氧解离曲线的变化方向",
+          "number": 4,
+          "text": "严重贫血时，氧解离曲线向哪一方向移动？",
           "answer": [
             "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "严重贫血时氧解离曲线的变化方向",
-          "answer": [
-            "E"
           ],
           "answerMode": "单选"
         }

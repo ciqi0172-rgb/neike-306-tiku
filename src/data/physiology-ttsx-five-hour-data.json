@@ -5,8 +5,8 @@
     "sourcePages": 14,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 24,
-    "stemCount": 159
+    "groupCount": 25,
+    "stemCount": 162
   },
   "topics": [
     "天天师兄5小时"
@@ -2727,6 +2727,63 @@
           "text": "形成血睾屏障并分泌ABP、抑制素的细胞是？",
           "answer": [
             "L"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g25",
+      "topic": "天天师兄5小时",
+      "title": "补充生理易混点",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "补充生理易混点",
+      "sourcePage": "第3-5、7页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "线索链",
+      "options": [
+        {
+          "key": "A",
+          "label": "慢性炎症性贫血"
+        },
+        {
+          "key": "B",
+          "label": "室早代偿间歇"
+        },
+        {
+          "key": "C",
+          "label": "大肠袋状往返运动"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "肿瘤坏死因子、干扰素及转化生长因子β共同参与的红细胞异常状态是？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 2,
+          "text": "室性期前兴奋后，窦房结冲动恰好落在心室肌不应期内，导致哪种现象？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 3,
+          "text": "空腹时较常见、环形肌无规律收缩、主要促进水分吸收而不远距离推进内容物的运动是？",
+          "answer": [
+            "C"
           ],
           "answerMode": "单选",
           "explanation": "依据对应材料中的知识点与线索作答。"

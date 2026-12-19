@@ -1,0 +1,956 @@
+{
+  "meta": {
+    "title": "病理·天天师兄5小时",
+    "sourcePdf": "病理_5小时_天天师兄.pdf",
+    "sourcePages": 8,
+    "generatedBy": "按用户提供材料编题",
+    "siteIntegrated": true
+  },
+  "topics": [
+    "天天师兄5小时"
+  ],
+  "pages": [],
+  "lectures": [],
+  "groups": [
+    {
+      "id": "ttsx-path-g01",
+      "topic": "天天师兄5小时",
+      "title": "萎缩、肥大与化生",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "假性肥大"
+        },
+        {
+          "key": "B",
+          "label": "压迫性萎缩"
+        },
+        {
+          "key": "C",
+          "label": "去神经性萎缩"
+        },
+        {
+          "key": "D",
+          "label": "Barrett食管"
+        },
+        {
+          "key": "E",
+          "label": "慢性萎缩性胃炎"
+        },
+        {
+          "key": "F",
+          "label": "慢支炎黏液腺化生"
+        }
+      ],
+      "stems": [
+        {
+          "text": "实质细胞萎缩并伴间质脂肪细胞增生，称为：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对假性肥大的定义即为实质细胞萎缩、间质脂肪细胞增生。"
+        },
+        {
+          "text": "尿路梗阻造成肾盂肾盏积水扩张并压迫肾实质，属于：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出肾整体体积仍可增大。"
+        },
+        {
+          "text": "脊髓灰质炎、肌萎缩侧索硬化相关的萎缩类型是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出失去神经的营养作用。"
+        },
+        {
+          "text": "胃食管反流导致食管下段鳞状上皮化生为柱状上皮，相关疾病是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料称Barrett食管，并提示需定期胃镜复查。"
+        },
+        {
+          "text": "可见假幽门腺化生、肠上皮化生并与肠型胃癌相关的是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应慢性萎缩性胃炎。"
+        },
+        {
+          "text": "慢性支气管炎中浆液性腺上皮转为黏液性腺上皮，属于：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料称慢支炎黏液腺化生。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g02",
+      "topic": "天天师兄5小时",
+      "title": "可逆性损伤与玻璃样变",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "水样变性"
+        },
+        {
+          "key": "B",
+          "label": "脂肪变性"
+        },
+        {
+          "key": "C",
+          "label": "纤维结缔组织玻璃样变"
+        },
+        {
+          "key": "D",
+          "label": "血管壁玻璃样变"
+        },
+        {
+          "key": "E",
+          "label": "Mallory小体"
+        },
+        {
+          "key": "F",
+          "label": "Russell小体"
+        },
+        {
+          "key": "G",
+          "label": "肾近端小管玻璃样小滴"
+        }
+      ],
+      "stems": [
+        {
+          "text": "线粒体等细胞器相关的可逆性细胞内损伤是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出水样变性。"
+        },
+        {
+          "text": "槟榔肝、酒精肝、虎斑心相关的变性是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出脂肪变性，并强调虎斑心不是脂肪心。"
+        },
+        {
+          "text": "机化、瘢痕、纤维斑块/纤维帽相关的是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为纤维结缔组织玻璃样变。"
+        },
+        {
+          "text": "缓进型高血压和糖尿病的细小动脉可见：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为血管壁玻璃样变。"
+        },
+        {
+          "text": "酒精肝中的细胞内玻璃样小体是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应Mallory小体。"
+        },
+        {
+          "text": "慢性炎症浆细胞内的玻璃样小体是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应Russell小体。"
+        },
+        {
+          "text": "蛋白尿时肾近端小管细胞内玻璃样小滴与何细胞器有关？",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出与溶酶体有关。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g03",
+      "topic": "天天师兄5小时",
+      "title": "钙化、坏死与凋亡",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "转移性钙化"
+        },
+        {
+          "key": "B",
+          "label": "静脉石/动脉石"
+        },
+        {
+          "key": "C",
+          "label": "凋亡"
+        },
+        {
+          "key": "D",
+          "label": "液化性坏死"
+        },
+        {
+          "key": "E",
+          "label": "纤维素样坏死"
+        },
+        {
+          "key": "F",
+          "label": "湿性坏疽"
+        }
+      ],
+      "stems": [
+        {
+          "text": "血钙升高相关、可发生于胃肾正常血管和肺的钙化是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为转移性钙化。"
+        },
+        {
+          "text": "血栓发生营养不良性钙化形成的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应静脉石/动脉石。"
+        },
+        {
+          "text": "基因调控的主动程序性死亡，质膜完整且无炎症反应的是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料给出的凋亡特征包括无细胞自溶、无炎症反应。"
+        },
+        {
+          "text": "脑、脊髓、病毒性肝炎溶解性坏死可见的坏死类型是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料将这些部位或情形列为液化性坏死。"
+        },
+        {
+          "text": "结缔组织及小血管壁胶原纤维坏死属于：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出纤维素/纤维蛋白样坏死。"
+        },
+        {
+          "text": "动静脉均闭塞相关，可见于阑尾、子宫、肺、肠和胆囊的是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应湿性坏疽。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g04",
+      "topic": "天天师兄5小时",
+      "title": "炎症类型与典型疾病",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "变质性炎"
+        },
+        {
+          "key": "B",
+          "label": "浆液性炎"
+        },
+        {
+          "key": "C",
+          "label": "纤维素性炎"
+        },
+        {
+          "key": "D",
+          "label": "化脓性炎"
+        },
+        {
+          "key": "E",
+          "label": "出血性炎"
+        },
+        {
+          "key": "F",
+          "label": "肉芽肿性炎"
+        }
+      ],
+      "stems": [
+        {
+          "text": "病毒性肝炎、流行性乙型脑炎、阿米巴相关的炎症类型是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为变质性炎。"
+        },
+        {
+          "text": "黏膜感冒、浆膜积液、皮肤水疱相关的炎症类型是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为浆液性炎。"
+        },
+        {
+          "text": "大叶性肺炎、绒毛心、细菌性痢疾和白喉相关的是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为纤维素/纤维蛋白性炎。"
+        },
+        {
+          "text": "流脑、小叶性肺炎、急性阑尾炎和疖痈相关的是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为化脓性炎，中性粒细胞为主。"
+        },
+        {
+          "text": "钩端螺旋体病、炭疽、鼠疫和流行性出血热相关的是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为出血性炎。"
+        },
+        {
+          "text": "异物、结核、梅毒Ⅲ期树胶肿、结节病等可见：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为肉芽肿。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g05",
+      "topic": "天天师兄5小时",
+      "title": "肿瘤分级、分期与转移",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "肿瘤实质"
+        },
+        {
+          "key": "B",
+          "label": "分期"
+        },
+        {
+          "key": "C",
+          "label": "分级"
+        },
+        {
+          "key": "D",
+          "label": "生长分数高"
+        },
+        {
+          "key": "E",
+          "label": "多数癌"
+        },
+        {
+          "key": "F",
+          "label": "肉瘤/绒癌/肝细胞癌"
+        }
+      ],
+      "stems": [
+        {
+          "text": "用于判断分化方向、分类并决定生物学行为的是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料将这些作用归于肿瘤实质（肿瘤细胞）。"
+        },
+        {
+          "text": "描述生长范围和播散程度的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出T涉及原发灶大小、浸润深度和范围。"
+        },
+        {
+          "text": "根据异型性、分化程度及核分裂象判断的是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出级别越高恶性度越大。"
+        },
+        {
+          "text": "对化疗敏感的肿瘤具有的特点是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出生长分数高。"
+        },
+        {
+          "text": "最早、最常见淋巴转移的通常是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出多数癌最早最常见淋巴转移。"
+        },
+        {
+          "text": "材料列出的早期常见血道转移肿瘤包括哪些？（多选）",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出肉瘤、绒癌、肝细胞癌、甲状腺滤泡癌、肺腺癌。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g06",
+      "topic": "天天师兄5小时",
+      "title": "移植排斥与免疫缺陷",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "供受者HLA差异程度"
+        },
+        {
+          "key": "B",
+          "label": "超急性排斥"
+        },
+        {
+          "key": "C",
+          "label": "急性血管型排斥"
+        },
+        {
+          "key": "D",
+          "label": "急性细胞型排斥"
+        },
+        {
+          "key": "E",
+          "label": "慢性排斥"
+        },
+        {
+          "key": "F",
+          "label": "GVHD"
+        }
+      ],
+      "stems": [
+        {
+          "text": "决定排斥反应轻重的重要因素是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出供者与受者HLA差异程度。"
+        },
+        {
+          "text": "纤维素样坏死、纤维素性血栓相关的排斥反应是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料标注超急性排斥反应（Ⅲ型）。"
+        },
+        {
+          "text": "亚急性血管炎、血管内膜增厚相关的是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料标注急性血管型排斥反应（Ⅱ型）。"
+        },
+        {
+          "text": "以T细胞为主的单个核细胞浸润相关的是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料标注急性细胞型排斥反应（Ⅳ型）。"
+        },
+        {
+          "text": "血管内膜纤维化相关的是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料标注慢性排斥反应（Ⅳ型）。"
+        },
+        {
+          "text": "骨髓、胸腺移植相关的疾病是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料将移植物抗宿主病与骨髓、胸腺移植联系。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g07",
+      "topic": "天天师兄5小时",
+      "title": "肺部病变与肾小球病理",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "腺泡中央型肺气肿"
+        },
+        {
+          "key": "B",
+          "label": "小叶性肺炎"
+        },
+        {
+          "key": "C",
+          "label": "间质性肺炎"
+        },
+        {
+          "key": "D",
+          "label": "ARDS"
+        },
+        {
+          "key": "E",
+          "label": "急性弥漫增生性肾炎"
+        },
+        {
+          "key": "F",
+          "label": "膜增生性肾炎"
+        },
+        {
+          "key": "G",
+          "label": "膜性肾病"
+        }
+      ],
+      "stems": [
+        {
+          "text": "最常见的肺泡性肺气肿类型，呼吸性细支气管扩张明显的是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出腺泡中央型最常见，多见于慢支。"
+        },
+        {
+          "text": "下叶背侧常见、以中性粒细胞为主且一般不累及胸膜的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应小叶性/支气管肺炎。"
+        },
+        {
+          "text": "病毒、支原体、衣原体相关的肺炎类型是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应间质性肺炎。"
+        },
+        {
+          "text": "最典型病变为透明膜的是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出ARDS最典型病变为透明膜。"
+        },
+        {
+          "text": "内皮和系膜细胞增生并有驼峰状致密物的是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应急性弥漫增生性肾炎。"
+        },
+        {
+          "text": "系膜细胞和基质增生、双轨/分层征相关的是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应膜增生性肾炎。"
+        },
+        {
+          "text": "基膜明显增厚、钉状突起、虫蚀样空隙且无新月体的是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应膜性肾病。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g08",
+      "topic": "天天师兄5小时",
+      "title": "肝炎与消化道癌",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "毛玻璃样肝细胞"
+        },
+        {
+          "key": "B",
+          "label": "砂粒样细胞核"
+        },
+        {
+          "key": "C",
+          "label": "HCV相关改变"
+        },
+        {
+          "key": "D",
+          "label": "早期食管癌/胃癌"
+        },
+        {
+          "key": "E",
+          "label": "大肠癌黏膜下层"
+        },
+        {
+          "key": "F",
+          "label": "绒毛状腺瘤"
+        },
+        {
+          "key": "G",
+          "label": "家族性腺瘤性息肉病"
+        }
+      ],
+      "stems": [
+        {
+          "text": "慢性普通型乙肝中与HBsAg及滑/光面内质网增生相关的是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料将毛玻璃样肝细胞与HBsAg联系。"
+        },
+        {
+          "text": "慢性普通型乙肝中与HBcAg、病毒复制活跃相关的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料将砂粒样细胞核与HBcAg联系。"
+        },
+        {
+          "text": "脂肪变性、门管区淋巴滤泡和胆管损伤更明显相关于：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应HCV。"
+        },
+        {
+          "text": "累及黏膜层或黏膜下层、未侵犯肌层的食管癌和胃癌称为：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出未侵犯肌层符合早期癌范围；远处转移不符合。"
+        },
+        {
+          "text": "大肠肿瘤达到哪一层才称大肠癌？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出只有到达黏膜下层才是大肠癌，否则为上皮内瘤变。"
+        },
+        {
+          "text": "易癌变的大肠腺瘤类型是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出绒毛状腺瘤易癌变，管状腺瘤最常见。"
+        },
+        {
+          "text": "材料指出癌变率为100%的息肉病是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应家族性腺瘤性息肉病。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g09",
+      "topic": "天天师兄5小时",
+      "title": "淋巴瘤与甲状腺癌",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "NLPHL"
+        },
+        {
+          "key": "B",
+          "label": "结节硬化型HL"
+        },
+        {
+          "key": "C",
+          "label": "MALT淋巴瘤"
+        },
+        {
+          "key": "D",
+          "label": "皮肤T细胞淋巴瘤"
+        },
+        {
+          "key": "E",
+          "label": "甲状腺乳头癌"
+        },
+        {
+          "key": "F",
+          "label": "甲状腺滤泡癌"
+        },
+        {
+          "key": "G",
+          "label": "甲状腺髓样癌"
+        },
+        {
+          "key": "H",
+          "label": "甲状腺未分化癌"
+        }
+      ],
+      "stems": [
+        {
+          "text": "爆米花细胞、预后最好相关的是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应结节性淋巴细胞为主型NLPHL。"
+        },
+        {
+          "text": "经典型霍奇金淋巴瘤中发病率最高、EBV感染率最低的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应结节硬化型HL。"
+        },
+        {
+          "text": "B细胞、t(11;18)、CD20/79a阳性且常与Hp胃炎相关的是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应MALT淋巴瘤。"
+        },
+        {
+          "text": "脑回状细胞核、Pautrier微脓肿相关的是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应皮肤T细胞淋巴瘤/蕈样肉芽肿病。"
+        },
+        {
+          "text": "最常见、可见砂粒体和毛玻璃样核的是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应甲状腺乳头癌。"
+        },
+        {
+          "text": "早期易血道转移、需以浸润生长及侵犯包膜与滤泡瘤鉴别的是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应甲状腺滤泡癌。"
+        },
+        {
+          "text": "来源于滤泡旁细胞并可见淀粉样变性的是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应甲状腺髓样癌。"
+        },
+        {
+          "text": "预后最差的甲状腺癌是：",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应未分化癌。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g10",
+      "topic": "天天师兄5小时",
+      "title": "妇科肿瘤与乳腺癌",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "良性葡萄胎"
+        },
+        {
+          "key": "B",
+          "label": "侵袭性葡萄胎"
+        },
+        {
+          "key": "C",
+          "label": "绒毛膜癌"
+        },
+        {
+          "key": "D",
+          "label": "粒层细胞瘤"
+        },
+        {
+          "key": "E",
+          "label": "内胚窦瘤/卵黄囊瘤"
+        },
+        {
+          "key": "F",
+          "label": "浸润性小叶癌"
+        }
+      ],
+      "stems": [
+        {
+          "text": "有水泡状绒毛但不侵犯肌层的疾病是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应良性葡萄胎。"
+        },
+        {
+          "text": "有水泡状绒毛并侵犯肌层和/或血管的疾病是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应侵袭性葡萄胎。"
+        },
+        {
+          "text": "无水泡状绒毛，可血道转移，原发灶切除后转移灶可自行消退的是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应绒毛膜癌。"
+        },
+        {
+          "text": "低度恶性、分泌雌激素并可见Call-Exner小体的是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应粒层细胞瘤。"
+        },
+        {
+          "text": "AFP、疏网状结构、S-D小体相关的卵巢生殖细胞肿瘤是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应内胚窦瘤/卵黄囊瘤。"
+        },
+        {
+          "text": "单行串珠/列兵状排列、核分裂象少见的乳腺癌类型是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应浸润性小叶癌。"
+        }
+      ]
+    }
+  ]
+}

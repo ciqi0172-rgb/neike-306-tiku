@@ -5,8 +5,8 @@
     "sourcePages": 8,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 25,
-    "stemCount": 165
+    "groupCount": 24,
+    "stemCount": 162
   },
   "topics": [
     "天天师兄5小时"
@@ -634,6 +634,10 @@
         {
           "key": "H",
           "label": "腺泡周围型肺气肿"
+        },
+        {
+          "key": "I",
+          "label": "间质性肺气肿"
         }
       ],
       "stems": [
@@ -705,6 +709,14 @@
           "text": "又称隔旁型的肺气肿类型是：",
           "answer": [
             "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "胸部穿透伤、肋骨骨折或剧烈咳嗽可导致的肺气肿类型是：",
+          "answer": [
+            "I"
           ],
           "answerMode": "单选"
         }
@@ -1542,6 +1554,18 @@
         {
           "key": "G",
           "label": "肺褐色硬化"
+        },
+        {
+          "key": "H",
+          "label": "燕麦细胞"
+        },
+        {
+          "key": "I",
+          "label": "假菊形团"
+        },
+        {
+          "key": "J",
+          "label": "瘢痕癌"
         }
       ],
       "stems": [
@@ -1590,6 +1614,30 @@
           "text": "慢性左心衰和慢性肺淤血相关的肺组织改变",
           "answer": [
             "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "小细胞肺癌的细胞形态特征之一是：",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "小细胞肺癌可见的组织结构之一是：",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "材料列举的肺部特殊腺癌类型之一是：",
+          "answer": [
+            "J"
           ],
           "answerMode": "单选"
         }
@@ -2236,107 +2284,6 @@
     {
       "id": "ttsx-path-g23",
       "topic": "天天师兄5小时",
-      "title": "肺癌与肺气肿特征补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "肺癌与肺气肿特征补充",
-      "sourcePage": "第4页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "中央型肺癌"
-        },
-        {
-          "key": "B",
-          "label": "燕麦细胞"
-        },
-        {
-          "key": "C",
-          "label": "假菊形团"
-        },
-        {
-          "key": "D",
-          "label": "细支气管肺泡癌"
-        },
-        {
-          "key": "E",
-          "label": "瘢痕癌"
-        },
-        {
-          "key": "F",
-          "label": "腺泡周围型肺气肿"
-        },
-        {
-          "key": "G",
-          "label": "间质性肺气肿"
-        }
-      ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "材料所述小细胞肺癌多见的解剖位置类型是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "小细胞肺癌的细胞形态特征之一是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "小细胞肺癌可见的组织结构之一是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "可呈肺炎样外观的原位腺癌类型是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "肺癌的特殊腺癌类型之一是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "又称隔旁型的肺气肿类型是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "胸部穿透伤、肋骨骨折或剧烈咳嗽可导致的肺气肿类型是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g24",
-      "topic": "天天师兄5小时",
       "title": "肝病、胃癌与肾病形态补充",
       "kindLabel": "B型题",
       "sourceLabel": "天天师兄5小时浓缩材料",
@@ -2436,7 +2383,7 @@
       ]
     },
     {
-      "id": "ttsx-path-g25",
+      "id": "ttsx-path-g24",
       "topic": "天天师兄5小时",
       "title": "感染性疾病与特殊细胞补充",
       "kindLabel": "B型题",

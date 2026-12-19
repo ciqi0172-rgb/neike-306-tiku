@@ -883,6 +883,346 @@
           "explanation": "材料指出孕激素维持子宫静息。"
         }
       ]
+    },
+    {
+      "id": "ttsx-phys-g11",
+      "topic": "天天师兄5小时",
+      "title": "听觉传导与耳蜗",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "外耳道"
+        },
+        {
+          "key": "B",
+          "label": "鼓膜-听骨链-前庭窗膜"
+        },
+        {
+          "key": "C",
+          "label": "耳蜗底部基底膜"
+        },
+        {
+          "key": "D",
+          "label": "耳蜗顶部基底膜"
+        },
+        {
+          "key": "E",
+          "label": "传音性耳聋"
+        }
+      ],
+      "stems": [
+        {
+          "text": "材料所述主要气传导通路中，首先发挥增压作用的是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出外耳道具有增压作用。"
+        },
+        {
+          "text": "鼓膜之后，继续将声振动传向前庭窗膜的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料给出的顺序为鼓膜-听骨链-前庭窗膜。"
+        },
+        {
+          "text": "高频声波最大振幅靠近的基底膜部位是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出高频声波传播近，最大振幅靠近蜗底。"
+        },
+        {
+          "text": "外耳或中耳病变导致的耳聋属于：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列举外耳道、鼓膜、鼓室、咽鼓管和听骨链病变。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g12",
+      "topic": "天天师兄5小时",
+      "title": "神经递质作用与清除",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "肉毒素"
+        },
+        {
+          "key": "B",
+          "label": "破伤风毒素"
+        },
+        {
+          "key": "C",
+          "label": "阿米替林"
+        },
+        {
+          "key": "D",
+          "label": "利血平"
+        },
+        {
+          "key": "E",
+          "label": "乙酰唑胺"
+        }
+      ],
+      "stems": [
+        {
+          "text": "抑制神经肌接头释放ACh并导致柔软性麻痹的是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料明确将肉毒素与神经肌接头ACh释放受抑联系。"
+        },
+        {
+          "text": "抑制闰绍细胞释放甘氨酸相关回返抑制的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料将该作用归于破伤风毒素。"
+        },
+        {
+          "text": "抑制突触前膜依赖Na的递质再摄取的药物是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列举三环类抗抑郁药阿米替林。"
+        },
+        {
+          "text": "抑制突触囊泡膜依赖H的递质再摄取的药物是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出利血平。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g13",
+      "topic": "天天师兄5小时",
+      "title": "脊髓反射与去大脑僵直",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "屈肌反射增强"
+        },
+        {
+          "key": "B",
+          "label": "伸肌反射减弱"
+        },
+        {
+          "key": "C",
+          "label": "牵张反射增强"
+        },
+        {
+          "key": "D",
+          "label": "去大脑僵直"
+        },
+        {
+          "key": "E",
+          "label": "脑干病变提示"
+        }
+      ],
+      "stems": [
+        {
+          "text": "脊髓休克后部分脊髓反射恢复时，材料列出的屈肌反射变化是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出屈肌反射增强。"
+        },
+        {
+          "text": "脊髓休克后部分脊髓反射恢复时，材料列出的伸肌反射变化是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出伸肌反射减弱。"
+        },
+        {
+          "text": "脊髓休克后部分脊髓反射恢复时，材料列出的牵张反射变化是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出牵张反射增强。"
+        },
+        {
+          "text": "去大脑僵直提示病变侵犯：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出去大脑僵直提示脑干病变，预后不良。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g14",
+      "topic": "天天师兄5小时",
+      "title": "肾脏浓缩与酸碱调节",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "细胞外液缓冲系统"
+        },
+        {
+          "key": "B",
+          "label": "肺"
+        },
+        {
+          "key": "C",
+          "label": "肾"
+        },
+        {
+          "key": "D",
+          "label": "NH₄⁺/NH₃排泌"
+        },
+        {
+          "key": "E",
+          "label": "集合管内髓部"
+        }
+      ],
+      "stems": [
+        {
+          "text": "维持酸碱平衡时首先发挥作用的是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料顺序为细胞外液缓冲系统、肺、肾。"
+        },
+        {
+          "text": "酸碱平衡调节中最重要、最持久的是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出肾最重要、最持久。"
+        },
+        {
+          "text": "慢性酸中毒时，材料强调的关键排泌环节是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出慢性酸中毒泌NH₄⁺/NH₃是关键。"
+        },
+        {
+          "text": "肾小管液渗透压变化最大的部位是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出集合管内髓部渗透压变化最大。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g15",
+      "topic": "天天师兄5小时",
+      "title": "生殖激素与妊娠",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "LH"
+        },
+        {
+          "key": "B",
+          "label": "FSH"
+        },
+        {
+          "key": "C",
+          "label": "雌三醇E3"
+        },
+        {
+          "key": "D",
+          "label": "孕激素"
+        },
+        {
+          "key": "E",
+          "label": "胎盘"
+        }
+      ],
+      "stems": [
+        {
+          "text": "维持生精并促进内膜细胞胆固醇转化为孕激素、雄激素的是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为LH作用。"
+        },
+        {
+          "text": "启动生精并促进颗粒细胞芳香化酶作用的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列为FSH作用。"
+        },
+        {
+          "text": "妊娠10周后用于检查胎儿宫内存活的指标是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出检查E3。"
+        },
+        {
+          "text": "维持妊娠期子宫处于静息状态的是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出孕激素维持妊娠期子宫静息。"
+        }
+      ]
     }
   ]
 }

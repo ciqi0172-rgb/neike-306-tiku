@@ -233,22 +233,26 @@
         },
         {
           "key": "B",
-          "label": "静脉石/动脉石"
+          "label": "静脉石"
         },
         {
           "key": "C",
-          "label": "凋亡"
+          "label": "动脉石"
         },
         {
           "key": "D",
-          "label": "液化性坏死"
+          "label": "凋亡"
         },
         {
           "key": "E",
-          "label": "纤维素样坏死"
+          "label": "液化性坏死"
         },
         {
           "key": "F",
+          "label": "纤维素样坏死"
+        },
+        {
+          "key": "G",
           "label": "湿性坏疽"
         }
       ],
@@ -265,16 +269,17 @@
         {
           "text": "血栓发生营养不良性钙化形成的是：",
           "answer": [
-            "B"
+            "B",
+            "C"
           ],
-          "answerMode": "单选",
+          "answerMode": "多选",
           "explanation": "材料对应静脉石/动脉石。",
           "number": 2
         },
         {
           "text": "基因调控的主动程序性死亡，质膜完整且无炎症反应的是：",
           "answer": [
-            "C"
+            "D"
           ],
           "answerMode": "单选",
           "explanation": "材料给出的凋亡特征包括无细胞自溶、无炎症反应。",
@@ -283,7 +288,7 @@
         {
           "text": "脑、脊髓、病毒性肝炎溶解性坏死可见的坏死类型是：",
           "answer": [
-            "D"
+            "E"
           ],
           "answerMode": "单选",
           "explanation": "材料将这些部位或情形列为液化性坏死。",
@@ -292,7 +297,7 @@
         {
           "text": "结缔组织及小血管壁胶原纤维坏死属于：",
           "answer": [
-            "E"
+            "F"
           ],
           "answerMode": "单选",
           "explanation": "材料列出纤维素/纤维蛋白样坏死。",
@@ -301,7 +306,7 @@
         {
           "text": "动静脉均闭塞相关，可见于阑尾、子宫、肺、肠和胆囊的是：",
           "answer": [
-            "F"
+            "G"
           ],
           "answerMode": "单选",
           "explanation": "材料对应湿性坏疽。",
@@ -437,63 +442,77 @@
         },
         {
           "key": "F",
-          "label": "肉瘤/绒癌/肝细胞癌"
+          "label": "肉瘤"
+        },
+        {
+          "key": "G",
+          "label": "绒癌"
+        },
+        {
+          "key": "H",
+          "label": "肝细胞癌"
+        },
+        {
+          "key": "I",
+          "label": "甲状腺滤泡癌"
+        },
+        {
+          "key": "J",
+          "label": "肺腺癌"
         }
       ],
       "stems": [
         {
+          "number": 1,
           "text": "用于判断分化方向、分类并决定生物学行为的是：",
           "answer": [
             "A"
           ],
-          "answerMode": "单选",
-          "explanation": "材料将这些作用归于肿瘤实质（肿瘤细胞）。",
-          "number": 1
+          "answerMode": "单选"
         },
         {
+          "number": 2,
           "text": "描述生长范围和播散程度的是：",
           "answer": [
             "B"
           ],
-          "answerMode": "单选",
-          "explanation": "材料指出T涉及原发灶大小、浸润深度和范围。",
-          "number": 2
+          "answerMode": "单选"
         },
         {
+          "number": 3,
           "text": "根据异型性、分化程度及核分裂象判断的是：",
           "answer": [
             "C"
           ],
-          "answerMode": "单选",
-          "explanation": "材料指出级别越高恶性度越大。",
-          "number": 3
+          "answerMode": "单选"
         },
         {
+          "number": 4,
           "text": "对化疗敏感的肿瘤具有的特点是：",
           "answer": [
             "D"
           ],
-          "answerMode": "单选",
-          "explanation": "材料指出生长分数高。",
-          "number": 4
+          "answerMode": "单选"
         },
         {
-          "text": "最早、最常见淋巴转移的通常是：",
+          "number": 5,
+          "text": "最早、最常见淋巴转移的通常是哪类肿瘤？",
           "answer": [
             "E"
           ],
-          "answerMode": "单选",
-          "explanation": "材料指出多数癌最早最常见淋巴转移。",
-          "number": 5
+          "answerMode": "单选"
         },
         {
-          "text": "哪类肿瘤在材料中被列为早期常见血道转移？",
+          "number": 6,
+          "text": "材料列举的早期常见血道转移肿瘤包括哪些？",
           "answer": [
-            "F"
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
           ],
-          "answerMode": "单选",
-          "explanation": "材料列出肉瘤、绒癌、肝细胞癌、甲状腺滤泡癌、肺腺癌。",
-          "number": 6
+          "answerMode": "多选"
         }
       ]
     },
@@ -748,7 +767,7 @@
         },
         {
           "key": "D",
-          "label": "早期食管癌/胃癌"
+          "label": "黏膜/黏膜下层且未侵肌层"
         },
         {
           "key": "E",
@@ -792,7 +811,7 @@
           "number": 3
         },
         {
-          "text": "累及黏膜层或黏膜下层、未侵犯肌层的食管癌和胃癌称为：",
+          "text": "食管癌和胃癌中，肿瘤局限于黏膜或黏膜下层且未侵犯肌层称为：",
           "answer": [
             "D"
           ],
@@ -1323,7 +1342,7 @@
       "options": [
         {
           "key": "A",
-          "label": "基底节/内囊"
+          "label": "基底节-内囊区"
         },
         {
           "key": "B",
@@ -1409,7 +1428,7 @@
         },
         {
           "key": "C",
-          "label": "MSH/MLH错配修复基因"
+          "label": "MSH"
         },
         {
           "key": "D",
@@ -1434,6 +1453,10 @@
         {
           "key": "I",
           "label": "nm23表达下降"
+        },
+        {
+          "key": "J",
+          "label": "MLH"
         }
       ],
       "stems": [
@@ -1861,7 +1884,7 @@
       "options": [
         {
           "key": "A",
-          "label": "直肠/乙状结肠/肝"
+          "label": "直肠"
         },
         {
           "key": "B",
@@ -1894,16 +1917,26 @@
         {
           "key": "I",
           "label": "狼疮LE细胞"
+        },
+        {
+          "key": "J",
+          "label": "乙状结肠"
+        },
+        {
+          "key": "K",
+          "label": "肝"
         }
       ],
       "stems": [
         {
           "number": 1,
-          "text": "血吸虫虫卵主要沉着的部位组合",
+          "text": "血吸虫虫卵主要沉着的部位包括：",
           "answer": [
-            "A"
+            "A",
+            "J",
+            "K"
           ],
-          "answerMode": "单选"
+          "answerMode": "多选"
         },
         {
           "number": 2,

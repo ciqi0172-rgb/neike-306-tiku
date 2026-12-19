@@ -436,18 +436,26 @@
         },
         {
           "key": "D",
-          "label": "草酸/枸橼酸"
+          "label": "草酸"
         },
         {
           "key": "E",
-          "label": "肝素"
+          "label": "枸橼酸"
         },
         {
           "key": "F",
-          "label": "t-PA、u-PA"
+          "label": "肝素"
         },
         {
           "key": "G",
+          "label": "t-PA"
+        },
+        {
+          "key": "H",
+          "label": "u-PA"
+        },
+        {
+          "key": "I",
           "label": "因子XIII"
         }
       ],
@@ -482,16 +490,17 @@
         {
           "text": "螯合Ca、用于体外抗凝的是：",
           "answer": [
-            "D"
+            "D",
+            "E"
           ],
-          "answerMode": "单选",
+          "answerMode": "多选",
           "explanation": "材料列出草酸、枸橼酸。",
           "number": 4
         },
         {
           "text": "增强抗凝血酶活性而间接抗凝的物质是：",
           "answer": [
-            "E"
+            "F"
           ],
           "answerMode": "单选",
           "explanation": "肝素主要通过增强抗凝血酶活性间接抗凝。",
@@ -500,7 +509,7 @@
         {
           "text": "使可溶性纤维蛋白单体交织成网并变得不溶的因子是：",
           "answer": [
-            "G"
+            "I"
           ],
           "answerMode": "单选",
           "explanation": "材料对应因子13。",
@@ -1248,7 +1257,7 @@
         },
         {
           "key": "D",
-          "label": "NH₄⁺/NH₃排泌"
+          "label": "NH₄⁺排泌"
         },
         {
           "key": "E",
@@ -1717,7 +1726,11 @@
         },
         {
           "key": "K",
-          "label": "长时程增强/压抑"
+          "label": "长时程增强"
+        },
+        {
+          "key": "L",
+          "label": "长时程压抑"
         }
       ],
       "stems": [
@@ -1789,9 +1802,10 @@
           "number": 9,
           "text": "各种形式学习记忆的重要突触效能基础包括：",
           "answer": [
-            "K"
+            "K",
+            "L"
           ],
-          "answerMode": "单选"
+          "answerMode": "多选"
         },
         {
           "number": 10,
@@ -1829,7 +1843,7 @@
         },
         {
           "key": "C",
-          "label": "血钠/血钾对醛固酮"
+          "label": "血钾升高对醛固酮"
         },
         {
           "key": "D",
@@ -1846,6 +1860,10 @@
         {
           "key": "G",
           "label": "皮质醇昼夜节律"
+        },
+        {
+          "key": "H",
+          "label": "血钠下降对醛固酮"
         }
       ],
       "stems": [
@@ -1867,7 +1885,7 @@
         },
         {
           "number": 3,
-          "text": "直接反馈调节中，血钠、血钾变化对应调节的激素是：",
+          "text": "血钾升高直接反馈调节的激素是：",
           "answer": [
             "C"
           ],
@@ -1902,6 +1920,14 @@
           "text": "清晨觉醒前达到高峰的激素节律相关指标",
           "answer": [
             "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "血钠下降直接反馈调节的激素是：",
+          "answer": [
+            "H"
           ],
           "answerMode": "单选"
         }
@@ -1945,18 +1971,14 @@
         },
         {
           "key": "E",
-          "label": "NH₄⁺/NH₃排泌"
-        },
-        {
-          "key": "F",
           "label": "双凹圆盘形态"
         },
         {
-          "key": "G",
+          "key": "F",
           "label": "EPO"
         },
         {
-          "key": "H",
+          "key": "G",
           "label": "PTB结构域"
         }
       ],
@@ -1995,14 +2017,6 @@
         },
         {
           "number": 5,
-          "text": "慢性酸中毒时，材料强调维持酸碱平衡的关键排泌形式是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
           "text": "红细胞可塑变形性最重要的形态基础是：",
           "answer": [
             "F"
@@ -2010,18 +2024,18 @@
           "answerMode": "单选"
         },
         {
-          "number": 7,
+          "number": 6,
           "text": "缺氧经HIF途径促进表达、抑制晚期红系祖细胞凋亡的因子是：",
           "answer": [
-            "G"
+            "F"
           ],
           "answerMode": "单选"
         },
         {
-          "number": 8,
+          "number": 7,
           "text": "材料列举的另一种可识别磷酸化酪氨酸的结构域是：",
           "answer": [
-            "H"
+            "G"
           ],
           "answerMode": "单选"
         }

@@ -5,8 +5,8 @@
     "sourcePages": 14,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 31,
-    "stemCount": 180
+    "groupCount": 30,
+    "stemCount": 175
   },
   "topics": [
     "天天师兄5小时"
@@ -1234,78 +1234,6 @@
     },
     {
       "id": "ttsx-phys-g15",
-      "topic": "天天师兄5小时",
-      "title": "生殖激素与妊娠",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "生理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "LH"
-        },
-        {
-          "key": "B",
-          "label": "FSH"
-        },
-        {
-          "key": "C",
-          "label": "雌三醇E3"
-        },
-        {
-          "key": "D",
-          "label": "孕激素"
-        },
-        {
-          "key": "E",
-          "label": "胎盘"
-        }
-      ],
-      "stems": [
-        {
-          "text": "维持生精并促进内膜细胞胆固醇转化为孕激素、雄激素的是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为LH作用。",
-          "number": 1
-        },
-        {
-          "text": "启动生精并促进颗粒细胞芳香化酶作用的是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为FSH作用。",
-          "number": 2
-        },
-        {
-          "text": "妊娠10周后用于检查胎儿宫内存活的指标是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出检查E3。",
-          "number": 3
-        },
-        {
-          "text": "维持妊娠期子宫处于静息状态的是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出孕激素维持妊娠期子宫静息。",
-          "number": 4
-        }
-      ]
-    },
-    {
-      "id": "ttsx-phys-g16",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "血液",
@@ -1397,7 +1325,7 @@
       "hideSource": false
     },
     {
-      "id": "ttsx-phys-g17",
+      "id": "ttsx-phys-g16",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "呼吸",
@@ -1485,7 +1413,7 @@
       "hideSource": false
     },
     {
-      "id": "ttsx-phys-g18",
+      "id": "ttsx-phys-g17",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "消化与能量代谢",
@@ -1573,7 +1501,7 @@
       "hideSource": false
     },
     {
-      "id": "ttsx-phys-g19",
+      "id": "ttsx-phys-g18",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "视觉与听觉",
@@ -1677,7 +1605,7 @@
       "hideSource": false
     },
     {
-      "id": "ttsx-phys-g20",
+      "id": "ttsx-phys-g19",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "神经系统",
@@ -1821,7 +1749,7 @@
       "hideSource": false
     },
     {
-      "id": "ttsx-phys-g21",
+      "id": "ttsx-phys-g20",
       "subject": "生理",
       "topic": "天天师兄5小时",
       "lecture": "内分泌与生殖",
@@ -1925,7 +1853,7 @@
       "hideSource": false
     },
     {
-      "id": "ttsx-phys-g22",
+      "id": "ttsx-phys-g21",
       "topic": "天天师兄5小时",
       "title": "第二信使、酸碱与红细胞补充",
       "kindLabel": "B型题",
@@ -2026,7 +1954,7 @@
       ]
     },
     {
-      "id": "ttsx-phys-g23",
+      "id": "ttsx-phys-g22",
       "topic": "天天师兄5小时",
       "title": "心肌电活动与冠脉调节补充",
       "kindLabel": "B型题",
@@ -2102,14 +2030,6 @@
         },
         {
           "number": 5,
-          "text": "血流阻力与哪一血管参数呈正比？",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
           "text": "冠脉血流在心动周期中的哪个阶段可急剧增加并在早期达峰？",
           "answer": [
             "F"
@@ -2117,7 +2037,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 7,
+          "number": 6,
           "text": "夹闭颈总动脉后，首先发生的窦部压力变化是：",
           "answer": [
             "G"
@@ -2127,7 +2047,7 @@
       ]
     },
     {
-      "id": "ttsx-phys-g24",
+      "id": "ttsx-phys-g23",
       "topic": "天天师兄5小时",
       "title": "肾小球滤过与清除率补充",
       "kindLabel": "B型题",
@@ -2216,7 +2136,7 @@
       ]
     },
     {
-      "id": "ttsx-phys-g25",
+      "id": "ttsx-phys-g24",
       "topic": "天天师兄5小时",
       "title": "钙代谢与孕激素作用补充",
       "kindLabel": "B型题",
@@ -2293,7 +2213,7 @@
       ]
     },
     {
-      "id": "ttsx-phys-g26",
+      "id": "ttsx-phys-g25",
       "topic": "天天师兄5小时",
       "title": "凝血因子与交叉配血补充",
       "kindLabel": "B型题",
@@ -2361,7 +2281,7 @@
         },
         {
           "number": 4,
-          "text": "材料列举的凝血辅因子之一是：",
+          "text": "凝血辅因子列表中，材料列举的第五因子是：",
           "answer": [
             "D"
           ],
@@ -2394,7 +2314,7 @@
       ]
     },
     {
-      "id": "ttsx-phys-g27",
+      "id": "ttsx-phys-g26",
       "topic": "天天师兄5小时",
       "title": "血流阻力与动脉血压补充",
       "kindLabel": "B型题",
@@ -2495,7 +2415,7 @@
       ]
     },
     {
-      "id": "ttsx-phys-g28",
+      "id": "ttsx-phys-g27",
       "topic": "天天师兄5小时",
       "title": "胸廓弹性与肺泡表面活性补充",
       "kindLabel": "B型题",
@@ -2580,7 +2500,7 @@
       ]
     },
     {
-      "id": "ttsx-phys-g29",
+      "id": "ttsx-phys-g28",
       "topic": "天天师兄5小时",
       "title": "胆汁、脂溶性维生素与能量代谢补充",
       "kindLabel": "B型题",
@@ -2681,7 +2601,7 @@
       ]
     },
     {
-      "id": "ttsx-phys-g30",
+      "id": "ttsx-phys-g29",
       "topic": "天天师兄5小时",
       "title": "神经系统感觉与自主神经补充",
       "kindLabel": "B型题",
@@ -2766,7 +2686,7 @@
       ]
     },
     {
-      "id": "ttsx-phys-g31",
+      "id": "ttsx-phys-g30",
       "topic": "天天师兄5小时",
       "title": "胰岛素、生长激素与孕激素补充",
       "kindLabel": "B型题",

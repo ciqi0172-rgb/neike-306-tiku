@@ -951,6 +951,394 @@
           "explanation": "材料对应浸润性小叶癌。"
         }
       ]
+    },
+    {
+      "id": "ttsx-path-g11",
+      "topic": "天天师兄5小时",
+      "title": "癌前病变与大肠息肉病",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "异型/不典型增生"
+        },
+        {
+          "key": "B",
+          "label": "Barrett食管"
+        },
+        {
+          "key": "C",
+          "label": "胃腺瘤性息肉"
+        },
+        {
+          "key": "D",
+          "label": "家族性腺瘤性息肉病"
+        },
+        {
+          "key": "E",
+          "label": "Gardner综合征"
+        },
+        {
+          "key": "F",
+          "label": "Turcot综合征"
+        }
+      ],
+      "stems": [
+        {
+          "text": "材料列举的癌前病变形态学基础是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料将异型/不典型增生列为癌前病变。"
+        },
+        {
+          "text": "与食管腺癌相关、需定期胃镜复查的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出Barrett食管。"
+        },
+        {
+          "text": "材料列举的胃部癌前病变之一是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出胃腺瘤性息肉。"
+        },
+        {
+          "text": "癌变率达100%的息肉病是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料明确指出家族性腺瘤性息肉病100%癌变。"
+        },
+        {
+          "text": "肠息肉病合并多发性骨瘤和软组织瘤的是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应Gardner肠息肉病。"
+        },
+        {
+          "text": "胶质瘤-息肉病综合征是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应Turcot综合征。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g12",
+      "topic": "天天师兄5小时",
+      "title": "肾小球免疫荧光与肾外观",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "颗粒状"
+        },
+        {
+          "key": "B",
+          "label": "线状"
+        },
+        {
+          "key": "C",
+          "label": "无免疫荧光"
+        },
+        {
+          "key": "D",
+          "label": "急性肾炎"
+        },
+        {
+          "key": "E",
+          "label": "慢性肾盂肾炎"
+        },
+        {
+          "key": "F",
+          "label": "缓进型高血压相关固缩肾"
+        }
+      ],
+      "stems": [
+        {
+          "text": "肾小球疾病免疫荧光最常见的表现是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出多数为颗粒状。"
+        },
+        {
+          "text": "Ⅰ型急进性肾炎的免疫荧光表现是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出Ⅰ型为线状。"
+        },
+        {
+          "text": "Ⅲ型急进性肾炎及脂性肾病可见：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出免疫荧光没有。"
+        },
+        {
+          "text": "大红肾/蚤咬肾对应：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应急性肾炎。"
+        },
+        {
+          "text": "不对称缩小的瘢痕肾/马鞍肾对应：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应慢性肾盂肾炎。"
+        },
+        {
+          "text": "对称缩小的颗粒性固缩肾，其原发性原因可为：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出原发性缓进型高血压。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g13",
+      "topic": "天天师兄5小时",
+      "title": "结核病类型与播散",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "原发性肺结核"
+        },
+        {
+          "key": "B",
+          "label": "慢性纤维空洞型肺结核"
+        },
+        {
+          "key": "C",
+          "label": "淋巴道或血道播散"
+        },
+        {
+          "key": "D",
+          "label": "支气管播散"
+        },
+        {
+          "key": "E",
+          "label": "厚壁空洞与广泛纤维化"
+        }
+      ],
+      "stems": [
+        {
+          "text": "初次感染且无免疫力相关的肺结核类型是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出这是原发性与继发性肺结核的关键区别。"
+        },
+        {
+          "text": "原发灶附近肺门淋巴结肿大、呈哑铃状，相关类型是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出原发灶、淋巴管炎和肺门淋巴结肿大。"
+        },
+        {
+          "text": "开放性、传染性强且可见厚壁空洞的类型是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应慢性纤维空洞型肺结核。"
+        },
+        {
+          "text": "慢性纤维空洞型肺结核主要经何途径播散？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出主要经支气管播散。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g14",
+      "topic": "天天师兄5小时",
+      "title": "心血管病理与高血压",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "基底节/内囊"
+        },
+        {
+          "key": "B",
+          "label": "坏死性细动脉炎"
+        },
+        {
+          "key": "C",
+          "label": "洋葱皮样增生性小动脉硬化"
+        },
+        {
+          "key": "D",
+          "label": "主动脉后壁及分支开口"
+        },
+        {
+          "key": "E",
+          "label": "左心房后壁"
+        }
+      ],
+      "stems": [
+        {
+          "text": "缓进型高血压脑出血好发部位是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出基底节、内囊多见，与豆纹动脉破裂相关。"
+        },
+        {
+          "text": "急进型高血压可见的血管病变是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料列出坏死性细动脉炎。"
+        },
+        {
+          "text": "急进型高血压增生性小动脉硬化的形态是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料称洋葱皮样。"
+        },
+        {
+          "text": "主动脉粥样硬化好发部位是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出主动脉后壁及分支开口处，腹主动脉最严重。"
+        },
+        {
+          "text": "风湿性心内膜炎的McCallum斑位于：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出左心房后壁。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g15",
+      "topic": "天天师兄5小时",
+      "title": "卵巢肿瘤与乳腺癌特征",
+      "kindLabel": "B型题/单选混合",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "天天师兄5小时",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "绒毛膜癌"
+        },
+        {
+          "key": "B",
+          "label": "内胚窦瘤/卵黄囊瘤"
+        },
+        {
+          "key": "C",
+          "label": "粒层细胞瘤"
+        },
+        {
+          "key": "D",
+          "label": "浸润性小叶癌"
+        },
+        {
+          "key": "E",
+          "label": "雌激素暴露时间延长"
+        }
+      ],
+      "stems": [
+        {
+          "text": "AFP、疏网状结构及S-D小体相关的是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应内胚窦瘤/卵黄囊瘤。"
+        },
+        {
+          "text": "Call-Exner小体、核沟及咖啡豆样核相关的是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应粒层细胞瘤。"
+        },
+        {
+          "text": "单行串珠/列兵状排列、常转移至脑脊液和浆膜表面的乳腺癌类型是：",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料对应浸润性小叶癌。"
+        },
+        {
+          "text": "月经早、绝经晚、晚育不育和肥胖共同指向哪类暴露时间延长？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "材料指出这些因素延长雌激素暴露时间。"
+        }
+      ]
     }
   ]
 }

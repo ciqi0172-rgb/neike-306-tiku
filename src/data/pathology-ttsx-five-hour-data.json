@@ -5,8 +5,8 @@
     "sourcePages": 8,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 17,
-    "stemCount": 60
+    "groupCount": 24,
+    "stemCount": 149
   },
   "topics": [
     "天天师兄5小时"
@@ -1381,6 +1381,1285 @@
             "B"
           ],
           "answerMode": "单选"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g18",
+      "topic": "天天师兄5小时",
+      "title": "细胞适应、损伤与修复",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "细胞适应、损伤与修复",
+      "sourcePage": "第1-2页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "横向对照",
+      "options": [
+        {
+          "key": "A",
+          "label": "假性肥大"
+        },
+        {
+          "key": "B",
+          "label": "压迫性萎缩"
+        },
+        {
+          "key": "C",
+          "label": "去神经性萎缩"
+        },
+        {
+          "key": "D",
+          "label": "腺上皮化生"
+        },
+        {
+          "key": "E",
+          "label": "水样变性"
+        },
+        {
+          "key": "F",
+          "label": "脂肪变性"
+        },
+        {
+          "key": "G",
+          "label": "Mallory小体"
+        },
+        {
+          "key": "H",
+          "label": "Russell小体"
+        },
+        {
+          "key": "I",
+          "label": "脂褐素"
+        },
+        {
+          "key": "J",
+          "label": "含铁血黄素"
+        },
+        {
+          "key": "K",
+          "label": "转移性钙化"
+        },
+        {
+          "key": "L",
+          "label": "凋亡"
+        },
+        {
+          "key": "M",
+          "label": "液化性坏死"
+        },
+        {
+          "key": "N",
+          "label": "纤维素样坏死"
+        },
+        {
+          "key": "O",
+          "label": "肌成纤维细胞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "实质细胞萎缩而间质脂肪组织增生，器官外观反而增大，称为？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 2,
+          "text": "尿路梗阻导致肾盂肾盏扩张并压迫肾实质，属于哪种萎缩机制？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 3,
+          "text": "失去神经的营养作用后发生的组织萎缩属于？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 4,
+          "text": "慢性萎缩性胃炎中，胃腺上皮转变为肠型上皮属于哪类改变？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 5,
+          "text": "线粒体等细胞器肿胀相关的可逆性损伤是？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 6,
+          "text": "槟榔肝、酒精肝或虎斑心中可见的细胞内脂质积聚是？",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 7,
+          "text": "酒精性肝损伤中肝细胞内的玻璃样小体是？",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 8,
+          "text": "慢性炎症时浆细胞内蓄积免疫球蛋白形成的小体是？",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 9,
+          "text": "与溶酶体消化产物及细胞老化相关的消耗性色素是？",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 10,
+          "text": "巨噬细胞吞噬并降解血红蛋白后可形成的色素是？",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 11,
+          "text": "血钙升高后可在胃、肾、肺及正常血管等处发生的钙化是？",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 12,
+          "text": "质膜完整、无明显炎症反应且由基因调控的主动细胞死亡是？",
+          "answer": [
+            "L"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 13,
+          "text": "脑组织缺血后常见、形成囊腔的坏死类型是？",
+          "answer": [
+            "M"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 14,
+          "text": "小血管壁及结缔组织胶原可发生的特殊坏死类型是？",
+          "answer": [
+            "N"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 15,
+          "text": "促进创口收缩的肉芽组织细胞是？",
+          "answer": [
+            "O"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g19",
+      "topic": "天天师兄5小时",
+      "title": "炎症类型与介质线索",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "炎症类型与介质线索",
+      "sourcePage": "第2-3页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "横向对照",
+      "options": [
+        {
+          "key": "A",
+          "label": "血管反应"
+        },
+        {
+          "key": "B",
+          "label": "前列腺素"
+        },
+        {
+          "key": "C",
+          "label": "C5a"
+        },
+        {
+          "key": "D",
+          "label": "中性粒细胞"
+        },
+        {
+          "key": "E",
+          "label": "浆细胞"
+        },
+        {
+          "key": "F",
+          "label": "异物巨细胞"
+        },
+        {
+          "key": "G",
+          "label": "浆液性炎"
+        },
+        {
+          "key": "H",
+          "label": "纤维素性炎"
+        },
+        {
+          "key": "I",
+          "label": "化脓性炎"
+        },
+        {
+          "key": "J",
+          "label": "肉芽肿性炎"
+        },
+        {
+          "key": "K",
+          "label": "出血性炎"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "材料强调，炎症反应的中心环节是？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 2,
+          "text": "发热相关介质中，材料列举的脂质介质是？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 3,
+          "text": "疼痛相关介质包括缓激肽、P物质及哪类脂质介质？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 4,
+          "text": "可参与白细胞趋化、并在补体系统中发挥作用的片段之一是？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 5,
+          "text": "急性化脓性炎症最具代表性的渗出细胞是？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 6,
+          "text": "慢性肾盂肾炎等慢性炎症中，常见的主要浸润细胞包括淋巴细胞和哪种细胞？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 7,
+          "text": "血吸虫虫卵周围慢性肉芽肿可见的多核细胞是？",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 8,
+          "text": "黏膜、浆膜、滑膜或皮肤水疱中可出现的炎症类型是？",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 9,
+          "text": "大叶性肺炎、绒毛心及部分假膜性炎相关的类型是？",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 10,
+          "text": "流脑、小叶性肺炎、肾盂肾炎和急性阑尾炎常归入哪类炎症？",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 11,
+          "text": "结核、梅毒树胶肿、血吸虫虫卵结节可归入哪类炎症？",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 12,
+          "text": "钩端螺旋体病、炭疽、鼠疫等可见的炎症类型是？",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g20",
+      "topic": "天天师兄5小时",
+      "title": "肿瘤生物学与癌前病变",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "肿瘤生物学与癌前病变",
+      "sourcePage": "第3-4页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "横向对照",
+      "options": [
+        {
+          "key": "A",
+          "label": "肿瘤实质"
+        },
+        {
+          "key": "B",
+          "label": "分期"
+        },
+        {
+          "key": "C",
+          "label": "分级"
+        },
+        {
+          "key": "D",
+          "label": "生长分数"
+        },
+        {
+          "key": "E",
+          "label": "异质性"
+        },
+        {
+          "key": "F",
+          "label": "Ki-67"
+        },
+        {
+          "key": "G",
+          "label": "ALP"
+        },
+        {
+          "key": "H",
+          "label": "MSH和MLH"
+        },
+        {
+          "key": "I",
+          "label": "家族性腺瘤性息肉病"
+        },
+        {
+          "key": "J",
+          "label": "Gardner综合征"
+        },
+        {
+          "key": "K",
+          "label": "Turcot综合征"
+        },
+        {
+          "key": "L",
+          "label": "Barrett食管"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "决定肿瘤分化方向、分类并影响生物学行为的主要成分是？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 2,
+          "text": "依据原发灶大小、浸润深度及播散范围判断的指标是？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 3,
+          "text": "依据分化程度、核分裂象等评估恶性程度的指标是？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 4,
+          "text": "对化疗较敏感的肿瘤通常具有哪种增殖特点？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 5,
+          "text": "单克隆肿瘤细胞形成不同生长侵袭特性亚群的现象是？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 6,
+          "text": "用于反映肿瘤细胞增殖活性的标志物是？",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 7,
+          "text": "骨肉瘤、成骨性骨转移或胆道梗阻时可升高的酶指标之一是？",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 8,
+          "text": "与遗传性非息肉病性大肠癌相关的错配修复基因是？",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 9,
+          "text": "具有极高大肠癌风险的遗传性息肉病是？",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 10,
+          "text": "肠息肉病同时合并多发骨瘤及软组织瘤的综合征是？",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 11,
+          "text": "同时出现胶质瘤和肠息肉病的综合征是？",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 12,
+          "text": "反流导致食管下段上皮由鳞状转为柱状、并需内镜随访的病变是？",
+          "answer": [
+            "L"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g21",
+      "topic": "天天师兄5小时",
+      "title": "肺部、心血管与高血压病理",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "肺部、心血管与高血压病理",
+      "sourcePage": "第4页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "横向对照",
+      "options": [
+        {
+          "key": "A",
+          "label": "腺泡中央型肺气肿"
+        },
+        {
+          "key": "B",
+          "label": "间质性肺气肿"
+        },
+        {
+          "key": "C",
+          "label": "透明膜"
+        },
+        {
+          "key": "D",
+          "label": "小细胞肺癌"
+        },
+        {
+          "key": "E",
+          "label": "豆纹动脉"
+        },
+        {
+          "key": "F",
+          "label": "洋葱皮样改变"
+        },
+        {
+          "key": "G",
+          "label": "腹主动脉"
+        },
+        {
+          "key": "H",
+          "label": "McCallum斑"
+        },
+        {
+          "key": "I",
+          "label": "心衰细胞"
+        },
+        {
+          "key": "J",
+          "label": "溃疡底小动脉内膜炎"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "最常见的阻塞性肺气肿类型，且常与慢支相关的是？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 2,
+          "text": "肋骨骨折、胸部穿透伤或剧烈咳嗽后可出现串珠状气泡的是？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 3,
+          "text": "ARDS最典型的肺组织病变是？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 4,
+          "text": "燕麦细胞、假菊形团、恶性度高且对放化疗敏感，提示哪种肺癌？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 5,
+          "text": "缓进型高血压时基底节和内囊出血常涉及哪条动脉？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 6,
+          "text": "急进型高血压时增生性小动脉硬化呈现的形态是？",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 7,
+          "text": "主动脉粥样硬化最严重的常见部位是？",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 8,
+          "text": "风湿性心内膜炎时左心房后壁局灶性增厚称为什么？",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 9,
+          "text": "慢性左心衰或慢性肺淤血时，肺泡腔内含铁血黄素巨噬细胞称为？",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 10,
+          "text": "胃溃疡底部导致不易愈合的血管病变是？",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g22",
+      "topic": "天天师兄5小时",
+      "title": "肝病、消化道肿瘤与肾小球",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "肝病、消化道肿瘤与肾小球",
+      "sourcePage": "第4-5页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "横向对照",
+      "options": [
+        {
+          "key": "A",
+          "label": "毛玻璃样肝细胞"
+        },
+        {
+          "key": "B",
+          "label": "砂粒样细胞核"
+        },
+        {
+          "key": "C",
+          "label": "HCV相关脂肪变"
+        },
+        {
+          "key": "D",
+          "label": "亚急性重型肝炎"
+        },
+        {
+          "key": "E",
+          "label": "Budd-Chiari综合征"
+        },
+        {
+          "key": "F",
+          "label": "树枝状纤维"
+        },
+        {
+          "key": "G",
+          "label": "髓质型食管癌"
+        },
+        {
+          "key": "H",
+          "label": "缩窄型食管癌"
+        },
+        {
+          "key": "I",
+          "label": "溃疡型大肠癌"
+        },
+        {
+          "key": "J",
+          "label": "浸润型大肠癌"
+        },
+        {
+          "key": "K",
+          "label": "隆起型大肠癌"
+        },
+        {
+          "key": "L",
+          "label": "驼峰状致密物"
+        },
+        {
+          "key": "M",
+          "label": "双轨征"
+        },
+        {
+          "key": "N",
+          "label": "钉状突起"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "慢性乙肝中由HBsAg积聚、滑面内质网增生形成的肝细胞表现是？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 2,
+          "text": "慢性乙肝中与HBcAg及病毒复制活跃相关的核改变是？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 3,
+          "text": "脂肪变性、门管区淋巴滤泡及胆管损伤较突出提示哪种病毒相关肝炎？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 4,
+          "text": "肝缩小、网状支架塌陷并出现亚大块坏死的肝炎类型是？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 5,
+          "text": "肝静脉和/或下腔静脉阻塞引起的肝淤血相关病因是？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 6,
+          "text": "血吸虫肝病的窦前阻塞可形成何种纤维化形态？",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 7,
+          "text": "食管癌中最常见的组织形态类型是？",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 8,
+          "text": "食管癌环形生长导致管腔狭窄和梗阻，对应哪种形态？",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 9,
+          "text": "大肠癌中最常见的形态类型是？",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 10,
+          "text": "多见于左侧结肠、常导致梗阻且可便血的形态类型是？",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 11,
+          "text": "多见于右侧结肠、可出现腹部肿块及全身症状的形态类型是？",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 12,
+          "text": "急性弥漫增生性肾炎电镜下的特征性沉积物外观是？",
+          "answer": [
+            "L"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 13,
+          "text": "膜增生性肾炎光镜下可见的基底膜变化是？",
+          "answer": [
+            "M"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 14,
+          "text": "膜性肾病基底膜增厚后可见的突起是？",
+          "answer": [
+            "N"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g23",
+      "topic": "天天师兄5小时",
+      "title": "淋巴瘤、甲状腺与妇科肿瘤",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "淋巴瘤、甲状腺与妇科肿瘤",
+      "sourcePage": "第5-7页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "横向对照",
+      "options": [
+        {
+          "key": "A",
+          "label": "结节硬化型HL"
+        },
+        {
+          "key": "B",
+          "label": "NLPHL"
+        },
+        {
+          "key": "C",
+          "label": "MALT淋巴瘤"
+        },
+        {
+          "key": "D",
+          "label": "皮肤T细胞淋巴瘤"
+        },
+        {
+          "key": "E",
+          "label": "甲状腺乳头癌"
+        },
+        {
+          "key": "F",
+          "label": "甲状腺滤泡癌"
+        },
+        {
+          "key": "G",
+          "label": "甲状腺髓样癌"
+        },
+        {
+          "key": "H",
+          "label": "甲状腺未分化癌"
+        },
+        {
+          "key": "I",
+          "label": "子宫内膜异位症"
+        },
+        {
+          "key": "J",
+          "label": "子宫腺肌病"
+        },
+        {
+          "key": "K",
+          "label": "良性葡萄胎"
+        },
+        {
+          "key": "L",
+          "label": "侵袭性葡萄胎"
+        },
+        {
+          "key": "M",
+          "label": "绒毛膜癌"
+        },
+        {
+          "key": "N",
+          "label": "粒层细胞瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "经典型霍奇金淋巴瘤中最常见、常见青年女性纵隔肿块的亚型是？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 2,
+          "text": "有爆米花细胞且预后较好的淋巴瘤是？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 3,
+          "text": "与Hp胃炎相关、CD20/CD79a阳性且常见t(11;18)的淋巴瘤是？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 4,
+          "text": "具有脑回状细胞核及Pautrier微脓肿的淋巴瘤是？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 5,
+          "text": "具有砂粒体、毛玻璃样核、核沟及核内假包涵体的甲状腺癌是？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 6,
+          "text": "早期易经血道转移、与滤泡瘤主要依据浸润和转移鉴别的甲状腺癌是？",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 7,
+          "text": "来源于滤泡旁细胞、可分泌降钙素并伴淀粉样变的肿瘤是？",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 8,
+          "text": "预后最差、可呈小细胞或梭形细胞等形态的甲状腺癌是？",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 9,
+          "text": "异位内膜组织可形成卵巢巧克力囊肿的疾病是？",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 10,
+          "text": "子宫肌层内出现内膜腺体及间质的病变是？",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 11,
+          "text": "有水泡状绒毛但不侵犯肌层的滋养细胞病变是？",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 12,
+          "text": "有水泡状绒毛并侵犯肌层和/或血管的病变是？",
+          "answer": [
+            "L"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 13,
+          "text": "无水泡状绒毛、可发生血道转移且转移灶有时可自行消退的病变是？",
+          "answer": [
+            "M"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 14,
+          "text": "可见Call-Exner小体、核沟并分泌雌激素的卵巢肿瘤是？",
+          "answer": [
+            "N"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g24",
+      "topic": "天天师兄5小时",
+      "title": "感染、特殊细胞与动脉粥样硬化",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "感染、特殊细胞与动脉粥样硬化",
+      "sourcePage": "第7-8页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "横向对照",
+      "options": [
+        {
+          "key": "A",
+          "label": "Hoeppli现象"
+        },
+        {
+          "key": "B",
+          "label": "Charcot-Leyden结晶"
+        },
+        {
+          "key": "C",
+          "label": "树胶样肿"
+        },
+        {
+          "key": "D",
+          "label": "主动脉炎"
+        },
+        {
+          "key": "E",
+          "label": "筛状软化灶"
+        },
+        {
+          "key": "F",
+          "label": "噬神经现象"
+        },
+        {
+          "key": "G",
+          "label": "APUD肿瘤"
+        },
+        {
+          "key": "H",
+          "label": "泡沫细胞"
+        },
+        {
+          "key": "I",
+          "label": "黄色瘤"
+        },
+        {
+          "key": "J",
+          "label": "LE细胞"
+        },
+        {
+          "key": "K",
+          "label": "脂肪栓塞"
+        },
+        {
+          "key": "L",
+          "label": "羊水栓塞"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "血吸虫急性虫卵结节中呈放射状火焰样的嗜酸性棒状物称为？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 2,
+          "text": "急性虫卵结节中由嗜酸性粒细胞相关物质形成的结晶是？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 3,
+          "text": "梅毒三期特征性、伴凝固性坏死的病变是？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 4,
+          "text": "三期梅毒可导致的主动脉病变是？",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 5,
+          "text": "流行性乙型脑炎的特征性脑组织病变是？",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 6,
+          "text": "流行性乙型脑炎中神经元被小胶质细胞围绕并吞噬的现象是？",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 7,
+          "text": "小细胞肺癌、类癌、甲状腺髓样癌及嗜铬细胞瘤共同归入哪类肿瘤？",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 8,
+          "text": "动脉粥样硬化最早期脂纹中的主要细胞是？",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 9,
+          "text": "吞噬脂质后可形成皮肤或肌腱黄色结节的病变称为？",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 10,
+          "text": "吞噬苏木素小体、由巨噬细胞和中性粒细胞参与形成的细胞是？",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 11,
+          "text": "长骨骨折后数日内可发生、主要栓塞肺动脉的栓塞类型是？",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 12,
+          "text": "肺小动脉及毛细血管内见角化上皮和胎毛时提示哪种栓塞？",
+          "answer": [
+            "L"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
         }
       ]
     }

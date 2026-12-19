@@ -5,8 +5,8 @@
     "sourcePages": 8,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 26,
-    "stemCount": 172
+    "groupCount": 18,
+    "stemCount": 68
   },
   "topics": [
     "天天师兄5小时"
@@ -17,105 +17,11 @@
     {
       "id": "ttsx-path-g01",
       "topic": "天天师兄5小时",
-      "title": "萎缩、肥大与化生",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "假性肥大"
-        },
-        {
-          "key": "B",
-          "label": "压迫性萎缩"
-        },
-        {
-          "key": "C",
-          "label": "去神经性萎缩"
-        },
-        {
-          "key": "D",
-          "label": "Barrett食管"
-        },
-        {
-          "key": "E",
-          "label": "慢性萎缩性胃炎"
-        },
-        {
-          "key": "F",
-          "label": "慢支炎黏液腺化生"
-        }
-      ],
-      "stems": [
-        {
-          "text": "实质细胞萎缩并伴间质脂肪细胞增生，称为：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对假性肥大的定义即为实质细胞萎缩、间质脂肪细胞增生。",
-          "number": 1
-        },
-        {
-          "text": "尿路梗阻造成肾盂肾盏积水扩张并压迫肾实质，属于：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出肾整体体积仍可增大。",
-          "number": 2
-        },
-        {
-          "text": "脊髓灰质炎、肌萎缩侧索硬化相关的萎缩类型是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出失去神经的营养作用。",
-          "number": 3
-        },
-        {
-          "text": "胃食管反流导致食管下段鳞状上皮化生为柱状上皮，相关疾病是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料称Barrett食管，并提示需定期胃镜复查。",
-          "number": 4
-        },
-        {
-          "text": "可见假幽门腺化生、肠上皮化生并与肠型胃癌相关的是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应慢性萎缩性胃炎。",
-          "number": 5
-        },
-        {
-          "text": "慢性支气管炎中浆液性腺上皮转为黏液性腺上皮，属于：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料称慢支炎黏液腺化生。",
-          "number": 6
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g02",
-      "topic": "天天师兄5小时",
       "title": "可逆性损伤与玻璃样变",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "可逆性损伤与玻璃样变",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -151,49 +57,13 @@
       ],
       "stems": [
         {
-          "text": "线粒体等细胞器相关的可逆性细胞内损伤是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出水样变性。",
-          "number": 1
-        },
-        {
-          "text": "槟榔肝、酒精肝、虎斑心相关的变性是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出脂肪变性，并强调虎斑心不是脂肪心。",
-          "number": 2
-        },
-        {
-          "text": "机化、瘢痕、纤维斑块/纤维帽相关的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为纤维结缔组织玻璃样变。",
-          "number": 3
-        },
-        {
-          "text": "缓进型高血压和糖尿病的细小动脉可见：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为血管壁玻璃样变。",
-          "number": 4
-        },
-        {
           "text": "酒精肝中的细胞内玻璃样小体是：",
           "answer": [
             "E"
           ],
           "answerMode": "单选",
           "explanation": "材料对应Mallory小体。",
-          "number": 5
+          "number": 1
         },
         {
           "text": "慢性炎症浆细胞内的玻璃样小体是：",
@@ -202,220 +72,20 @@
           ],
           "answerMode": "单选",
           "explanation": "材料对应Russell小体。",
-          "number": 6
-        },
-        {
-          "text": "蛋白尿时肾近端小管细胞内玻璃样小滴与何细胞器有关？",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出与溶酶体有关。",
-          "number": 7
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g03",
-      "topic": "天天师兄5小时",
-      "title": "钙化、坏死与凋亡",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "转移性钙化"
-        },
-        {
-          "key": "B",
-          "label": "静脉石"
-        },
-        {
-          "key": "C",
-          "label": "动脉石"
-        },
-        {
-          "key": "D",
-          "label": "凋亡"
-        },
-        {
-          "key": "E",
-          "label": "液化性坏死"
-        },
-        {
-          "key": "F",
-          "label": "纤维素样坏死"
-        },
-        {
-          "key": "G",
-          "label": "湿性坏疽"
+          "number": 2
         }
       ],
-      "stems": [
-        {
-          "text": "血钙升高相关、可发生于胃肾正常血管和肺的钙化是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为转移性钙化。",
-          "number": 1
-        },
-        {
-          "text": "血栓发生营养不良性钙化形成的是：",
-          "answer": [
-            "B",
-            "C"
-          ],
-          "answerMode": "多选",
-          "explanation": "材料对应静脉石/动脉石。",
-          "number": 2
-        },
-        {
-          "text": "基因调控的主动程序性死亡，质膜完整且无炎症反应的是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料给出的凋亡特征包括无细胞自溶、无炎症反应。",
-          "number": 3
-        },
-        {
-          "text": "脑、脊髓、病毒性肝炎溶解性坏死可见的坏死类型是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料将这些部位或情形列为液化性坏死。",
-          "number": 4
-        },
-        {
-          "text": "结缔组织及小血管壁胶原纤维坏死属于：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出纤维素/纤维蛋白样坏死。",
-          "number": 5
-        },
-        {
-          "text": "动静脉均闭塞相关，可见于阑尾、子宫、肺、肠和胆囊的是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应湿性坏疽。",
-          "number": 6
-        }
-      ]
+      "sourcePage": "第1页",
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g04",
-      "topic": "天天师兄5小时",
-      "title": "炎症类型与典型疾病",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "变质性炎"
-        },
-        {
-          "key": "B",
-          "label": "浆液性炎"
-        },
-        {
-          "key": "C",
-          "label": "纤维素性炎"
-        },
-        {
-          "key": "D",
-          "label": "化脓性炎"
-        },
-        {
-          "key": "E",
-          "label": "出血性炎"
-        },
-        {
-          "key": "F",
-          "label": "肉芽肿性炎"
-        }
-      ],
-      "stems": [
-        {
-          "text": "病毒性肝炎、流行性乙型脑炎、阿米巴相关的炎症类型是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为变质性炎。",
-          "number": 1
-        },
-        {
-          "text": "黏膜感冒、浆膜积液、皮肤水疱相关的炎症类型是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为浆液性炎。",
-          "number": 2
-        },
-        {
-          "text": "大叶性肺炎、绒毛心、细菌性痢疾和白喉相关的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为纤维素/纤维蛋白性炎。",
-          "number": 3
-        },
-        {
-          "text": "流脑、小叶性肺炎、急性阑尾炎和疖痈相关的是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为化脓性炎，中性粒细胞为主。",
-          "number": 4
-        },
-        {
-          "text": "钩端螺旋体病、炭疽、鼠疫和流行性出血热相关的是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为出血性炎。",
-          "number": 5
-        },
-        {
-          "text": "异物、结核、梅毒Ⅲ期树胶肿、结节病等可见：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列为肉芽肿。",
-          "number": 6
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g05",
+      "id": "ttsx-path-g02",
       "topic": "天天师兄5小时",
       "title": "肿瘤分级、分期与转移",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "肿瘤分级、分期与转移",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -464,46 +134,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "用于判断分化方向、分类并决定生物学行为的是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "描述生长范围和播散程度的是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "根据异型性、分化程度及核分裂象判断的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "对化疗敏感的肿瘤具有的特点是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "最早、最常见淋巴转移的通常是哪类肿瘤？",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
           "text": "材料列举的早期常见血道转移肿瘤包括哪些？",
           "answer": [
             "F",
@@ -514,146 +144,18 @@
           ],
           "answerMode": "多选"
         }
-      ]
-    },
-    {
-      "id": "ttsx-path-g06",
-      "topic": "天天师兄5小时",
-      "title": "移植排斥与免疫缺陷",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "供受者HLA差异程度"
-        },
-        {
-          "key": "B",
-          "label": "超急性排斥"
-        },
-        {
-          "key": "C",
-          "label": "急性血管型排斥"
-        },
-        {
-          "key": "D",
-          "label": "急性细胞型排斥"
-        },
-        {
-          "key": "E",
-          "label": "慢性排斥"
-        },
-        {
-          "key": "F",
-          "label": "GVHD"
-        },
-        {
-          "key": "G",
-          "label": "体液免疫缺陷"
-        },
-        {
-          "key": "H",
-          "label": "细胞免疫缺陷"
-        },
-        {
-          "key": "I",
-          "label": "联合免疫缺陷"
-        }
       ],
-      "stems": [
-        {
-          "text": "决定排斥反应轻重的重要因素是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出供者与受者HLA差异程度。",
-          "number": 1
-        },
-        {
-          "text": "纤维素样坏死、纤维素性血栓相关的排斥反应是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料标注超急性排斥反应（Ⅲ型）。",
-          "number": 2
-        },
-        {
-          "text": "亚急性血管炎、血管内膜增厚相关的是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料标注急性血管型排斥反应（Ⅱ型）。",
-          "number": 3
-        },
-        {
-          "text": "以T细胞为主的单个核细胞浸润相关的是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料标注急性细胞型排斥反应（Ⅳ型）。",
-          "number": 4
-        },
-        {
-          "text": "血管内膜纤维化相关的是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料标注慢性排斥反应（Ⅳ型）。",
-          "number": 5
-        },
-        {
-          "text": "骨髓、胸腺移植相关的疾病是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料将移植物抗宿主病与骨髓、胸腺移植联系。",
-          "number": 6
-        },
-        {
-          "text": "原发性丙种球蛋白缺乏及孤立性IgA缺乏属于哪类原发性免疫缺陷？",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选",
-          "number": 7
-        },
-        {
-          "text": "DiGeorge、Nezelof及黏膜皮肤念珠菌病属于哪类原发性免疫缺陷？",
-          "answer": [
-            "H"
-          ],
-          "answerMode": "单选",
-          "number": 8
-        },
-        {
-          "text": "Wiskott-Aldrich及共济失调毛细血管扩张症与哪类原发性免疫缺陷归属相同？",
-          "answer": [
-            "I"
-          ],
-          "answerMode": "单选",
-          "number": 9
-        }
-      ]
+      "sourcePage": "第3页",
+      "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-path-g07",
+      "id": "ttsx-path-g03",
       "topic": "天天师兄5小时",
       "title": "肺部病变与肾小球病理",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "肺部病变与肾小球病理",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -697,49 +199,13 @@
       ],
       "stems": [
         {
-          "text": "最常见的肺泡性肺气肿类型，呼吸性细支气管扩张明显的是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出腺泡中央型最常见，多见于慢支。",
-          "number": 1
-        },
-        {
-          "text": "下叶背侧常见、以中性粒细胞为主且一般不累及胸膜的是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应小叶性/支气管肺炎。",
-          "number": 2
-        },
-        {
-          "text": "病毒、支原体、衣原体相关的肺炎类型是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应间质性肺炎。",
-          "number": 3
-        },
-        {
-          "text": "最典型病变为透明膜的是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出ARDS最典型病变为透明膜。",
-          "number": 4
-        },
-        {
           "text": "内皮和系膜细胞增生并有驼峰状致密物的是：",
           "answer": [
             "E"
           ],
           "answerMode": "单选",
           "explanation": "材料对应急性弥漫增生性肾炎。",
-          "number": 5
+          "number": 1
         },
         {
           "text": "系膜细胞和基质增生、双轨/分层征相关的是：",
@@ -748,7 +214,7 @@
           ],
           "answerMode": "单选",
           "explanation": "材料对应膜增生性肾炎。",
-          "number": 6
+          "number": 2
         },
         {
           "text": "基膜明显增厚、钉状突起、虫蚀样空隙且无新月体的是：",
@@ -757,34 +223,20 @@
           ],
           "answerMode": "单选",
           "explanation": "材料对应膜性肾病。",
-          "number": 7
-        },
-        {
-          "number": 8,
-          "text": "又称隔旁型的肺气肿类型是：",
-          "answer": [
-            "H"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 9,
-          "text": "胸部穿透伤、肋骨骨折或剧烈咳嗽可导致的肺气肿类型是：",
-          "answer": [
-            "I"
-          ],
-          "answerMode": "单选"
+          "number": 3
         }
-      ]
+      ],
+      "sourcePage": "第4-5页",
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g08",
+      "id": "ttsx-path-g04",
       "topic": "天天师兄5小时",
       "title": "肝炎与消化道癌",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "肝炎与消化道癌",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -838,22 +290,13 @@
           "number": 2
         },
         {
-          "text": "脂肪变性、门管区淋巴滤泡和胆管损伤更明显相关于：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应HCV。",
-          "number": 3
-        },
-        {
           "text": "食管癌和胃癌中，肿瘤局限于黏膜或黏膜下层且未侵犯肌层称为：",
           "answer": [
             "D"
           ],
           "answerMode": "单选",
           "explanation": "材料指出未侵犯肌层符合早期癌范围；远处转移不符合。",
-          "number": 4
+          "number": 3
         },
         {
           "text": "大肠肿瘤达到哪一层才称大肠癌？",
@@ -862,27 +305,20 @@
           ],
           "answerMode": "单选",
           "explanation": "材料指出只有到达黏膜下层才是大肠癌，否则为上皮内瘤变。",
-          "number": 5
-        },
-        {
-          "text": "易癌变的大肠腺瘤类型是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出绒毛状腺瘤易癌变，管状腺瘤最常见。",
-          "number": 6
+          "number": 4
         }
-      ]
+      ],
+      "sourcePage": "第4-5页",
+      "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-path-g09",
+      "id": "ttsx-path-g05",
       "topic": "天天师兄5小时",
       "title": "淋巴瘤与甲状腺癌",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "淋巴瘤与甲状腺癌",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -996,25 +432,19 @@
           "answerMode": "单选",
           "explanation": "材料对应未分化癌。",
           "number": 8
-        },
-        {
-          "number": 9,
-          "text": "病毒相关、疼痛且可见胶质外溢和异物巨细胞的甲状腺炎是：",
-          "answer": [
-            "I"
-          ],
-          "answerMode": "单选"
         }
-      ]
+      ],
+      "sourcePage": "第5-6页",
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g10",
+      "id": "ttsx-path-g06",
       "topic": "天天师兄5小时",
       "title": "妇科肿瘤与乳腺癌",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "妇科肿瘤与乳腺癌",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -1075,137 +505,19 @@
           "answerMode": "单选",
           "explanation": "材料对应绒毛膜癌。",
           "number": 3
-        },
-        {
-          "text": "低度恶性、分泌雌激素并可见Call-Exner小体的是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应粒层细胞瘤。",
-          "number": 4
-        },
-        {
-          "text": "AFP、疏网状结构、S-D小体相关的卵巢生殖细胞肿瘤是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应内胚窦瘤/卵黄囊瘤。",
-          "number": 5
-        },
-        {
-          "text": "单行串珠/列兵状排列、核分裂象少见的乳腺癌类型是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应浸润性小叶癌。",
-          "number": 6
-        },
-        {
-          "number": 7,
-          "text": "月经早、绝经晚、晚育不育和肥胖共同提示：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g11",
-      "topic": "天天师兄5小时",
-      "title": "癌前病变与大肠息肉病",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "异型/不典型增生"
-        },
-        {
-          "key": "B",
-          "label": "Barrett食管"
-        },
-        {
-          "key": "C",
-          "label": "胃腺瘤性息肉"
-        },
-        {
-          "key": "D",
-          "label": "家族性腺瘤性息肉病"
-        },
-        {
-          "key": "E",
-          "label": "Gardner综合征"
-        },
-        {
-          "key": "F",
-          "label": "Turcot综合征"
         }
       ],
-      "stems": [
-        {
-          "text": "材料列举的癌前病变形态学基础是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料将异型/不典型增生列为癌前病变。",
-          "number": 1
-        },
-        {
-          "text": "与食管腺癌相关、需定期胃镜复查的是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出Barrett食管。",
-          "number": 2
-        },
-        {
-          "text": "材料列举的胃部癌前病变之一是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出胃腺瘤性息肉。",
-          "number": 3
-        },
-        {
-          "text": "肠息肉病合并多发性骨瘤和软组织瘤的是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应Gardner肠息肉病。",
-          "number": 4
-        },
-        {
-          "text": "胶质瘤-息肉病综合征是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应Turcot综合征。",
-          "number": 5
-        }
-      ]
+      "sourcePage": "第6-7页",
+      "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-path-g12",
+      "id": "ttsx-path-g07",
       "topic": "天天师兄5小时",
       "title": "肾小球免疫荧光与肾外观",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "肾小球免疫荧光与肾外观",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -1290,88 +602,18 @@
           "explanation": "材料列出原发性缓进型高血压。",
           "number": 6
         }
-      ]
-    },
-    {
-      "id": "ttsx-path-g13",
-      "topic": "天天师兄5小时",
-      "title": "结核病类型与播散",
-      "kindLabel": "B型题/单选混合",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "原发性肺结核"
-        },
-        {
-          "key": "B",
-          "label": "慢性纤维空洞型肺结核"
-        },
-        {
-          "key": "C",
-          "label": "淋巴道或血道播散"
-        },
-        {
-          "key": "D",
-          "label": "支气管播散"
-        },
-        {
-          "key": "E",
-          "label": "厚壁空洞与广泛纤维化"
-        }
       ],
-      "stems": [
-        {
-          "text": "初次感染且无免疫力相关的肺结核类型是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出这是原发性与继发性肺结核的关键区别。",
-          "number": 1
-        },
-        {
-          "text": "原发灶附近肺门淋巴结肿大、呈哑铃状，相关类型是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料列出原发灶、淋巴管炎和肺门淋巴结肿大。",
-          "number": 2
-        },
-        {
-          "text": "开放性、传染性强且可见厚壁空洞的类型是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应慢性纤维空洞型肺结核。",
-          "number": 3
-        },
-        {
-          "text": "慢性纤维空洞型肺结核主要经何途径播散？",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料指出主要经支气管播散。",
-          "number": 4
-        }
-      ]
+      "sourcePage": "第5页",
+      "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-path-g14",
+      "id": "ttsx-path-g08",
       "topic": "天天师兄5小时",
       "title": "心血管病理与高血压",
       "kindLabel": "B型题/单选混合",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "天天师兄5小时",
+      "sourceSection": "心血管病理与高血压",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -1443,10 +685,12 @@
           "explanation": "材料指出左心房后壁。",
           "number": 5
         }
-      ]
+      ],
+      "sourcePage": "第4页",
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g15",
+      "id": "ttsx-path-g09",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "肿瘤总论",
@@ -1498,38 +742,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "反映肿瘤细胞增殖活性的标志",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "可见于成骨性病变、无性细胞瘤或胆道梗阻相关升高的酶",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "与遗传性非息肉病性大肠癌相关的基因类别",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "胃肠道黏液癌尤其胃印戒细胞癌种植至双侧卵巢形成的肿瘤",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
           "text": "与肿瘤侵袭转移能力增加相关的变化组合",
           "answer": [
             "E"
@@ -1537,7 +749,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 6,
+          "number": 2,
           "text": "肿瘤侵袭性增加相关、表达下降的细胞黏附分子",
           "answer": [
             "F"
@@ -1545,7 +757,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 7,
+          "number": 3,
           "text": "与波形蛋白、N-钙黏素和纤维连接蛋白增加相关的过程",
           "answer": [
             "G"
@@ -1553,7 +765,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 8,
+          "number": 4,
           "text": "乳腺癌、前列腺癌、甲状腺癌及肾癌可经何通路转移至脊椎骨？",
           "answer": [
             "H"
@@ -1561,7 +773,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 9,
+          "number": 5,
           "text": "肿瘤演进中，材料列举的表达下降的转移相关分子是：",
           "answer": [
             "I"
@@ -1571,14 +783,15 @@
       ],
       "sourceName": "病理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "肿瘤总论",
+      "sourceSection": "肿瘤标志与转移补充",
       "sourcePage": "第3页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g16",
+      "id": "ttsx-path-g10",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "呼吸系统",
@@ -1630,14 +843,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "中央型、燕麦细胞/假菊形团、恶性度最高且放化疗敏感的肺癌",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
           "text": "可呈肺炎样外观的原位腺癌类型",
           "answer": [
             "B"
@@ -1645,31 +850,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 3,
-          "text": "具有厚壁空洞、广泛纤维化和垂柳影的肺结核类型",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "起始灶靠近胸膜并可出现肺门淋巴结肿大的肺结核类型",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "常见于吸入、坠积或术后且一般不累及胸膜的肺炎类型",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
+          "number": 2,
           "text": "慢性左心衰和慢性肺淤血相关的肺组织改变",
           "answer": [
             "G"
@@ -1677,7 +858,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 7,
+          "number": 3,
           "text": "小细胞肺癌的细胞形态特征之一是：",
           "answer": [
             "H"
@@ -1685,7 +866,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 8,
+          "number": 4,
           "text": "小细胞肺癌可见的组织结构之一是：",
           "answer": [
             "I"
@@ -1693,7 +874,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 9,
+          "number": 5,
           "text": "材料列举的肺部特殊腺癌类型之一是：",
           "answer": [
             "J"
@@ -1703,14 +884,15 @@
       ],
       "sourceName": "病理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "呼吸系统",
+      "sourceSection": "肺癌与肺结核补充",
       "sourcePage": "第4、7页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g17",
+      "id": "ttsx-path-g11",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "消化系统",
@@ -1798,47 +980,24 @@
         },
         {
           "number": 6,
-          "text": "可见肝缩小、网状支架塌陷及亚大块坏死的肝炎类型",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
           "text": "肝静脉和/或下腔静脉阻塞相关的肝淤血病因",
           "answer": [
             "G"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 8,
-          "text": "壁细胞和内因子抗体、好发胃体胃底并可伴恶性贫血的胃炎类型是：",
-          "answer": [
-            "H"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 9,
-          "text": "导致胃溃疡不易愈合的血管改变是：",
-          "answer": [
-            "I"
           ],
           "answerMode": "单选"
         }
       ],
       "sourceName": "病理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "消化系统",
+      "sourceSection": "大肠癌形态与肝病补充",
       "sourcePage": "第4-5页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "横向对照"
     },
     {
-      "id": "ttsx-path-g18",
+      "id": "ttsx-path-g12",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "生殖系统",
@@ -1878,14 +1037,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "与高危型HPV相关的宫颈高级别鳞状上皮内病变标志",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
           "text": "卵巢巧克力囊肿相关的病变",
           "answer": [
             "F"
@@ -1893,7 +1044,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 3,
+          "number": 2,
           "text": "内膜腺体及间质进入子宫肌层的病变",
           "answer": [
             "G"
@@ -1903,14 +1054,15 @@
       ],
       "sourceName": "病理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "生殖系统",
+      "sourceSection": "宫颈与滋养细胞病变补充",
       "sourcePage": "第6-7页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g19",
+      "id": "ttsx-path-g13",
       "subject": "病理",
       "topic": "天天师兄5小时",
       "lecture": "感染性疾病",
@@ -1966,16 +1118,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "血吸虫虫卵主要沉着的部位包括：",
-          "answer": [
-            "A",
-            "J",
-            "K"
-          ],
-          "answerMode": "多选"
-        },
-        {
-          "number": 2,
           "text": "急性虫卵结节中放射状火焰样嗜酸性棒状物的名称",
           "answer": [
             "B"
@@ -1983,7 +1125,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 3,
+          "number": 2,
           "text": "急性虫卵结节中可出现的结晶",
           "answer": [
             "C"
@@ -1991,7 +1133,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 4,
+          "number": 3,
           "text": "传染性最小且可出现树胶样肿的梅毒阶段",
           "answer": [
             "D"
@@ -1999,7 +1141,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 5,
+          "number": 4,
           "text": "三期梅毒可引起的主动脉病变之一是：",
           "answer": [
             "E"
@@ -2007,31 +1149,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 6,
-          "text": "与HPV感染及挖空细胞相关的病变",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "可与鼻咽癌、经典霍奇金淋巴瘤及Burkitt淋巴瘤相关的病毒",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 8,
-          "text": "巨噬细胞吞噬SiO₂后形成的细胞是：",
-          "answer": [
-            "H"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 9,
+          "number": 5,
           "text": "吞噬苏木素小体、由巨噬细胞与中性粒细胞参与形成的细胞是：",
           "answer": [
             "I"
@@ -2041,14 +1159,15 @@
       ],
       "sourceName": "病理_5小时_天天师兄.pdf",
       "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceSection": "感染性疾病",
+      "sourceSection": "血吸虫与梅毒补充",
       "sourcePage": "第7-8页",
       "answerSourceLabel": "材料原文",
       "supplement": true,
-      "hideSource": false
+      "hideSource": false,
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g20",
+      "id": "ttsx-path-g14",
       "topic": "天天师兄5小时",
       "title": "修复、血栓栓塞与梗死补充",
       "kindLabel": "B型题",
@@ -2092,38 +1211,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "皮肤表皮、黏膜被覆上皮、间皮及淋巴造血细胞属于哪类细胞？",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "促进伤口收缩的肉芽组织细胞是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "蟹足肿相关的细胞是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "血流较快的心脏和动脉内、以血小板为主的血栓是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
           "text": "长骨骨折后可发生、主要造成肺动脉栓塞的类型是：",
           "answer": [
             "E"
@@ -2131,126 +1218,18 @@
           "answerMode": "单选"
         },
         {
-          "number": 6,
+          "number": 2,
           "text": "肺小动脉和毛细血管内可见角化上皮及胎毛的栓塞是：",
           "answer": [
             "F"
           ],
           "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "材料指出，梗死最主要的原因是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g21",
-      "topic": "天天师兄5小时",
-      "title": "伤口修复与炎症介质补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "伤口修复与炎症介质补充",
-      "sourcePage": "第2-3页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "骨性骨痂"
-        },
-        {
-          "key": "B",
-          "label": "完全修复"
-        },
-        {
-          "key": "C",
-          "label": "瘢痕疙瘩"
-        },
-        {
-          "key": "D",
-          "label": "前列腺素PG"
-        },
-        {
-          "key": "E",
-          "label": "缓激肽"
-        },
-        {
-          "key": "F",
-          "label": "IL-8"
-        },
-        {
-          "key": "G",
-          "label": "C5a"
         }
       ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "同时具有肉芽组织和排列紊乱编织骨小梁的修复结构是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "材料列举的、可恢复至原结构和功能的损伤之一是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
-          "text": "蟹足肿相关的病变名称是：",
-          "answer": [
-            "C"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "参与炎症发热的介质之一是：",
-          "answer": [
-            "D"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "参与炎症疼痛的介质之一是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "参与炎症细胞趋化的介质之一是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "可参与趋化并在材料血管扩张列表中出现的补体成分是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g22",
+      "id": "ttsx-path-g15",
       "topic": "天天师兄5小时",
       "title": "肿瘤演进与分子机制补充",
       "kindLabel": "B型题",
@@ -2294,22 +1273,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "单克隆来源肿瘤细胞形成不同生长侵袭特性亚群的现象是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "肿瘤生长过程中侵袭性逐渐增加称为：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
           "text": "与肿瘤侵袭转移相关、材料列举表达增加的受体是：",
           "answer": [
             "C"
@@ -2317,7 +1280,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 4,
+          "number": 2,
           "text": "与细胞外基质降解和侵袭相关、材料列举表达增加的是：",
           "answer": [
             "D"
@@ -2325,7 +1288,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 5,
+          "number": 3,
           "text": "与持续血管生成相关、材料列举表达增加的是：",
           "answer": [
             "E"
@@ -2333,7 +1296,7 @@
           "answerMode": "单选"
         },
         {
-          "number": 6,
+          "number": 4,
           "text": "上皮-间质转化时表达增加的细胞黏附分子是：",
           "answer": [
             "F"
@@ -2341,17 +1304,18 @@
           "answerMode": "单选"
         },
         {
-          "number": 7,
+          "number": 5,
           "text": "上皮-间质转化时表达增加的中间丝蛋白是：",
           "answer": [
             "G"
           ],
           "answerMode": "单选"
         }
-      ]
+      ],
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g23",
+      "id": "ttsx-path-g16",
       "topic": "天天师兄5小时",
       "title": "肝病、胃癌与肾病形态补充",
       "kindLabel": "B型题",
@@ -2395,22 +1359,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "亚急性重型肝炎的坏死范围可达到：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "亚急性重型肝炎切片可见的增生结构是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
           "text": "肝细胞结节再生和纤维化相关的细胞是：",
           "answer": [
             "C"
@@ -2418,48 +1366,25 @@
           "answerMode": "单选"
         },
         {
-          "number": 4,
+          "number": 2,
           "text": "血吸虫肝病可出现的纤维化形态是：",
           "answer": [
             "D"
           ],
           "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "急性弥漫增生性肾炎相关的电子致密物形态是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "膜增生性肾炎相关的基底膜形态是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "膜性肾病的基底膜可出现：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
         }
-      ]
+      ],
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g24",
+      "id": "ttsx-path-g17",
       "topic": "天天师兄5小时",
       "title": "感染性疾病与特殊细胞补充",
       "kindLabel": "B型题",
       "sourceLabel": "天天师兄5小时浓缩材料",
       "sourceName": "病理_5小时_天天师兄.pdf",
       "sourceSection": "感染性疾病与特殊细胞补充",
-      "sourcePage": "第3、7页",
+      "sourcePage": "第7-8页",
       "hideSource": false,
       "answerSourceLabel": "材料原文",
       "supplement": true,
@@ -2496,22 +1421,6 @@
       "stems": [
         {
           "number": 1,
-          "text": "与鼻咽癌、经典霍奇金淋巴瘤及Burkitt淋巴瘤相关的病毒是：",
-          "answer": [
-            "A"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 2,
-          "text": "尖锐湿疣及挖空细胞相关的病原体是：",
-          "answer": [
-            "B"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
           "text": "慢性左心衰、慢性肺淤血时肺泡腔内可见的细胞是：",
           "answer": [
             "C"
@@ -2519,142 +1428,18 @@
           "answerMode": "单选"
         },
         {
-          "number": 4,
+          "number": 2,
           "text": "巨噬细胞降解血红蛋白后可形成的色素是：",
           "answer": [
             "D"
           ],
           "answerMode": "单选"
-        },
-        {
-          "number": 5,
-          "text": "乙脑病理可见神经元被胶质细胞围绕吞噬的现象是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 6,
-          "text": "乙脑的特征性病变之一是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 7,
-          "text": "开放性、传染性强、厚壁空洞且可经支气管播散的肺结核类型是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        }
-      ]
-    },
-    {
-      "id": "ttsx-path-g25",
-      "topic": "天天师兄5小时",
-      "title": "炎症介质与血管反应补充",
-      "kindLabel": "B型题",
-      "sourceLabel": "天天师兄5小时浓缩材料",
-      "sourceName": "病理_5小时_天天师兄.pdf",
-      "sourceSection": "炎症介质与血管反应补充",
-      "sourcePage": "第2-3页",
-      "hideSource": false,
-      "answerSourceLabel": "材料原文",
-      "supplement": true,
-      "options": [
-        {
-          "key": "A",
-          "label": "PG"
-        },
-        {
-          "key": "B",
-          "label": "IL-1"
-        },
-        {
-          "key": "C",
-          "label": "TNF"
-        },
-        {
-          "key": "D",
-          "label": "缓激肽"
-        },
-        {
-          "key": "E",
-          "label": "P物质"
-        },
-        {
-          "key": "F",
-          "label": "LTB4"
-        },
-        {
-          "key": "G",
-          "label": "IL-8"
-        },
-        {
-          "key": "H",
-          "label": "C5a"
-        },
-        {
-          "key": "I",
-          "label": "组胺"
-        },
-        {
-          "key": "J",
-          "label": "NO"
-        },
-        {
-          "key": "K",
-          "label": "C3a"
-        },
-        {
-          "key": "L",
-          "label": "细菌产物"
         }
       ],
-      "stems": [
-        {
-          "number": 1,
-          "text": "材料列举的发热介质包括哪些？",
-          "answer": [
-            "A",
-            "B",
-            "C"
-          ],
-          "answerMode": "多选"
-        },
-        {
-          "number": 2,
-          "text": "材料列举的疼痛介质包括哪些？",
-          "answer": [
-            "A",
-            "D",
-            "E"
-          ],
-          "answerMode": "多选"
-        },
-        {
-          "number": 3,
-          "text": "材料列举的趋化介质之一是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 4,
-          "text": "材料列举的可引起血管扩张的介质之一是：",
-          "answer": [
-            "J"
-          ],
-          "answerMode": "单选"
-        }
-      ]
+      "questionStyle": "线索链"
     },
     {
-      "id": "ttsx-path-g26",
+      "id": "ttsx-path-g18",
       "topic": "天天师兄5小时",
       "title": "APUD肿瘤与脂纹细胞补充",
       "kindLabel": "B型题",
@@ -2715,21 +1500,14 @@
         },
         {
           "number": 2,
-          "text": "动脉粥样硬化脂纹最早病变的主要细胞是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选"
-        },
-        {
-          "number": 3,
           "text": "材料另列举的一种与脂质沉积相关的病变是：",
           "answer": [
             "H"
           ],
           "answerMode": "单选"
         }
-      ]
+      ],
+      "questionStyle": "横向对照"
     }
   ]
 }

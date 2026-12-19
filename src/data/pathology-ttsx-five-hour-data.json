@@ -6,7 +6,7 @@
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
     "groupCount": 18,
-    "stemCount": 68
+    "stemCount": 69
   },
   "topics": [
     "天天师兄5小时"
@@ -742,7 +742,7 @@
       "stems": [
         {
           "number": 1,
-          "text": "与肿瘤侵袭转移能力增加相关的变化组合",
+          "text": "材料列举的、与肿瘤侵袭转移能力增加相关的受体是：",
           "answer": [
             "E"
           ],
@@ -983,6 +983,14 @@
           "text": "肝静脉和/或下腔静脉阻塞相关的肝淤血病因",
           "answer": [
             "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "可见肝缩小、网状支架塌陷及亚大块坏死的肝炎类型是：",
+          "answer": [
+            "F"
           ],
           "answerMode": "单选"
         }

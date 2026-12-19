@@ -4,7 +4,9 @@
     "sourcePdf": "病理_5小时_天天师兄.pdf",
     "sourcePages": 8,
     "generatedBy": "按用户提供材料编题",
-    "siteIntegrated": true
+    "siteIntegrated": true,
+    "groupCount": 20,
+    "stemCount": 121
   },
   "topics": [
     "天天师兄5小时"
@@ -1339,6 +1341,494 @@
           "explanation": "材料指出这些因素延长雌激素暴露时间。"
         }
       ]
+    },
+    {
+      "id": "ttsx-path-g16",
+      "subject": "病理",
+      "topic": "天天师兄5小时",
+      "lecture": "肿瘤总论",
+      "title": "肿瘤标志与转移补充",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "Ki-67"
+        },
+        {
+          "key": "B",
+          "label": "ALP"
+        },
+        {
+          "key": "C",
+          "label": "MSH/MLH错配修复基因"
+        },
+        {
+          "key": "D",
+          "label": "Krukenberg瘤"
+        },
+        {
+          "key": "E",
+          "label": "CD44表达增加"
+        },
+        {
+          "key": "F",
+          "label": "钙黏素CAM下降"
+        },
+        {
+          "key": "G",
+          "label": "上皮-间质转化"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "反映肿瘤细胞增殖活性的标志",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "可见于成骨性病变、无性细胞瘤或胆道梗阻相关升高的酶",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "与遗传性非息肉病性大肠癌相关的基因类别",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "胃肠道黏液癌尤其胃印戒细胞癌种植至双侧卵巢形成的肿瘤",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "与肿瘤侵袭转移能力增加相关的变化组合",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "肿瘤侵袭性增加相关、表达下降的细胞黏附分子",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "与波形蛋白、N-钙黏素和纤维连接蛋白增加相关的过程",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "肿瘤总论",
+      "sourcePage": "第3页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
+    },
+    {
+      "id": "ttsx-path-g17",
+      "subject": "病理",
+      "topic": "天天师兄5小时",
+      "lecture": "呼吸系统",
+      "title": "肺癌与肺结核补充",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "小细胞肺癌"
+        },
+        {
+          "key": "B",
+          "label": "细支气管肺泡癌"
+        },
+        {
+          "key": "C",
+          "label": "间质性肺炎"
+        },
+        {
+          "key": "D",
+          "label": "慢性纤维空洞型肺结核"
+        },
+        {
+          "key": "E",
+          "label": "原发性肺结核"
+        },
+        {
+          "key": "F",
+          "label": "小叶性肺炎"
+        },
+        {
+          "key": "G",
+          "label": "肺褐色硬化"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "中央型、燕麦细胞/假菊形团、恶性度最高且放化疗敏感的肺癌",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "可呈肺炎样外观的原位腺癌类型",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "与病毒、支原体或衣原体相关的肺炎类型",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "具有厚壁空洞、广泛纤维化和垂柳影的肺结核类型",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "起始灶靠近胸膜并可出现肺门淋巴结肿大的肺结核类型",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "常见于吸入、坠积或术后且一般不累及胸膜的肺炎类型",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "慢性左心衰和慢性肺淤血相关的肺组织改变",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "呼吸系统",
+      "sourcePage": "第4、7页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
+    },
+    {
+      "id": "ttsx-path-g18",
+      "subject": "病理",
+      "topic": "天天师兄5小时",
+      "lecture": "消化系统",
+      "title": "大肠癌形态与肝病补充",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "髓质型食管癌"
+        },
+        {
+          "key": "B",
+          "label": "缩窄/硬化型食管癌"
+        },
+        {
+          "key": "C",
+          "label": "溃疡型大肠癌"
+        },
+        {
+          "key": "D",
+          "label": "浸润型大肠癌"
+        },
+        {
+          "key": "E",
+          "label": "息肉/隆起型大肠癌"
+        },
+        {
+          "key": "F",
+          "label": "亚急性重型肝炎"
+        },
+        {
+          "key": "G",
+          "label": "Budd-Chiari综合征"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "食管癌中最多见的形态类型",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "可形成环形狭窄并导致梗阻的食管癌形态",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "大肠癌中最常见的形态类型",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "多见于左侧结肠、常见肠梗阻和便血的形态类型",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "多见于右侧结肠、可见腹部肿块及全身症状的形态类型",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "可见肝缩小、网状支架塌陷及亚大块坏死的肝炎类型",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "肝静脉和/或下腔静脉阻塞相关的肝淤血病因",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "消化系统",
+      "sourcePage": "第4-5页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
+    },
+    {
+      "id": "ttsx-path-g19",
+      "subject": "病理",
+      "topic": "天天师兄5小时",
+      "lecture": "生殖系统",
+      "title": "宫颈与滋养细胞病变补充",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "p16"
+        },
+        {
+          "key": "B",
+          "label": "良性葡萄胎"
+        },
+        {
+          "key": "C",
+          "label": "侵袭性葡萄胎"
+        },
+        {
+          "key": "D",
+          "label": "绒毛膜癌"
+        },
+        {
+          "key": "E",
+          "label": "雌激素暴露时间延长"
+        },
+        {
+          "key": "F",
+          "label": "子宫内膜异位症"
+        },
+        {
+          "key": "G",
+          "label": "子宫腺肌病"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "与高危型HPV相关的宫颈高级别鳞状上皮内病变标志",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "卵巢巧克力囊肿相关的病变",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "内膜腺体及间质进入子宫肌层的病变",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "生殖系统",
+      "sourcePage": "第6-7页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
+    },
+    {
+      "id": "ttsx-path-g20",
+      "subject": "病理",
+      "topic": "天天师兄5小时",
+      "lecture": "感染性疾病",
+      "title": "血吸虫与梅毒补充",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "直肠/乙状结肠/肝"
+        },
+        {
+          "key": "B",
+          "label": "Hoeppli现象"
+        },
+        {
+          "key": "C",
+          "label": "Charcot-Leyden结晶"
+        },
+        {
+          "key": "D",
+          "label": "三期梅毒"
+        },
+        {
+          "key": "E",
+          "label": "主动脉炎"
+        },
+        {
+          "key": "F",
+          "label": "尖锐湿疣"
+        },
+        {
+          "key": "G",
+          "label": "EBV相关肿瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "血吸虫虫卵主要沉着的部位组合",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "急性虫卵结节中放射状火焰样嗜酸性棒状物的名称",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "急性虫卵结节中可出现的结晶",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "传染性最小且可出现树胶样肿的梅毒阶段",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "三期梅毒可引起的主动脉病变之一是：",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "与HPV感染及挖空细胞相关的病变",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "可与鼻咽癌、经典霍奇金淋巴瘤及Burkitt淋巴瘤相关的病毒",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "感染性疾病",
+      "sourcePage": "第7-8页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
     }
   ]
 }

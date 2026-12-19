@@ -4,7 +4,9 @@
     "sourcePdf": "生理_5小时_天天师兄.pdf",
     "sourcePages": 14,
     "generatedBy": "按用户提供材料编题",
-    "siteIntegrated": true
+    "siteIntegrated": true,
+    "groupCount": 21,
+    "stemCount": 117
   },
   "topics": [
     "天天师兄5小时"
@@ -1223,6 +1225,602 @@
           "explanation": "材料指出孕激素维持妊娠期子宫静息。"
         }
       ]
+    },
+    {
+      "id": "ttsx-phys-g16",
+      "subject": "生理",
+      "topic": "天天师兄5小时",
+      "lecture": "血液",
+      "title": "血型与止血补充",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "ABO糖链抗原"
+        },
+        {
+          "key": "B",
+          "label": "孟买型"
+        },
+        {
+          "key": "C",
+          "label": "主侧交叉配血"
+        },
+        {
+          "key": "D",
+          "label": "子宫纤溶酶原激活物较多"
+        },
+        {
+          "key": "E",
+          "label": "纤维蛋白降解产物FDP"
+        },
+        {
+          "key": "F",
+          "label": "血友病C"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "ABO血型抗原的化学基础",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "H基因缺损、前驱物质不能形成H抗原对应的血型",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "供血者红细胞与受血者血清的配血侧别",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "经血不易凝固的生理相关原因",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "具有抗凝作用的纤溶产物",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "因子Ⅸ通路相关，出血通常比血友病A和B轻的疾病",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "血液",
+      "sourcePage": "第4页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
+    },
+    {
+      "id": "ttsx-phys-g17",
+      "subject": "生理",
+      "topic": "天天师兄5小时",
+      "lecture": "呼吸",
+      "title": "呼吸气体交换与通气异常",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "肺表面活性物质"
+        },
+        {
+          "key": "B",
+          "label": "碳酸酐酶"
+        },
+        {
+          "key": "C",
+          "label": "霍尔丹效应"
+        },
+        {
+          "key": "D",
+          "label": "CO中毒氧解离曲线"
+        },
+        {
+          "key": "E",
+          "label": "严重贫血氧解离曲线"
+        },
+        {
+          "key": "F",
+          "label": "中枢化学感受器"
+        },
+        {
+          "key": "G",
+          "label": "外周化学感受器"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "可减少肺组织液生成并防止肺水肿的物质",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "参与HCO₃⁻相关CO₂运输、可被乙酰唑胺抑制的酶",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "氧合作用影响血红蛋白与CO₂亲合力的现象名称",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "CO中毒时氧解离曲线的变化方向",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "严重贫血时氧解离曲线的变化方向",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "呼吸",
+      "sourcePage": "第6-7页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
+    },
+    {
+      "id": "ttsx-phys-g18",
+      "subject": "生理",
+      "topic": "天天师兄5小时",
+      "lecture": "消化与能量代谢",
+      "title": "能量代谢、体温与胃黏膜保护",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "肌肉活动"
+        },
+        {
+          "key": "B",
+          "label": "禁食≥12小时"
+        },
+        {
+          "key": "C",
+          "label": "辐射"
+        },
+        {
+          "key": "D",
+          "label": "手掌和足趾"
+        },
+        {
+          "key": "E",
+          "label": "调定点上移"
+        },
+        {
+          "key": "F",
+          "label": "黏液-HCO₃⁻屏障"
+        },
+        {
+          "key": "G",
+          "label": "胃泌素"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "影响能量代谢最主要的因素",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "测定基础代谢率时，禁食时间至少为：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "皮肤温度高于环境时最主要的散热方式",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "小汗腺分布最多的部位",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "感染导致调节性体温升高时发生的中枢变化",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "胃黏膜的重要保护因素",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "可促进胃酸分泌的胃肠激素",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "消化与能量代谢",
+      "sourcePage": "第7-8页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
+    },
+    {
+      "id": "ttsx-phys-g19",
+      "subject": "生理",
+      "topic": "天天师兄5小时",
+      "lecture": "视觉与听觉",
+      "title": "特殊感觉补充",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "近反射"
+        },
+        {
+          "key": "B",
+          "label": "视紫红质迅速分解"
+        },
+        {
+          "key": "C",
+          "label": "双眼视觉"
+        },
+        {
+          "key": "D",
+          "label": "鼓膜"
+        },
+        {
+          "key": "E",
+          "label": "血管纹Na-K-2Cl"
+        },
+        {
+          "key": "F",
+          "label": "外毛细胞快蛋白"
+        },
+        {
+          "key": "G",
+          "label": "非特异性投射系统"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "近物观察时通过瞳孔缩小、晶状体调节和视轴会聚组成的反射",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "明适应初期引起耀眼感的变化",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "能够弥补单眼生理盲点并产生立体视觉的机制",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "飞机或潜水时吞咽动作有助于维持的结构状态",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "耳蜗内淋巴高钾相关、对缺氧和袢利尿剂敏感的结构转运系统",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "外毛细胞改变长度、放大基底膜移动所依靠的蛋白",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "维持和改变大脑皮层兴奋状态、依赖脑干网状结构上行唤醒系统的投射系统",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "视觉与听觉",
+      "sourcePage": "第9-10页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
+    },
+    {
+      "id": "ttsx-phys-g20",
+      "subject": "生理",
+      "topic": "天天师兄5小时",
+      "lecture": "神经系统",
+      "title": "运动控制与脊髓损伤",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "大脑皮层联络区"
+        },
+        {
+          "key": "B",
+          "label": "牵张反射"
+        },
+        {
+          "key": "C",
+          "label": "腱器官Ⅰb传入"
+        },
+        {
+          "key": "D",
+          "label": "脊休克"
+        },
+        {
+          "key": "E",
+          "label": "去大脑僵直"
+        },
+        {
+          "key": "F",
+          "label": "前庭小脑"
+        },
+        {
+          "key": "G",
+          "label": "脊髓小脑"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "运动策划的最高级脑区",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "肌梭作为感受器参与的反射",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "牵拉力量增加、张力大幅上升时抑制同一肌肉α运动神经元的传入类型",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "脊髓横断面以下反射暂时减退或消失的状态",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "提示病变侵犯脑干、由牵张反射过强导致肌张力增加的状态",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "受损可导致平衡障碍、位置性眼震颤的小脑部分",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "受损可出现共济失调、意向性震颤的小脑部分",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "神经系统",
+      "sourcePage": "第11-12页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
+    },
+    {
+      "id": "ttsx-phys-g21",
+      "subject": "生理",
+      "topic": "天天师兄5小时",
+      "lecture": "内分泌与生殖",
+      "title": "代谢激素与反馈调节",
+      "kind": "B",
+      "kindLabel": "B型题",
+      "options": [
+        {
+          "key": "A",
+          "label": "血糖对胰岛素"
+        },
+        {
+          "key": "B",
+          "label": "血钙对PTH"
+        },
+        {
+          "key": "C",
+          "label": "血钠/血钾对醛固酮"
+        },
+        {
+          "key": "D",
+          "label": "胰高血糖素旁分泌"
+        },
+        {
+          "key": "E",
+          "label": "生长抑素旁分泌"
+        },
+        {
+          "key": "F",
+          "label": "急性低血糖"
+        },
+        {
+          "key": "G",
+          "label": "皮质醇昼夜节律"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "直接反馈调节中，血糖变化对应调节的激素是：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "直接反馈调节中，血钙变化对应调节的激素是：",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "直接反馈调节中，血钠、血钾变化对应调节的激素是：",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "可通过旁分泌促进胰岛素分泌的激素",
+          "answer": [
+            "D"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 5,
+          "text": "可通过旁分泌抑制胰岛素分泌的激素",
+          "answer": [
+            "E"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 6,
+          "text": "可显著刺激生长激素分泌增加的急性变化",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "清晨觉醒前达到高峰的激素节律相关指标",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        }
+      ],
+      "sourceName": "生理_5小时_天天师兄.pdf",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceSection": "内分泌与生殖",
+      "sourcePage": "第12-14页",
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "hideSource": false
     }
   ]
 }

@@ -6,7 +6,7 @@
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
     "groupCount": 17,
-    "stemCount": 64
+    "stemCount": 60
   },
   "topics": [
     "天天师兄5小时"
@@ -396,42 +396,6 @@
           "answerMode": "单选",
           "explanation": "材料对应皮肤T细胞淋巴瘤/蕈样肉芽肿病。",
           "number": 4
-        },
-        {
-          "text": "最常见、可见砂粒体和毛玻璃样核的是：",
-          "answer": [
-            "E"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应甲状腺乳头癌。",
-          "number": 5
-        },
-        {
-          "text": "早期易血道转移、需以浸润生长及侵犯包膜与滤泡瘤鉴别的是：",
-          "answer": [
-            "F"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应甲状腺滤泡癌。",
-          "number": 6
-        },
-        {
-          "text": "来源于滤泡旁细胞并可见淀粉样变性的是：",
-          "answer": [
-            "G"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应甲状腺髓样癌。",
-          "number": 7
-        },
-        {
-          "text": "预后最差的甲状腺癌是：",
-          "answer": [
-            "H"
-          ],
-          "answerMode": "单选",
-          "explanation": "材料对应未分化癌。",
-          "number": 8
         }
       ],
       "sourcePage": "第5-6页",
@@ -643,11 +607,11 @@
         },
         {
           "key": "E",
-          "label": "CD44表达增加"
+          "label": "CD44"
         },
         {
           "key": "F",
-          "label": "钙黏素CAM下降"
+          "label": "钙黏素CAM"
         },
         {
           "key": "G",
@@ -659,7 +623,7 @@
         },
         {
           "key": "I",
-          "label": "nm23表达下降"
+          "label": "nm23"
         },
         {
           "key": "J",
@@ -1178,23 +1142,23 @@
         },
         {
           "key": "C",
-          "label": "层粘连蛋白受体增加"
+          "label": "层粘连蛋白受体"
         },
         {
           "key": "D",
-          "label": "蛋白酶增加"
+          "label": "蛋白酶"
         },
         {
           "key": "E",
-          "label": "VEGF增加"
+          "label": "VEGF"
         },
         {
           "key": "F",
-          "label": "N-钙黏素增加"
+          "label": "N-钙黏素"
         },
         {
           "key": "G",
-          "label": "波形蛋白增加"
+          "label": "波形蛋白"
         }
       ],
       "stems": [

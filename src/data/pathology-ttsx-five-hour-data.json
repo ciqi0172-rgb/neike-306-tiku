@@ -5,8 +5,8 @@
     "sourcePages": 8,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 24,
-    "stemCount": 149
+    "groupCount": 25,
+    "stemCount": 153
   },
   "topics": [
     "天天师兄5小时"
@@ -2657,6 +2657,76 @@
           "text": "肺小动脉及毛细血管内见角化上皮和胎毛时提示哪种栓塞？",
           "answer": [
             "L"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-path-g25",
+      "topic": "天天师兄5小时",
+      "title": "肾外观与卵巢生殖细胞肿瘤",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "肾外观与卵巢生殖细胞肿瘤",
+      "sourcePage": "第5、7页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "questionStyle": "线索链",
+      "options": [
+        {
+          "key": "A",
+          "label": "大瘢痕肾"
+        },
+        {
+          "key": "B",
+          "label": "大白肾"
+        },
+        {
+          "key": "C",
+          "label": "卵黄囊瘤"
+        },
+        {
+          "key": "D",
+          "label": "胚胎性癌"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "动脉粥样硬化相关的肾外观是？",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 2,
+          "text": "新月体性肾炎或肾病综合征可出现的肾外观是？",
+          "answer": [
+            "B"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 3,
+          "text": "AFP升高、可见疏网状结构及Schiller-Duval小体的卵巢生殖细胞肿瘤是？",
+          "answer": [
+            "C"
+          ],
+          "answerMode": "单选",
+          "explanation": "依据对应材料中的知识点与线索作答。"
+        },
+        {
+          "number": 4,
+          "text": "卵巢生殖细胞肿瘤的材料列举类型包括畸胎瘤、无性细胞瘤及哪一类？",
+          "answer": [
+            "D"
           ],
           "answerMode": "单选",
           "explanation": "依据对应材料中的知识点与线索作答。"

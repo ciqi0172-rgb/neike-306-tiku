@@ -6,7 +6,7 @@
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
     "groupCount": 24,
-    "stemCount": 162
+    "stemCount": 165
   },
   "topics": [
     "天天师兄5小时"
@@ -551,6 +551,18 @@
         {
           "key": "F",
           "label": "GVHD"
+        },
+        {
+          "key": "G",
+          "label": "体液免疫缺陷"
+        },
+        {
+          "key": "H",
+          "label": "细胞免疫缺陷"
+        },
+        {
+          "key": "I",
+          "label": "联合免疫缺陷"
         }
       ],
       "stems": [
@@ -607,6 +619,30 @@
           "answerMode": "单选",
           "explanation": "材料将移植物抗宿主病与骨髓、胸腺移植联系。",
           "number": 6
+        },
+        {
+          "text": "原发性丙种球蛋白缺乏及孤立性IgA缺乏属于哪类原发性免疫缺陷？",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选",
+          "number": 7
+        },
+        {
+          "text": "DiGeorge、Nezelof及黏膜皮肤念珠菌病属于哪类原发性免疫缺陷？",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "number": 8
+        },
+        {
+          "text": "Wiskott-Aldrich及共济失调毛细血管扩张症与哪类原发性免疫缺陷归属相同？",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "number": 9
         }
       ]
     },

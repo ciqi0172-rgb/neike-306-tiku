@@ -6,7 +6,7 @@
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
     "groupCount": 15,
-    "stemCount": 45
+    "stemCount": 47
   },
   "topics": [
     "天天师兄5小时"
@@ -841,7 +841,7 @@
         },
         {
           "key": "G",
-          "label": "皮质醇昼夜节律"
+          "label": "皮质醇"
         },
         {
           "key": "H",
@@ -851,7 +851,7 @@
       "stems": [
         {
           "number": 1,
-          "text": "清晨觉醒前达到高峰的激素节律相关指标",
+          "text": "清晨觉醒前分泌高峰的激素是：",
           "answer": [
             "G"
           ],
@@ -1097,6 +1097,22 @@
           "text": "生长激素脉冲分泌在入睡后何时达到高峰？",
           "answer": [
             "C"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 2,
+          "text": "出现血糖升高、脂肪分解增加、酮症酸中毒和负氮平衡，应联想到：",
+          "answer": [
+            "A"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "除入睡后脉冲分泌外，材料列举能显著刺激GH分泌的急性变化是：",
+          "answer": [
+            "B"
           ],
           "answerMode": "单选"
         }

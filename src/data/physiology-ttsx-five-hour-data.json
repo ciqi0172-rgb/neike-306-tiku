@@ -5,8 +5,8 @@
     "sourcePages": 14,
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
-    "groupCount": 30,
-    "stemCount": 181
+    "groupCount": 32,
+    "stemCount": 202
   },
   "topics": [
     "天天师兄5小时"
@@ -457,6 +457,50 @@
         {
           "key": "I",
           "label": "因子XIII"
+        },
+        {
+          "key": "J",
+          "label": "激肽释放酶"
+        },
+        {
+          "key": "K",
+          "label": "凝血因子Ⅻ"
+        },
+        {
+          "key": "L",
+          "label": "PGI₂"
+        },
+        {
+          "key": "M",
+          "label": "NO"
+        },
+        {
+          "key": "N",
+          "label": "ADP"
+        },
+        {
+          "key": "O",
+          "label": "TXA₂"
+        },
+        {
+          "key": "P",
+          "label": "vWF"
+        },
+        {
+          "key": "Q",
+          "label": "组织因子途径抑制物"
+        },
+        {
+          "key": "R",
+          "label": "PAI"
+        },
+        {
+          "key": "S",
+          "label": "血管内皮完整性"
+        },
+        {
+          "key": "T",
+          "label": "血小板Ⅱb/Ⅲa"
         }
       ],
       "stems": [
@@ -514,6 +558,75 @@
           "answerMode": "单选",
           "explanation": "材料对应因子13。",
           "number": 6
+        },
+        {
+          "text": "材料列举的纤溶酶原激活物包括哪些？",
+          "answer": [
+            "G",
+            "H",
+            "J",
+            "K"
+          ],
+          "answerMode": "多选",
+          "number": 7
+        },
+        {
+          "text": "抑制血小板聚集的物质包括哪些？",
+          "answer": [
+            "L",
+            "M"
+          ],
+          "answerMode": "多选",
+          "number": 8
+        },
+        {
+          "text": "促进不可逆第二聚集时相的物质包括哪些？",
+          "answer": [
+            "N",
+            "O"
+          ],
+          "answerMode": "多选",
+          "number": 9
+        },
+        {
+          "text": "提高凝血因子Ⅷ稳定性、避免其被APC降解的是：",
+          "answer": [
+            "P"
+          ],
+          "answerMode": "单选",
+          "number": 10
+        },
+        {
+          "text": "需先结合Ⅹa、特异性抑制外源性凝血途径的是：",
+          "answer": [
+            "Q"
+          ],
+          "answerMode": "单选",
+          "number": 11
+        },
+        {
+          "text": "与t-PA和u-PA结合并使它们灭活的抑制物是：",
+          "answer": [
+            "R"
+          ],
+          "answerMode": "单选",
+          "number": 12
+        },
+        {
+          "text": "ITP相关出血中，血小板不能维持哪一结构的完整性？",
+          "answer": [
+            "S"
+          ],
+          "answerMode": "单选",
+          "number": 13
+        },
+        {
+          "text": "血小板无力症相关异常的受体复合物是：",
+          "answer": [
+            "T"
+          ],
+          "answerMode": "单选",
+          "number": 14
         }
       ]
     },
@@ -1980,6 +2093,30 @@
         {
           "key": "G",
           "label": "PTB结构域"
+        },
+        {
+          "key": "H",
+          "label": "cGMP"
+        },
+        {
+          "key": "I",
+          "label": "Ca²⁺"
+        },
+        {
+          "key": "J",
+          "label": "DAG"
+        },
+        {
+          "key": "K",
+          "label": "雄激素"
+        },
+        {
+          "key": "L",
+          "label": "糖皮质激素"
+        },
+        {
+          "key": "M",
+          "label": "TNF"
         }
       ],
       "stems": [
@@ -2038,6 +2175,54 @@
             "G"
           ],
           "answerMode": "单选"
+        },
+        {
+          "text": "GPCR相关通路中另一种环核苷酸类第二信使是：",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选",
+          "number": 8
+        },
+        {
+          "text": "GPCR相关通路中可作为第二信使的钙离子形式是：",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选",
+          "number": 9
+        },
+        {
+          "text": "磷脂酰肌醇通路中，材料所列的二酰甘油类第二信使是：",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选",
+          "number": 10
+        },
+        {
+          "text": "可提高EPO、直接刺激骨髓红系祖细胞并诱导ALA合酶的激素是：",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选",
+          "number": 11
+        },
+        {
+          "text": "可使红细胞、血小板及中性粒细胞增加的激素是：",
+          "answer": [
+            "L"
+          ],
+          "answerMode": "单选",
+          "number": 12
+        },
+        {
+          "text": "材料列举的慢性炎症性贫血相关细胞因子之一是：",
+          "answer": [
+            "M"
+          ],
+          "answerMode": "单选",
+          "number": 13
         }
       ]
     },
@@ -2853,6 +3038,185 @@
           "text": "孕激素通过竞争醛固酮受体可产生的水盐效应是：",
           "answer": [
             "G"
+          ],
+          "answerMode": "单选"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g31",
+      "topic": "天天师兄5小时",
+      "title": "炎症介质与血管反应补充",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "炎症介质与血管反应补充",
+      "sourcePage": "第2-3页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "PG"
+        },
+        {
+          "key": "B",
+          "label": "IL-1"
+        },
+        {
+          "key": "C",
+          "label": "TNF"
+        },
+        {
+          "key": "D",
+          "label": "缓激肽"
+        },
+        {
+          "key": "E",
+          "label": "P物质"
+        },
+        {
+          "key": "F",
+          "label": "LTB4"
+        },
+        {
+          "key": "G",
+          "label": "IL-8"
+        },
+        {
+          "key": "H",
+          "label": "C5a"
+        },
+        {
+          "key": "I",
+          "label": "组胺"
+        },
+        {
+          "key": "J",
+          "label": "NO"
+        },
+        {
+          "key": "K",
+          "label": "C3a"
+        },
+        {
+          "key": "L",
+          "label": "细菌产物"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "材料列举的发热介质包括哪些？",
+          "answer": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "材料列举的疼痛介质包括哪些？",
+          "answer": [
+            "A",
+            "D",
+            "E"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 3,
+          "text": "材料列举的趋化介质之一是：",
+          "answer": [
+            "F"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 4,
+          "text": "材料列举的可引起血管扩张的介质之一是：",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选"
+        }
+      ]
+    },
+    {
+      "id": "ttsx-phys-g32",
+      "topic": "天天师兄5小时",
+      "title": "APUD肿瘤与脂纹细胞补充",
+      "kindLabel": "B型题",
+      "sourceLabel": "天天师兄5小时浓缩材料",
+      "sourceName": "病理_5小时_天天师兄.pdf",
+      "sourceSection": "APUD肿瘤与脂纹细胞补充",
+      "sourcePage": "第7-8页",
+      "hideSource": false,
+      "answerSourceLabel": "材料原文",
+      "supplement": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "小细胞肺癌"
+        },
+        {
+          "key": "B",
+          "label": "大细胞神经内分泌癌"
+        },
+        {
+          "key": "C",
+          "label": "类癌"
+        },
+        {
+          "key": "D",
+          "label": "甲状腺髓样癌"
+        },
+        {
+          "key": "E",
+          "label": "胰岛细胞瘤"
+        },
+        {
+          "key": "F",
+          "label": "嗜铬细胞瘤"
+        },
+        {
+          "key": "G",
+          "label": "泡沫细胞"
+        },
+        {
+          "key": "H",
+          "label": "黄色瘤"
+        }
+      ],
+      "stems": [
+        {
+          "number": 1,
+          "text": "材料列举的APUD相关肿瘤包括哪些？",
+          "answer": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "answerMode": "多选"
+        },
+        {
+          "number": 2,
+          "text": "动脉粥样硬化脂纹最早病变的主要细胞是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 3,
+          "text": "材料另列举的一种与脂质沉积相关的病变是：",
+          "answer": [
+            "H"
           ],
           "answerMode": "单选"
         }

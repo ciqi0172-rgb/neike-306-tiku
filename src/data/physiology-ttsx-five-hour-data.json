@@ -6,7 +6,7 @@
     "generatedBy": "按用户提供材料编题",
     "siteIntegrated": true,
     "groupCount": 30,
-    "stemCount": 175
+    "stemCount": 181
   },
   "topics": [
     "天天师兄5小时"
@@ -57,6 +57,14 @@
         {
           "key": "H",
           "label": "碘阻滞效应"
+        },
+        {
+          "key": "I",
+          "label": "70–180 mmHg"
+        },
+        {
+          "key": "J",
+          "label": "60–140 mmHg"
         }
       ],
       "stems": [
@@ -70,18 +78,18 @@
           "number": 1
         },
         {
-          "text": "肾动脉压在何范围内，肾血流量和肾小球滤过率相对稳定？",
+          "text": "肾血流量和肾小球滤过率相对稳定时，肾动脉压的范围是：",
           "answer": [
-            "C"
+            "I"
           ],
           "answerMode": "单选",
           "explanation": "材料给出的范围为70–180。",
           "number": 2
         },
         {
-          "text": "脑动脉压在何范围内，脑血流量相对稳定？",
+          "text": "脑血流量相对稳定时，脑动脉压的范围是：",
           "answer": [
-            "D"
+            "J"
           ],
           "answerMode": "单选",
           "explanation": "材料给出的范围为60–140。",
@@ -697,75 +705,129 @@
         },
         {
           "key": "C",
-          "label": "促进胃排空"
+          "label": "迷走迷走长反射"
         },
         {
           "key": "D",
-          "label": "抑制胃排空"
+          "label": "壁内神经丛短反射"
         },
         {
           "key": "E",
-          "label": "小肠分节运动"
+          "label": "肠胃反射"
         },
         {
           "key": "F",
+          "label": "抑胃肽GIP"
+        },
+        {
+          "key": "G",
+          "label": "促胰液素"
+        },
+        {
+          "key": "H",
+          "label": "缩胆囊素"
+        },
+        {
+          "key": "I",
+          "label": "胃泌素"
+        },
+        {
+          "key": "J",
+          "label": "小肠分节运动"
+        },
+        {
+          "key": "K",
           "label": "大肠袋状往返运动"
         }
       ],
       "stems": [
         {
+          "number": 1,
           "text": "哪一阶段的胃液分泌约占总量30%，且以神经调节为主？",
           "answer": [
             "A"
           ],
-          "answerMode": "单选",
-          "explanation": "材料指出条件反射与非条件反射参与，约占30%，胃酸和胃蛋白酶原含量高，神经调节为主。",
-          "number": 1
+          "answerMode": "单选"
         },
         {
+          "number": 2,
           "text": "胃容量明显增加而胃内压无显著升高的运动是：",
           "answer": [
             "B"
           ],
-          "answerMode": "单选",
-          "explanation": "材料将其称为胃容受性舒张。",
-          "number": 2
+          "answerMode": "单选"
         },
         {
-          "text": "哪类反射可促进胃内容物排空？",
+          "number": 3,
+          "text": "可促进胃排空的长反射是：",
           "answer": [
             "C"
           ],
-          "answerMode": "单选",
-          "explanation": "材料列出迷走-迷走长反射和壁内神经丛短反射。",
-          "number": 3
+          "answerMode": "单选"
         },
         {
-          "text": "哪些因素总体上会延缓胃排空？",
+          "number": 4,
+          "text": "可促进胃排空的壁内短反射是：",
           "answer": [
             "D"
           ],
-          "answerMode": "单选",
-          "explanation": "材料列出肠胃反射、GIP、促胰液素、缩胆囊素及胃泌素的总效应。",
-          "number": 4
+          "answerMode": "单选"
         },
         {
-          "text": "利于食糜与消化液混合并增加与小肠接触的运动是：",
+          "number": 5,
+          "text": "材料列举的、可抑制胃排空的反射是：",
           "answer": [
             "E"
           ],
-          "answerMode": "单选",
-          "explanation": "小肠分节运动利于消化吸收。",
-          "number": 5
+          "answerMode": "单选"
         },
         {
-          "text": "空腹时最常见、促进水吸收且不向前远距离推进的是：",
+          "number": 6,
+          "text": "材料列举的抑制胃排空的胃肠激素之一是：",
           "answer": [
             "F"
           ],
-          "answerMode": "单选",
-          "explanation": "材料对应大肠袋状往返运动。",
-          "number": 6
+          "answerMode": "单选"
+        },
+        {
+          "number": 7,
+          "text": "材料列举的另一种抑制胃排空的激素是：",
+          "answer": [
+            "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "促进胆囊收缩并使Oddi括约肌舒张、同时可抑制胃排空的是：",
+          "answer": [
+            "H"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 9,
+          "text": "材料指出总效应可促进胃运动、但更增强幽门括约肌收缩的激素是：",
+          "answer": [
+            "I"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 10,
+          "text": "利于食糜与消化液混合并增加与小肠接触的运动是：",
+          "answer": [
+            "J"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 11,
+          "text": "空腹时最常见、促进水吸收且不向前远距离推进的是：",
+          "answer": [
+            "K"
+          ],
+          "answerMode": "单选"
         }
       ]
     },
@@ -1879,7 +1941,7 @@
         },
         {
           "key": "D",
-          "label": "SH2/PTB结构域"
+          "label": "SH2结构域"
         },
         {
           "key": "E",
@@ -1892,6 +1954,10 @@
         {
           "key": "G",
           "label": "EPO"
+        },
+        {
+          "key": "H",
+          "label": "PTB结构域"
         }
       ],
       "stems": [
@@ -1921,7 +1987,7 @@
         },
         {
           "number": 4,
-          "text": "识别磷酸化酪氨酸的结构域组合是：",
+          "text": "识别磷酸化酪氨酸的结构域之一是：",
           "answer": [
             "D"
           ],
@@ -1948,6 +2014,14 @@
           "text": "缺氧经HIF途径促进表达、抑制晚期红系祖细胞凋亡的因子是：",
           "answer": [
             "G"
+          ],
+          "answerMode": "单选"
+        },
+        {
+          "number": 8,
+          "text": "材料列举的另一种可识别磷酸化酪氨酸的结构域是：",
+          "answer": [
+            "H"
           ],
           "answerMode": "单选"
         }
@@ -1980,18 +2054,10 @@
         },
         {
           "key": "D",
-          "label": "血液黏度"
-        },
-        {
-          "key": "E",
-          "label": "血管长度"
-        },
-        {
-          "key": "F",
           "label": "舒张早期"
         },
         {
-          "key": "G",
+          "key": "E",
           "label": "颈动脉窦压力下降"
         }
       ],
@@ -2032,7 +2098,7 @@
           "number": 5,
           "text": "冠脉血流在心动周期中的哪个阶段可急剧增加并在早期达峰？",
           "answer": [
-            "F"
+            "D"
           ],
           "answerMode": "单选"
         },
@@ -2040,7 +2106,7 @@
           "number": 6,
           "text": "夹闭颈总动脉后，首先发生的窦部压力变化是：",
           "answer": [
-            "G"
+            "E"
           ],
           "answerMode": "单选"
         }
